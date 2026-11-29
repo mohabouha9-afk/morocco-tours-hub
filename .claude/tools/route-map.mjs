@@ -19,6 +19,19 @@ const ROUTES = path.join(DIR, 'routes');
 const M = [-8.0089, 31.6295];
 const PICKUP = { at: M, icon: 'hotel', name: 'Marrakech', note: 'Pick-up at your hotel', start: true, side: 'right' };
 const TRIPS = {
+  'marrakech-hub': {
+    title: 'Route map: arriving in Marrakech by plane, from Casablanca, from Fes through the Merzouga desert, or from Essaouira and Agadir on the coast',
+    legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'About 3 h from Casablanca', textM: '3 h' }, pad: [90, 60, 110, 40], padM: [55, 45, 45, 45],
+    legs: [{ kind: 'car', road: 'casa-mk' }, { kind: 'car', road: 'mz2-d1' }, { kind: 'car', road: 'fm4-d1' }, { kind: 'car', road: 'essaouira' }, { kind: 'car', road: 'agadir-mk' }],
+    stops: [
+      { at: [-8.0089, 31.6295], icon: 'minaret', name: 'Marrakech', note: 'Airport 15–25 min', side: 'top', sideM: 'top' },
+      { at: [-7.61988, 33.60724], icon: 'city', name: 'Casablanca', note: 'Transfer or desert tour', start: true, side: 'left', sideM: 'left' },
+      { at: [-5.0003, 34.0331], icon: 'arch', name: 'Fes', note: 'Via the Sahara', start: true, side: 'right', sideM: 'left' },
+      { at: [-4.01269, 31.07816], icon: 'tent', name: 'Merzouga', note: 'Desert night', side: 'bottom', sideM: 'bottom' },
+      { at: [-9.76932, 31.51094], icon: 'port', name: 'Essaouira', note: 'Coast road', start: true, side: 'left', sideM: 'top' },
+      { at: [-9.5981, 30.4278], icon: 'view', name: 'Agadir', note: 'About 3 h', start: true, side: 'left', sideM: 'right' },
+    ],
+  },
   'merzouga-hub': {
     title: 'Route map: the three ways to Merzouga, from Marrakech over the High Atlas, from Fes through the Ziz Valley and from Errachidia airport',
     legend: [], tall: true, compassM: 'topright', chip: { at: 0.45, text: 'Paved all the way' },

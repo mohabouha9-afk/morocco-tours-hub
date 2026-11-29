@@ -845,3 +845,61 @@ Update (2026-11-29) — Fes "Why Visit Fes With Us" (owner): title left-aligned 
 Update (2026-11-29) — Fes ItemList JSON-LD (owner: "Yes, remove it"): dropped 4-day-fes-desert-tour (not shown on the hub), positions renumbered 1-8. The tour page itself is unchanged. Uncommitted.
 
 Update (2026-11-29) — Fes hub rework: owner confirmed ("I confirm and commit everything"), including the new copy, the porter line, the medina tour car and the about-470 km distance. Committed.
+
+**Done (2026-11-29) — Marrakech hub research** (owner: research first, like Fes): `.claude/research/marrakech-hub-research-2026-11-29.md` (demand, traveller questions, competitors, our gaps, proposed section order, open questions). No page changed; plan awaits the owner's OK.
+
+**Update (2026-11-29) — Marrakech hub, step 1 (hero facts):** on destinations/marrakech.html the four booking promises under the hero became four facts (Stay 3 days / Met at the gate / Best time March-May, September-November / Desert evening: Agafay, 40 minutes, no dunes), same strip as Fes; the promises stay in "Why Visit Marrakech With Us". Hero photo and text unchanged. Checked 1366, 768, 375. Waiting for owner OK before step 2 (Why Marrakech?). Not committed.
+
+Update (2026-11-29) — Marrakech hub hero fact 2 (owner approved): "Met at the gate" was unclear; now "Riad pick-up / Your driver meets you at the nearest medina gate." Not committed.
+
+Update (2026-11-29) — Marrakech hub hero fact 4 (owner chose): "3 main deserts / Agafay 40 minutes away, Zagora 2 days, Merzouga 3." Not committed.
+
+Update (2026-11-29) — Marrakech hub step 2: "Marrakech, Without the Hassle" became "Why Marrakech?" (two short positive paragraphs, Fes .m-paras pattern). New copy for owner to confirm. Checked 1366, 768, 375. Next after OK: step 3, featured medina tour card. Not committed.
+
+Update (2026-11-29) — Marrakech hub step 3 (owner: desert tours next, about 6, link to all): new "Best Desert Tours from Marrakech" section after Why Marrakech/jump bar (6 cards: 3-day Merzouga, 3-day to Fes, 4-day Merzouga, 2-day Zagora, 3-day Erg Chigaga, 5-day to Fes; link to all 15). Intro is a first draft, owner wants it SEO-optimised later. Comparison table moved under it, renamed "Which Desert Is for You?" (id which-desert); jump bar lists The Desert first. Medina featured card not built (owner chose desert next). Checked 1366, 768, 375. Not committed.
+
+Update (2026-11-29) — Marrakech hub step 4 (owner dropped the featured medina section): "Things to Do in Marrakech" now six cards (medina, Majorelle, food, cooking, hammam, balloon), draft intro with links to camel, horse and paragliding, link to day-trips.html; two rows of three, swipe on phones. Agafay section not built yet (owner chose Things to Do first). Card lines still cut at two lines (existing card style). Checked 1366, 768, 375. Not committed.
+
+Update (2026-11-29) — Marrakech hub Things to Do (owner: everything to do in and near Marrakech except day trips and Agafay): now nine cards (camel, horse, paragliding back), new two-paragraph draft intro, three rows of three, swipe on phones. Toubkal trek and airport transfer left out. Not committed.
+
+Update (2026-11-29) — Marrakech hub Things to Do intro rewritten from the owner's own wording (besides desert tours, about 20 activities; for free time or after a Morocco tour; inside the city / around it). "dozens" changed to "about 20" to match the site, owner to confirm. Not committed.
+
+Update (2026-11-29) — Marrakech hub step 5 (Day Trips): kept the six trips; added a two-paragraph intro with drive times (from the tour pages) and a link to the desert tours; three-column grid / phone swipe like the sections above; bottom note replaced by "View all day trips & experiences" button + end tile; Essaouira card "Argan cooperative stop" -> "About 5 hours in town" (the trip page says argan only if you ask). Agafay section still undecided. Copy for owner to confirm. Checked 1366, 768, 375. Not committed.
+
+Update (2026-11-29) — Marrakech hub, Agafay section (owner: "add agafay"): new "Agafay, the Desert in an Evening" between the desert table and Things to Do: dinner show, quad, buggy, camp overnight (cards copied from destinations/agafay.html), two-paragraph intro (no dunes; links to the Agafay day trip and guide), "Agafay" added to the jump bar. 4/2 columns, phone swipe. Copy for owner to confirm. Checked 1366, 768, 375. Next: How Many Days. Not committed.
+
+Update (2026-11-29) — Marrakech hub Agafay (owner: add the day trip to the cards): five cards now (day trip first), 3 + 2 centred on desktop, 2+2+1 on tablet, phone swipe (#agafay rules at end of styles.css); intro adjusted. Checked 1366, 768, 375. Not committed.
+
+Update (2026-11-29) — Marrakech hub Agafay (owner: "in one row"): the five cards sit in one row on desktop; tablet and phone unchanged. Not committed.
+
+Update (2026-11-29) — Marrakech hub Agafay (owner: "make one hidden"): replaces the five-in-a-row; four cards in view with prev/next arrows (homepage slider pattern), the fifth hidden; two in view on tablet; phone swipe. Not committed.
+
+Update (2026-11-29) — Marrakech hub, How Many Days: kept four cards, now the Fes pattern (reuses .fs-days: left title, short answer "Three days is the sweet spot", four in a row on laptop, 2x2 tablet, stacked phone) with links under each card (medina + food; gardens, hammam, Agafay dinner; day trips + Atlas; Zagora 2 days, Merzouga 3 days, finish in Fes). No CSS change. Copy for owner to confirm. Checked 1366, 768, 375. Next after OK: Getting Here ("How Are You Arriving?"). Not committed.
+
+Update (2026-11-29) — Marrakech hub How Many Days (owner: 3 days = best for the Merzouga desert tour, say it is the most popular, "do not spend it all on the city"): lead and Three Days card rewritten around the 3-day Merzouga tour (marked "Most popular", with Aït Ben Haddou and Todra); Four Days card now city + desert (4-day Merzouga, finish in Fes), Zagora link dropped there. Hero fact "Stay 3 days: two for the city, one for a day trip" not changed (owner to decide). Checked 1366, 375. Not committed.
+
+Update (2026-11-29) — Marrakech hub How Many Days, Four Days card (owner): added "go beyond the Sahara... explore the north" with the 7-day Marrakech to Tangier tour (owner left the length open; chosen as the shortest with the north, owner to confirm). Not committed.
+
+Update (2026-11-29) — Marrakech hub How Many Days, One Day card rewritten from the owner (medina; Bahia Palace, Ben Youssef Madrasa, souks, Jemaa el-Fnaa, guide); sights taken from the medina tour page. Not committed.
+
+Update (2026-11-29) — Marrakech hub How Many Days, Two Days card rewritten from the owner (deeper visit without rushing; or 2-day Zagora tour or a day trip). Hammam and Agafay dinner links dropped from this card. Zagora chosen for the 2-day desert tour (owner to confirm). Not committed.
+
+Update (2026-11-29) — Marrakech hub arrivals (owner: build; Casablanca offers a desert tour along with the private transfer): "Getting to Marrakech" became "How Are You Arriving in Marrakech?" (Fes pattern): route map (route-map.mjs key marrakech-hub; new road agadir-mk, OSRM about 248 km / 3 h) + 4 cards: By Plane (riad drop-off merged in), From Casablanca (private transfer + 4-day Casablanca to Merzouga tour ending in Marrakech), From Fes (3-day), From Essaouira or Agadir (WhatsApp; owner to confirm the coast pick-up and the new copy). Page-scoped scroll offset. Checked 1366, 768, 375. Next per research order: Month by Month. Not committed.
+
+Update (2026-11-29) — Marrakech hub "Marrakech Month by Month" (owner saw the draft: "Yes, add it"): #month-by-month after the arrivals section, four season rows (Fes pattern, reuses .tg-months / .mz-months / .fs-months, no new CSS), temperatures from the Marrakech hub research file. Not added to the jump bar. Checked 1366, 768, 375. Next per research order: Things to Do box linking to the blog. Not committed.
+
+Update (2026-11-29) — Marrakech hub jump bar (owner: "add to the menu"): "Month by Month" added after "Getting Here"; replaces "Not added to the jump bar" above. Checked the click at 1366 and 375. Not committed.
+
+Update (2026-11-29) — Marrakech hub "Why Visit Marrakech With Us" (owner: "build it and make those cards in one row"): title left-aligned (.fs-why), Local Guides card now "They know the lanes, so you don’t get lost or followed by unwanted guides.", six cards in one row from 1101px (.mk-why; tablet and phone stay two per row). "Based in Marrakech" unchanged, owner to confirm. The Things to Do blog box (next in the research order) is still not built. Checked 1366, 768, 375. Not committed.
+
+Update (2026-11-29) — Marrakech hub: owner confirmed the team is based in Marrakech ("Yes, keep it"); the Local Team 24/7 card stays as it is. Coast pick-up (Essaouira / Agadir) still to confirm.
+
+Update (2026-11-29) — Marrakech hub jump bar (owner: "add to the menu"): "Why Us" added after "Month by Month" (#why-us on the why-us section, page-scoped scroll offset). Checked the click at 1366 and 375. Not committed.
+
+Update (2026-11-29) — section menu on the city hubs (owner): Fes and Tangier now have the Marrakech jump bar (.tbar--dt) right after "Why <city>?", so it appears after the first section (Fes: Medina to Why Us; Tangier: Getting Here to FAQ). Added ids #why-us (Fes) and #getting-here (Tangier). On all three, a menu click now always scrolls to its section, even if already visible. Merzouga left without one (owner removed its bar on 2026-11-26). Checked 1366 and 375. Not committed.
+
+Update (2026-11-29) — Merzouga section menu (owner: "Add to Merzouga"; replaces "Merzouga left without one"): jump bar after "How Are You Coming?" (Things to Do, Month by Month, Desert Tours, Getting There, Why Us; ids #getting-there, #why-us). The leftover script from the old bar threw errors, replaced. On Marrakech, Fes, Tangier, Merzouga a click now re-checks its landing (photos/maps loading could shift it). Checked on phone. Not committed.
+
+Update (2026-11-29) — section intros on city hubs (owner: "Three plus Merzouga"): two-sentence paragraphs under the titles that had none on Chefchaouen, Essaouira, Ouarzazate (4 each) and Merzouga (5), title and text left-aligned (new .hub-led / .hub-lead classes; corner "View more" link kept clear). Facts taken from the same pages. "Why ... With Us" and FAQ titles unchanged (still centred). Checked 1366 (all four) and 375 (Merzouga, Essaouira). New copy: owner to confirm. Not committed.
+
+Update (2026-11-29) — Marrakech FAQ + enquiry form (owner: "FAQ and unquiry form"; chose: form replaces the blog list): #faq now the Fes .tg-faq layout with #enquiry form (trip "Marrakech"). Questions: safety (women, night), guide, airport to riad, Sahara, alcohol and dress, book and pay; "how many days" and "best time" dropped; FAQ JSON-LD matches. "Read Before You Go" (4 blog cards) removed. "Want Marrakech in a longer tour?" box kept, owner to decide. The blog box is still not built. Checked 1366/375; form builds the WhatsApp message (stubbed, nothing sent). New copy: owner to confirm. Not committed.

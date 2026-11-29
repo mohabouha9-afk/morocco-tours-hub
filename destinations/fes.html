@@ -107,6 +107,9 @@
       <p class="m-paras fs-why2"><span>Come for the carved madrasas and the souks, and let a local guide keep you from getting lost or walked into a shop.</span> <span>One day covers the heart of the medina; a second or third leaves time for Volubilis and Meknes or the blue town of Chefchaouen.</span></p>
     </div>
   </div></section>
+  <nav class="tbar tbar--dt" aria-label="Browse Fes"><div class="wrap tbar__bar">
+    <ul class="tbar__list" id="list-fs"><li><a href="#medina"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>The Medina</span></a></li><li><a href="#desert"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>The Desert</span></a></li><li><a href="#day-trips"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>Day Trips</span></a></li><li><a href="#how-many-days"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>How Many Days</span></a></li><li><a href="#getting-here"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>Getting Here</span></a></li><li><a href="#month-by-month"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>Month by Month</span></a></li><li><a href="#things-to-do"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>Things to Do</span></a></li><li><a href="#why-us"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg><span>Why Us</span></a></li></ul>
+  </div></nav>
   <section class="section fs-start" id="medina" aria-labelledby="fs-start-title">
     <div class="wrap">
       <div class="head-row"><div><h2 id="fs-start-title">Fes Medina Guided Tour</h2></div></div>
@@ -347,7 +350,7 @@
       </div>
     </div>
   </section>
-  <section class="happart fs-why" aria-labelledby="fs-why">
+  <section id="why-us" class="happart fs-why" aria-labelledby="fs-why">
     <div class="wrap happart__in">
       <header class="hrev__head happart__head">
         <h2 id="fs-why">Why Visit Fes With Us</h2>
@@ -464,13 +467,17 @@
     var bar=document.querySelector('.tbar--dt'); if(!bar) return;
     var secs=[].slice.call(document.querySelectorAll('.dtl-list'));
     function OFF(){ return 76+bar.offsetHeight+8; }
+    // photos and maps loading during the scroll can move a section, so check where we landed (stops if the visitor scrolls)
+    var timer;
+    ['wheel','touchstart','keydown'].forEach(function(t){window.addEventListener(t,function(){clearTimeout(timer);},{passive:true});});
+    function settle(el,tries){ clearTimeout(timer); timer=setTimeout(function(){ var d=el.getBoundingClientRect().top-OFF()-8; if(Math.abs(d)>12) window.scrollTo({top:window.scrollY+d,behavior:'smooth'}); if(tries>1) settle(el,tries-1); },900); }
     // a chip brings its card on screen (swipes the row on phones) and gives it a short gold ring
     bar.addEventListener('click',function(e){var a=e.target.closest('.tbar__list a'); if(!a) return; var li=document.getElementById(a.getAttribute('href').slice(1)); if(!li) return; e.preventDefault();
       bar.querySelectorAll('.tbar__list a.is-on').forEach(function(x){x.classList.remove('is-on');}); a.classList.add('is-on');
       var cl=a.closest('.tbar__list'); if(cl.scrollWidth>cl.clientWidth){ cl.scrollTo({left:cl.scrollLeft+a.getBoundingClientRect().left-cl.getBoundingClientRect().left-8,behavior:'smooth'}); }
       var list=li.parentNode, r=li.getBoundingClientRect();
       if(li.tagName==='LI' && list.scrollWidth>list.clientWidth){ list.scrollTo({left:list.scrollLeft+r.left-list.getBoundingClientRect().left-16,behavior:'smooth'}); }
-      var top=r.top+window.scrollY-OFF()-8, vis=r.top>=OFF() && r.bottom<=window.innerHeight; if(!vis) window.scrollTo({top:top,behavior:'smooth'});
+      var top=r.top+window.scrollY-OFF()-8, vis=li.tagName==='LI' && r.top>=OFF() && r.bottom<=window.innerHeight; if(!vis) window.scrollTo({top:top,behavior:'smooth'}); if(li.tagName!=='LI') settle(li,3);
       var c=li.querySelector(':scope > .htour'); if(c){ c.classList.remove('is-flash'); void c.offsetWidth; c.classList.add('is-flash'); }
       clearTimeout(a._t); a._t=setTimeout(function(){a.classList.remove('is-on');},2200);
     });
