@@ -3214,6 +3214,9 @@ body.page-swap { background: #fffdf9; }
 .tg-todo .dtl-combine__box { width: 100%; }
 @media (min-width: 821px) { .tg-todo.sdh-near .dtl-combine__box { flex-wrap: nowrap; align-items: center; gap: 28px; } .tg-todo.sdh-near .dtl-combine__btns { width: auto; padding-left: 0; } }
 .tg-todo .dtl-combine__txt h2 { margin: 0 0 4px; font-size: 1.05rem; text-transform: none; }
+.tg-todo .dtl-combine__txt p + p { margin-top: 10px; }
+.tg-todo .dtl-combine__txt p strong { font-weight: 600; color: var(--ink); }
+@media (max-width: 760px) { .tg-todo .dtl-combine__txt p + p { margin-top: 12px; } }
 
 /* Owner rule: no walls of text on phones. Wrap each idea in a span inside p.m-paras; they flow as one paragraph on larger screens. */
 @media (max-width: 760px) { .m-paras > span { display: block; } .m-paras > span + span { margin-top: 12px; } }
@@ -3246,3 +3249,66 @@ body.page-swap { background: #fffdf9; }
 .site2 .tg-doors .tg-lead, .site2 .tg-list .head-row p.tg-lead, .site2 .tg-months .head-row p.tg-lead { max-width: 760px; margin: 12px 0 0; text-align: left; color: var(--muted); }
 .site2 .tg-doors .tg-lead { margin-bottom: 18px; }
 @media (max-width: 640px) { .site2 .tg-doors .tg-lead { font-size: .84rem; line-height: 1.65; } }
+
+/* Fes hub: "Why Fes?" title centred; "Start With the Medina" = one featured medina-tour card, photo beside the sights */
+#fs-intro-title { text-align: center; }
+#fs-intro-title::after { margin-left: auto; margin-right: auto; }
+.fs-start { scroll-margin-top: 96px; }
+.site2 .fs-start .head-row { text-align: left; align-items: flex-start; }
+.site2 .fs-start .head-row h2::after { margin-left: 0; }
+.fs-start__card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: var(--shadow-sm); }
+.fs-start__img { width: 100%; height: 0; min-height: 100%; object-fit: cover; object-position: 50% 65%; }
+.fs-start__body { padding: 22px 28px; }
+.fs-start__body p { margin: 0; font-size: .9rem; line-height: 1.7; color: var(--ink); }
+.fs-start__body p + p { margin-top: 10px; }
+.fs-start__sights { list-style: none; margin: 12px 0; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 16px; font-size: .88rem; line-height: 1.55; color: var(--ink); }
+.fs-start__sights li { display: flex; gap: 8px; align-items: flex-start; }
+.fs-start__sights svg { width: 16px; height: 16px; flex: none; margin-top: 3px; color: var(--gold); }
+.fs-start__body .hero-btn { display: inline-flex; margin-top: 14px; padding: 11px 18px; font-size: .76rem; }
+@media (max-width: 760px) {
+  .fs-start__card { grid-template-columns: minmax(0, 1fr); }
+  .fs-start__img { height: auto; min-height: 0; aspect-ratio: 2 / 1; }
+  .fs-start__body { padding: 20px; }
+  .fs-start__body .hero-btn { display: flex; justify-content: center; }
+}
+@media (max-width: 760px) { .cstart__intro p.fs-why2 { margin-top: 12px; } }
+@media (max-width: 400px) { .fs-start__sights { column-gap: 10px; font-size: .8rem; } .fs-start__sights li { gap: 6px; } .fs-start__sights svg { width: 13px; height: 13px; } }
+
+/* Fes hub: "Best Desert Tours from Fes" reuses .tg-list; three cards; one swipe row on phones */
+.fs-tlist { scroll-margin-top: 96px; }
+.site2 .fs-tlist .head-row { text-align: left; align-items: flex-start; }
+@media (max-width: 640px) { .fs-tlist .htours__list { grid-auto-columns: auto; grid-template-columns: repeat(3, 80%) 34%; } .fs-tlist .htours__end { display: block; } }
+/* Fes hub: the desert section text reads like "Why Fes?" (same size, colour and full width); view-all button under the cards */
+.site2 .fs-tlist .head-row > div { width: 100%; }
+.site2 .fs-tlist .head-row p.tg-lead { max-width: none; margin: 18px 0 0; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+.fs-tlist__more { margin-top: 28px; }
+@media (max-width: 640px) { .fs-tlist__more { display: none; } }
+@media (max-width: 760px) { .site2 .fs-tlist .head-row p.tg-lead { margin-top: 12px; } .site2 .fs-tlist .head-row h2 + p.tg-lead { margin-top: 18px; } }
+@media (max-width: 640px) { .site2 .fs-tlist .head-row p.tg-lead { font-size: .9rem; line-height: 1.8; } }
+@media (min-width: 1025px) { .fs-tlist .htours__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 641px) and (max-width: 1024px) { .fs-tlist .htours__list { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fs-tlist .htours__list > li:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 10px); } }
+/* Fes hub: "Day Trips from Fes", four cards */
+@media (min-width: 1025px) { .fs-tlist.fs-trips .htours__list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 641px) and (max-width: 1024px) { .fs-tlist.fs-trips .htours__list > li:nth-child(3) { grid-column: auto; justify-self: stretch; width: auto; } }
+@media (max-width: 640px) { .fs-tlist.fs-trips .htours__list { grid-template-columns: repeat(4, 80%); } }
+/* Fes hub: "How Many Days": left title and intro, four in a row on laptop */
+.site2 .fs-days .happart__head { text-align: left; align-items: flex-start; }
+.fs-days .happart__head h2::after { margin-left: 0; }
+.site2 .fs-days .fs-days__lead { margin: 18px 0 0; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+@media (min-width: 1025px) { .fs-days .happart__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } }
+.fs-days .happart-card p .sdh-link { display: table; margin-top: 8px; }
+@media (max-width: 640px) { .site2 .fs-days .fs-days__lead { font-size: .9rem; line-height: 1.8; } }
+@media (max-width: 640px) { .fs-days .happart__grid { grid-template-columns: 1fr; } }
+.fs-days__links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; }
+.fs-days .happart-card p .fs-days__links .sdh-link { display: inline; margin: 0; }
+/* Fes hub: arrivals map and cards */
+.fs-getting { scroll-margin-top: 96px; }
+.site2 .fs-getting .tg-lead { max-width: none; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+@media (max-width: 640px) { .site2 .fs-getting .tg-lead { font-size: .9rem; line-height: 1.8; } }
+/* Fes hub: "Month by Month" reuses .tg-months and .mz-months, intro like the other Fes sections */
+.fs-months { scroll-margin-top: 96px; }
+.site2 .fs-months .head-row > div { width: 100%; }
+.site2 .fs-months .head-row p.tg-lead { max-width: none; margin: 18px 0 0; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+@media (max-width: 640px) { .site2 .fs-months .head-row p.tg-lead { font-size: .9rem; line-height: 1.8; } }/* Fes hub: "Why Visit Fes With Us" title starts on the left like the sections around it */
+.site2 .fs-why .happart__head { text-align: left; align-items: flex-start; }
+.fs-why .happart__head h2::after { margin-left: 0; }

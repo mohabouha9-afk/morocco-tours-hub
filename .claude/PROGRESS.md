@@ -793,3 +793,55 @@ Update (2026-11-27) — Time difference (owner confirmed: Morocco is GMT+0 only,
 **Update (2026-11-27) — Tangier facts back to four** (owner): "Best time to visit" replaces "Chefchaouen in a day" (already in the day trips); `.tg-facts` CSS removed. Uncommitted.
 
 **Done (2026-11-27) — Tangier section texts** (owner: ~5 lines per section where it clarifies, for later SEO): `.tg-lead.m-paras` under How Are You Arriving, Our Tangier Tours, Day Trips, Month by Month. Not added to Good to Know, FAQ, enquiry, banner; Why Tangier and Things to Do already had text. 3 lines at 1366/768, 6-7 at 375. New copy: owner to confirm. Uncommitted.
+
+**Done (2026-11-27) — Fes hub research:** saved .claude/research/fes-hub-research-2026-11-27.md (autocomplete demand without volumes, worries, 8 competitors, climate, Fes tours, proposed new order for destinations/fes.html). No page changed; waiting for owner OK and 5 confirmations.
+
+**Done (2026-11-29) — Fes hub steps 1-3** (owner: build section by section): destinations/fes.html has 4 new key facts, "Why Fes?" and "Start With the Medina" (`.fs-start`, one featured medina-tour card); chip bar and 6 sight cards removed. Checked 1366/768/375. Owner answers: Fes train station pick-up yes; KEEP "Why Visit Fes With Us" (overrides the research plan); the medina tour car to the Royal Palace is confirmed. Next: How Many Days, then Day Trips (until then the medina tour also still shows in the old tour list), Tours from Fes, arrivals map, months, Things to Do, Good to Know, FAQ + enquiry, banner. New copy: owner to confirm. Uncommitted.
+Update (2026-11-29) — Fes "Why Fes?" lengthened (owner: "a bit longer"): two sentences added (Qaraouiyine 859, how many days); 4 lines at 1366, 4 short paragraphs on phone. New copy: owner to confirm.
+Update (2026-11-29) — Owner rule: no long paragraph in one block on laptop either. Fes "Why Fes?" split into two paragraphs of two lines (phone unchanged: 4 short ones). Other pages not reviewed.
+Update (2026-11-29) — Fes medina block (owner): title "Fes Medina Guided Tour" (was "Start With the Medina"), card h3 removed, two short paragraphs on what it is and why it is popular, five explained bullets, shorter closing lines; phone photo 2:1 (same tannery photo, still reads). Checked 1366/768/375. New copy incl. "most travellers first step" and UNESCO: owner to confirm.
+Update (2026-11-29) — Fes medina block bullets (owner): six short names without descriptions, two columns of three on all widths. Checked 1366/768/375.
+
+**Done (2026-11-29) — Fes "Best Desert Tours from Fes"** (owner chose this as the section after the medina block): `#desert` `.fs-tlist`, about 6 lines in three short paragraphs, the 8 cards copied from desert-tours-from-fes.html (4 per row, phone swipe row + end link), link to all Fes desert tours. Old desert table removed. Checked 1366/768/375, links 200. "How Many Days" and day trips still below. New copy: owner to confirm. Uncommitted.
+Update (2026-11-29) — Fes desert text styled like "Why Fes?" (owner): same size, dark colour, full width, two blocks of two lines at 1366; view-all link under the text. Checked 1366/768/375. Wording unchanged.
+Update (2026-11-29) — Fes desert "View all desert tours from Fes" moved under the cards as the outlined button (phone keeps the end-of-row link). Checked 1366/375.
+Update (2026-11-29) — Fes desert section shows only the three "Popular" tours (owner: "yes, show three"): 3-day to Marrakech, 3-day and 2-day Merzouga round; button "View all 8 desert tours from Fes". Update the 8 if a Fes desert tour is added or removed. Checked 1366/768/375.
+Update (2026-11-29) — Fes desert intro now says eight private desert tours, 2 to 10 days, three most popular below (owner). "Riad pick-up and one driver-guide" dropped to keep two lines. Update "eight" with the button if tours change.
+
+**Done (2026-11-29) — Fes "Day Trips from Fes"** (owner: build, four cards including the medina tour): `#day-trips` `.fs-tlist.fs-trips` replaces the old "Tours & Day Trips from Fes" list; 4 per row, 2x2 tablet, phone swipe row; no view-all button. Short card lines; Chefchaouen duration now "about 11 hours" (matches its page); note under cards links the 3-day Chefchaouen tour, airport transfer and all Fes tours. "How Many Days" stays directly below (owner has not answered where it goes). New copy: owner to confirm. Uncommitted.
+
+Update (2026-11-29) — Fes Day Trips intro (owner, phone screenshot): paragraphs of 2 to 3 lines max, not many tiny ones. Four short chunks merged into two paragraphs (2 and 3 lines at 375, 2 at 580, 1 at 1366); wording tightened, owner to confirm.
+
+Update (2026-11-29) — Fes Day Trips intro (owner, PC screenshot): one-line paragraphs were too short. Now two paragraphs of two lines at 1366 and 1503, each split in two on phone (3 lines each at 375). New copy: owner to confirm.
+
+Update (2026-11-29) — Fes Day Trips intro (owner, crossed-out PC screenshot): one paragraph of 2 lines at 1366/1503, two parts of 3 lines at 375. Rule: no split on PC unless the text is long. My reading of the marks, owner to confirm.
+
+**Done (2026-11-29) — Fes "How Many Days"** (owner: "nice", four cards in one row on laptop): left title like other sections, one-line intro (split in two on phone), shorter card texts, links to medina tour, #day-trips and #desert; 4 per row from 1025px, 2x2 below. Checked 1366/768/375. New copy: owner to confirm. Next: "Getting to Fes". Uncommitted.
+
+Update (2026-11-29) — Fes "How Many Days" cards (owner: almost empty, explain naturally, no walls): about 140 characters each, 5 lines at 1366, 4 at 768 and 375; phone now one card per row. New copy incl. Mellah and Nejjarine details: owner to confirm.
+
+Update (2026-11-29) — Fes "How Many Days" (owner: include the 2-day desert tour, honest that 3 days is better): Two Days links the 2-day Merzouga tour with the caveat; Three Days offers a Fes stay or the 3-day desert tour (two links); Four+ is one medina day plus 3 desert days. Links 200, checked 1366/375. New copy: owner to confirm.
+
+Update (2026-11-29) — Fes "How Many Days" Three Days card (owner): two links on one line, shortened to "Day trips" and "3-day desert tour". Same line at 1366, 768, 375.
+
+**Done (2026-11-29) — Fes "How Are You Arriving in Fes?"** (owner built-approved): replaces "Getting to Fes" (.fs-getting, id getting-here): intro, route map (route-map.mjs key fes-hub, saved roads), four cards in the owner order From Marrakech / By Plane / From Tangier / By Train (4 across, 2x2, phone swipe). Riad card folded into plane and train; airport transfer link removed from the Day Trips note. Station pick-up via WhatsApp link. New copy: owner to confirm. Found: map icon "city" does not exist in main.js, so Chefchaouen pins on the Tangier hub and chefchaouen-day maps show empty (not fixed; Fes uses "arch"). Next: month by month. Uncommitted.
+
+Update (2026-11-29) — Map pin icon "city" added to main.js (owner: "Yes, fix the pins"): Chefchaouen pins now show on the Tangier hub and both Chefchaouen day-trip maps. Maps not re-generated.
+
+**Done (2026-11-29) — Fes "Month by Month"**: `#month-by-month` after the arrivals section, before "Why Visit Fes". 12 rows (month, day / night °C from the hub research file, what to expect), "Best time" = March-May and September-November; two-line intro; reuses .tg-months / .mz-months with page class .fs-months. Checked 1366/768/375, no sideways scroll. New copy: owner to confirm. Next (awaits owner OK): next section of the research order. Uncommitted.
+
+Update (2026-11-29) — Fes "Month by Month" (owner: "go ahead"): 12 rows replaced by four season rows like the other hubs (Months / What it's like / What to do), new intro that answers "are my dates OK?" and drops "we start early". .fs-months__table CSS removed. Checked 1366/768/375, no sideways scroll. New copy: owner to confirm. Uncommitted.
+
+**Done (2026-11-29) — Fes "Things to Do in Fes"**: `#things-to-do` box after the month table (Tangier .tg-todo pattern, no new CSS), links to blog/best-things-to-do-in-fes.html. Sights chosen so they do not repeat the medina bullets. Checked 1366/768/375, link 200. New copy: owner to confirm. The same blog still has a card in "Read Before You Go" (research proposed dropping that section; owner has not decided). Uncommitted.
+
+Update (2026-11-29) — Fes "Things to Do" box (owner: more information, 2 more lines, places/activities from the blog): one short fact each for Marinid Tombs, Jnan Sbil, Nejjarine Museum, Mellah / Ibn Danan Synagogue and artisan souks, names in bold, all from the blog article. Two paragraphs, 5 lines at 1366, 2-3 lines each on phone. Read "bolg" as both blog and bold: owner to confirm. New copy: owner to confirm. Uncommitted.
+
+Update (2026-11-29) — Fes medina card (owner, annotated screenshot: smaller; two lines, 6 bullets, one line, button): meta line and two paragraphs merged into a two-line intro, closing text one line ("drive you to the palace" dropped), tighter spacing. Card 304px tall at 1366 and 1503; phone 2 lines per part. New copy: owner to confirm. Uncommitted.
+
+Update (2026-11-29) — Fes "Why Visit Fes With Us" (owner): title left-aligned (.fs-why); Local Guides card now "They know the lanes, so you don’t get lost or followed by unwanted guides." Other five cards unchanged. Checked 1366/768/375. New copy: owner to confirm. "Good to Know" still to build (not yet approved). Uncommitted.
+
+**Done (2026-11-29) — Fes FAQ + enquiry form** ("Good to Know" dropped by owner): `#faq` uses the Tangier .tg-faq layout with `#enquiry` form (trip "Fes"). Removed "How many days" and "best time" questions, added tannery-without-buying and Friday; FAQ JSON-LD updated to match. Removed "Read Before You Go" (links to best-time, Marrakech-Fes itinerary and first-timer tips blogs went with it) and the "Want Fes in a longer tour?" box. Checked 1366/768/375, form opens WhatsApp with details (stubbed, nothing sent). New copy: owner to confirm. Closing banner kept. Uncommitted.
+
+Update (2026-11-29) — Fes ItemList JSON-LD (owner: "Yes, remove it"): dropped 4-day-fes-desert-tour (not shown on the hub), positions renumbered 1-8. The tour page itself is unchanged. Uncommitted.
+
+Update (2026-11-29) — Fes hub rework: owner confirmed ("I confirm and commit everything"), including the new copy, the porter line, the medina tour car and the about-470 km distance. Committed.

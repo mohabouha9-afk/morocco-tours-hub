@@ -31,6 +31,18 @@ const TRIPS = {
       { at: [-4.01269, 31.07816], icon: 'tent', name: 'Merzouga', note: 'Erg Chebbi dunes', side: 'bottom' },
     ],
   },
+  'fes-hub': {
+    title: 'Route map: arriving in Fes by air or train, from Marrakech through the Merzouga desert, or from Tangier through Chefchaouen',
+    legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: '3 days by the desert', textM: '3 days' }, pad: [90, 60, 110, 40], padM: [55, 45, 45, 45],
+    legs: [{ kind: 'car', road: 'mz2-d1' }, { kind: 'car', road: 'fm4-d1' }, { kind: 'car', road: 'tangier-chaouen' }, { kind: 'car', road: 'chefchaouen-day' }],
+    stops: [
+      { at: [-5.0003, 34.0331], icon: 'minaret', name: 'Fes', note: 'Airport and station', side: 'right', sideM: 'right' },
+      { at: [-8.0089, 31.6295], icon: 'hotel', name: 'Marrakech', note: 'Via the Sahara', start: true, side: 'bottom', sideM: 'top' },
+      { at: [-4.01269, 31.07816], icon: 'tent', name: 'Merzouga', note: 'Desert night', side: 'right', sideM: 'left' },
+      { at: [-5.813, 35.7855], icon: 'port', name: 'Tangier', note: 'Ferries and flights', start: true, side: 'left', sideM: 'left' },
+      { at: [-5.2684, 35.1688], icon: 'arch', name: 'Chefchaouen', note: 'Blue town', side: 'right', sideM: 'right' },
+    ],
+  },
   'tangier-hub': {
     title: 'Route map: arriving in Tangier from Tanger Ville port, Tanger Med port or the airport, with the road from Fes through Chefchaouen',
     legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'About 45 min from Tanger Med', textM: '45 min' }, pad: [90, 60, 110, 40], padM: [55, 45, 45, 45],
