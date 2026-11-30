@@ -905,3 +905,7 @@ Update (2026-11-29) — section intros on city hubs (owner: "Three plus Merzouga
 Update (2026-11-29) — Marrakech FAQ + enquiry form (owner: "FAQ and unquiry form"; chose: form replaces the blog list): #faq now the Fes .tg-faq layout with #enquiry form (trip "Marrakech"). Questions: safety (women, night), guide, airport to riad, Sahara, alcohol and dress, book and pay; "how many days" and "best time" dropped; FAQ JSON-LD matches. "Read Before You Go" (4 blog cards) removed. "Want Marrakech in a longer tour?" box kept, owner to decide. The blog box is still not built. Checked 1366/375; form builds the WhatsApp message (stubbed, nothing sent). New copy: owner to confirm. Not committed.
 
 **Research (2026-11-29, Agadir destination page):** new page, nothing built. Demand, competitors, traveller worries and proposed structure in `.claude/research/agadir-hub-research-2026-11-29.md`. Main gap: no Agadir day-trip pages. Awaiting owner answers.
+
+Update (2026-11-29) — Marrakech hub: owner asked to remove the "Which Desert Is for You?" table. Section deleted (shared sdh-deserts CSS kept, used elsewhere). Not committed.
+
+Update (2026-11-30) — Marrakech hub: tried a navy "which desert?" box under Agafay; owner had it removed. Do not propose it again. Since the table removal, the page body has no links to the Merzouga or Erg Chigaga & Zagora guides.
