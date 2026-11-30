@@ -3251,8 +3251,8 @@ body.page-swap { background: #fffdf9; }
 @media (max-width: 640px) { .site2 .tg-doors .tg-lead { font-size: .84rem; line-height: 1.65; } }
 
 /* Fes hub: "Why Fes?" title centred; "Start With the Medina" = one featured medina-tour card, photo beside the sights */
-#fs-intro-title, #ag-intro-title, #cb-intro-title { text-align: center; }
-#fs-intro-title::after, #ag-intro-title::after, #cb-intro-title::after { margin-left: auto; margin-right: auto; }
+#fs-intro-title, #ag-intro-title, #cb-intro-title, #cc-intro-title { text-align: center; }
+#fs-intro-title::after, #ag-intro-title::after, #cb-intro-title::after, #cc-intro-title::after { margin-left: auto; margin-right: auto; }
 .fs-start { scroll-margin-top: 96px; }
 .site2 .fs-start .head-row { text-align: left; align-items: flex-start; }
 .site2 .fs-start .head-row h2::after { margin-left: 0; }
@@ -3328,7 +3328,9 @@ body.page-swap { background: #fffdf9; }
 @media (max-width: 640px) { #agafay.fs-tlist .htours__list { grid-template-columns: none; grid-auto-columns: 80%; } }
 
 /* Marrakech hub: keep the arrivals title clear of the sticky jump bar */
-#getting-here.fs-getting[aria-labelledby="mk-get"] { scroll-margin-top: 130px; }
+#getting-here.fs-getting[aria-labelledby="mk-get"], #getting-here.fs-getting[aria-labelledby="cc-get"] { scroll-margin-top: 130px; }
+/* Chefchaouen hub: three arrival cards in one row */
+@media (min-width: 641px) { #getting-here[aria-labelledby="cc-get"] .happart__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Marrakech hub: the six "Why Visit" cards in one row on laptop */
 @media (min-width: 1101px) { .mk-why .happart__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; } .mk-why .happart-card { padding: 20px 14px 22px; } .mk-why .happart-card h3 { font-size: .8rem; } .mk-why .happart-card p { font-size: .82rem; } }
@@ -3409,3 +3411,22 @@ body.page-swap { background: #fffdf9; }
 .page-hero__bg img.rc-hero { object-position: 22% 24%; }
 .page-hero__bg img.rb-hero { object-position: 60% 24%; }
 
+
+/* Chefchaouen hub: links inside "Why Chefchaouen?" look like the page's other text links */
+[aria-labelledby="cc-intro-title"] p a { color: var(--gold-deep); font-weight: 500; text-decoration: underline; }
+[aria-labelledby="cc-intro-title"] p a:hover { color: var(--navy); }
+[aria-labelledby="cc-intro-title"] p a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+[aria-labelledby="cc-intro-title"] p a:active { opacity: .7; }
+@media (max-width: 760px) { .fs-days .happart-card p.m-paras > .fs-days__links { display: flex; margin-top: 8px; } }
+
+/* Chefchaouen hub: soft gold-cream tint on the "How Will You See" and "Things to Do" cards; darker text and links to keep contrast */
+#how-to-visit .happart-card, #blue-city .happart-card, #getting-here[aria-labelledby="cc-get"] .happart-card { background: var(--cream-2); border-color: rgba(192, 145, 59, .38); }
+#how-to-visit .happart-card p, #blue-city .happart-card p, #getting-here[aria-labelledby="cc-get"] .happart-card p { color: var(--ink); }
+#how-to-visit .happart-card .sdh-link, #blue-city .happart-card .sdh-link, #getting-here[aria-labelledby="cc-get"] .happart-card .sdh-link { color: #855c1c; }
+#how-to-visit .happart-card .sdh-link:hover, #blue-city .happart-card .sdh-link:hover, #getting-here[aria-labelledby="cc-get"] .happart-card .sdh-link:hover { color: var(--navy); }
+
+/* Chefchaouen hub: the two day-trip cards sit centred on laptop and swipe in one row on phones (no scrollbar) */
+@media (min-width: 1025px) { [aria-labelledby="cc-tours"] .htours__list { grid-template-columns: repeat(2, minmax(0, 360px)); justify-content: center; } }
+@media (max-width: 640px) { [aria-labelledby="cc-tours"] .htours__list { grid-template-columns: repeat(2, 80%); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; } [aria-labelledby="cc-tours"] .htours__list::-webkit-scrollbar { display: none; } [aria-labelledby="cc-tours"] .htours__list > li { scroll-snap-align: start; } }
+/* Chefchaouen hub: every tour with a night in town, in the .ag-tlist slider; phones swipe any number of cards */
+@media (max-width: 640px) { .fs-tlist.ag-tlist.cc-tlist .htours__list { grid-template-columns: none; grid-auto-columns: 80%; } }

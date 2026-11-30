@@ -1025,3 +1025,43 @@ Update 2026-11-30: Rabat hub FAQ (9 questions, FAQPage JSON-LD) + enquiry form w
 Update 2026-11-30: Rabat hub longer-tour box + closing banner "Plan Your Rabat Day" added after the FAQ (Casablanca pattern). Still open: section menu, sitemap, destinations card, links. Uncommitted.
 
 Update 2026-11-30: Rabat hub made reachable: section menu (tbar), sitemap entry, card on destinations/index.html, links from the Casablanca hub, both 3-day Rabat desert tours and the Rabat blog post. Header/footer menus NOT changed. Uncommitted.
+
+Research 2026-11-30 (Chefchaouen hub rework, nothing built): owner is reworking the EXISTING destination pages. Plan and problems found (Fes drive time, Akchour claims, eclipse 2027) in `.claude/research/chefchaouen-hub-research-2026-11-30.md`. Awaiting 4 owner answers and OK.
+
+Done 2026-11-30: Chefchaouen hub rework, section 1: four generic trust lines replaced by facts (Stay 1 night / Tangier about 2 h / From Fes, stay over / Best March to May); hero unchanged. No Fes drive time in the facts until the owner confirms it. Checked 1366, 768, 375. Copy to confirm. Next: "Why Chefchaouen?". Uncommitted.
+
+Done 2026-11-30: Chefchaouen hub section 2 "Why Chefchaouen?" replaces "Chefchaouen, Before the Crowds" (who should skip it, private and no shop stops; title centred). "Why Visit Chefchaouen With Us" still on the page (removal not confirmed). Checked 1366, 768, 375. Copy to confirm. Next: "How will you see it?". Uncommitted.
+
+Done 2026-11-30: Chefchaouen hub: new "How Will You See Chefchaouen?" (#how-to-visit: day trip / one night / two nights) replaces "How Many Days"; "Tours with a Night" table moved up under the day trips; section menu reordered. One-way Fes-Tangier stop NOT offered (owner has not confirmed selling it). Checked 1366, 768, 375. Copy to confirm. Next: Things to Do, then arrivals. Uncommitted.
+
+Update 2026-11-30 (owner: "break the confusion, no walls of text"): the three "How Will You See Chefchaouen?" cards now compare the same four rows (time in town, sunset, Akchour full day, best if) instead of paragraphs. Checked 1366, 768, 375. Owner to confirm "Sunset: usually not" on day trips. Uncommitted.
+
+Update 2026-11-30 (owner: "keep it a block text"): comparison rows removed from the visit cards; each card is a short paragraph again with a little more detail. Do not turn these cards into rows or tables. Uncommitted.
+
+Update 2026-11-30 (owner): the three visit cards have a soft gold-cream tint (--cream-2, gold border). Also fixed on phone: day-trip links ran together and "Everything" had lost its first letter. Checked 1366 and 375. Uncommitted.
+
+Update 2026-11-30 (owner): Chefchaouen "Things to Do" cards given the same soft tint as the visit cards. Their text not changed yet (Spanish Mosque time, Akchour time, blog link proposed, awaiting OK). Uncommitted.
+
+Update 2026-11-30 (owner): Chefchaouen day-trip cards centred on laptop and shown as one swipe row on phones (no scrollbar). Checked 1366, 768, 375. Uncommitted.
+
+Update 2026-11-30 (owner): Chefchaouen "Tours with a Night" table replaced by four tour cards (3, 4, 5, 7 days; cards reused from tours/index.html with "N night(s) in Chefchaouen"); 8-day and Casablanca note kept. 4 across / 2x2 / phone swipe. Checked 1366, 768, 375. Uncommitted.
+
+**Update (2026-11-30, Chefchaouen hub, owner: "add only the tours with a night in Chefchaouen") — "Tours with a Night in Chefchaouen" now holds all 29 tours that sleep there** (counted from "Night: Chefchaouen" in each itinerary, 3 to 21 days, ordered by length), as the Rabat/Agadir slider (`.ag-tlist.cc-tlist`: 4 / 3 per view, swipe on phones). Card photo and text come from the tour listing pages; third fact = nights in town. The old Sahara note became an "Ask us / tours by city" line. A new Chefchaouen-overnight tour must be added here. Uncommitted.
+
+Update 2026-11-30 (owner OK): Chefchaouen Things to Do text fixed: Spanish Mosque 20-30 min uphill + unlit path; Akchour "about 50 minutes by road" (card and FAQ); link to the blog guide under the cards. Still open (owner): can a day trip include Akchour (FAQ says yes); Fes drive time 3.5 h vs about 4 h. Next: arrivals with a map. Uncommitted.
+
+Update 2026-11-30 (owner: 29 too many, "only 5 with different length"): Chefchaouen "Tours with a Night" now shows 5 in the same slider: 3-day (Fes), 5-day (Tangier), 7-day (Casablanca), 8-day (Marrakech), 12-day (Agadir). This replaces the "add new overnight tours here" note above. Uncommitted.
+
+Done (2026-11-30): Chefchaouen hub: 'Getting to Chefchaouen' rebuilt as 'How Are You Arriving in Chefchaouen?' (#getting-here, .fs-getting pattern): route map (route-map.mjs key chefchaouen-hub: Tangier, Tetouan, Fes, Rabat, Casablanca) + 4 cards; 'No Airport or Train' and 'To Your Riad' cards merged into the intro; page-scoped scroll offset. Checked 1366, 768, 375. OWNER TO CONFIRM: private drive from Tetouan; Fes drive written '3.5 to 4 h' here while FAQ and day-trip text still say 3.5 h. Next: FAQ + enquiry form. Uncommitted.
+
+Update (2026-11-30, owner confirmed): Fes to Chefchaouen drive is 3.5 h; arrivals card and map now say 3.5 h. This closes the research question on drive time (keep 3.5 h; day-trip timing unchanged).
+
+Update (2026-11-30, owner): Chefchaouen hub arrivals: no private drive from Tetouan, card removed; 3 cards in one row (page-scoped CSS); Tetouan stays on the map only as a small 'On the way' point. Don't offer a Tetouan pick-up. Checked 1366, 768, 375. Uncommitted.
+
+Update (2026-11-30, owner): Chefchaouen hub: 'Why Visit Chefchaouen With Us' section removed (don't propose again); arrival cards tinted cream-2/gold like the How to Visit and Things to Do cards. Checked 1366 and 375. Uncommitted.
+
+Done (2026-11-30): Chefchaouen hub: FAQ (9 questions) + enquiry form (#faq, #enquiry, Rabat pattern, 'Arriving from / Going to') + FAQPage JSON-LD. 'Read Before You Go' blog column replaced by the form (best-time and things-to-do blog links stay inline). FAQ no longer says a day trip can swap time for Akchour (Two Nights/Things to Do wording unchanged). Checked 1366, 768, 375; form message tested without sending. OWNER TO CONFIRM: copy (stairs/bags, children), eclipse 2027 trips (left out), whether day trips can include Akchour (day-trip pages may still say so). Next: longer-tour box and closing banner are already on the page; sitemap, destinations card, links to check. Uncommitted.
+
+Update (2026-11-30, owner confirmed): Chefchaouen day trips CAN include Akchour (swap part of medina time). FAQ answer and JSON-LD say so again; 4-day Fes to Tangier tour offered for a full day. Closes the Akchour question. Uncommitted.
+
+Done (2026-11-30): Chefchaouen hub linked across the site: one sdh-link sentence on the Fes, Tangier and Rabat hubs, both Chefchaouen day trips (intro) and all 29 tours with a night there (end of the arrival day in the itinerary; wording differs for 1 vs 2 nights). Sitemap lastmod 2026-11-30; Destinations card now uses the hub hero (grand-chefchaouen-blue.jpg, also the Tangier day-trip hero). Header/footer, homepage card and Casablanca hub not changed. Checked links at 1366 and 375. A new Chefchaouen-night tour needs the same link. Uncommitted.

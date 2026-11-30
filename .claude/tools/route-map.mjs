@@ -44,6 +44,19 @@ const TRIPS = {
       { at: [-4.01269, 31.07816], icon: 'tent', name: 'Merzouga', note: 'Erg Chebbi dunes', side: 'bottom' },
     ],
   },
+  'chefchaouen-hub': {
+    title: 'Route map: the roads to Chefchaouen from Tangier past Tetouan, from Fes, and from Casablanca through Rabat',
+    legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'Everyone comes by road', textM: 'By road' }, pad: [80, 60, 80, 60], padM: [55, 50, 55, 50],
+    legs: [{ kind: 'car', road: 'tangier-chaouen' }, { kind: 'car', road: 'chefchaouen-day' }, { kind: 'car', road: 'rabat-chaouen' }, { kind: 'car', road: 'casa-rabat' }],
+    stops: [
+      { at: [-5.2684, 35.1688], icon: 'city', name: 'Chefchaouen', note: 'Blue town', side: 'right', sideM: 'left' },
+      { at: [-5.813, 35.7855], icon: 'port', name: 'Tangier', note: 'About 2 h', start: true, side: 'left', sideM: 'left' },
+      { at: [-5.3684, 35.5785], icon: 'arch', name: 'Tetouan', note: 'On the way', side: 'right', sideM: 'right', mini: true },
+      { at: [-5.0003, 34.0331], icon: 'minaret', name: 'Fes', note: 'About 3.5 h', start: true, side: 'right', sideM: 'bottom' },
+      { at: [-6.8361, 34.0170], icon: 'kasbah', name: 'Rabat', note: 'About 4 h', start: true, side: 'top', sideM: 'top' },
+      { at: [-7.61988, 33.60724], icon: 'hotel', name: 'Casablanca', note: '5 h or more', start: true, side: 'bottom', sideM: 'right' },
+    ],
+  },
   'fes-hub': {
     title: 'Route map: arriving in Fes by air or train, from Marrakech through the Merzouga desert, or from Tangier through Chefchaouen',
     legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: '3 days by the desert', textM: '3 days' }, pad: [90, 60, 110, 40], padM: [55, 45, 45, 45],
