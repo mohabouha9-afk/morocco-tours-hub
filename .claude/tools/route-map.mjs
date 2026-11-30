@@ -80,6 +80,32 @@ const TRIPS = {
       { at: [-4.01269, 31.07816], icon: 'tent', name: 'Merzouga desert', nameM: 'Merzouga', note: '3 days or more', side: 'bottom', sideM: 'bottom' },
     ],
   },
+  'rabat-city': {
+    title: 'Route map of the Rabat city tour: Chellah, the Hassan Tower, the Kasbah of the Udayas and the medina',
+    legend: [], compassM: 'topleft', chip: { at: 0.4, text: 'A few minutes between stops', textM: 'Short drives' }, pad: [90, 90, 90, 90], padM: [55, 50, 50, 50],
+    legs: [{ kind: 'car', road: 'rabat-city' }],
+    stops: [
+      { at: [-6.8206, 34.0069], icon: 'ruins', name: 'Chellah', note: 'Ruins and gardens', start: true, side: 'right', sideM: 'right' },
+      { at: [-6.8228, 34.0242], icon: 'minaret', name: 'Hassan Tower', note: 'And the Mausoleum', side: 'right', sideM: 'right' },
+      { at: [-6.8363, 34.0306], icon: 'kasbah', name: 'Kasbah of the Udayas', nameM: 'Kasbah', note: 'River terrace', side: 'top', sideM: 'top' },
+      { at: [-6.8350, 34.0252], icon: 'souk', name: 'Medina', note: 'Rue des Consuls', side: 'left', sideM: 'left' },
+      { at: [-6.8368, 34.0163], icon: 'city', name: 'Rabat-Ville station', nameM: 'Station', note: 'Pick-up point', side: 'left', sideM: 'bottom' },
+    ],
+  },
+  'rabat-hub': {
+    title: 'Route map: passing through Rabat from Casablanca, on to Fes by Meknes and Volubilis, north to Chefchaouen and Tangier, or south to Marrakech',
+    legend: [], tall: true, compassM: 'topleft', chip: { at: 0.5, text: 'Casablanca about 1 h 15', textM: '1 h 15' }, pad: [40, 60, 30, 60], padM: [28, 45, 28, 55],
+    legs: [{ kind: 'car', road: 'casa-rabat' }, { kind: 'car', road: 'rabat-meknes-fes' }, { kind: 'car', road: 'rabat-chaouen' }, { kind: 'car', road: 'rabat-tangier' }, { kind: 'car', road: 'rabat-marrakech' }],
+    stops: [
+      { at: [-6.8361, 34.0170], icon: 'minaret', name: 'Rabat', note: 'Stop here', start: true, side: 'left', sideM: 'left' },
+      { at: [-7.61988, 33.60724], icon: 'city', name: 'Casablanca', note: 'About 1 h 15', side: 'left', sideM: 'bottom' },
+      { at: [-5.5547, 34.0740], icon: 'ruins', name: 'Volubilis', note: 'Roman ruins', side: 'top', sideM: 'top' },
+      { at: [-5.0003, 34.0331], icon: 'arch', name: 'Fes', note: 'About 2 h 20', side: 'bottom', sideM: 'bottom' },
+      { at: [-5.2684, 35.1688], icon: 'kasbah', name: 'Chefchaouen', note: 'About 4 h 15', side: 'right', sideM: 'right' },
+      { at: [-5.8130, 35.7855], icon: 'port', name: 'Tangier', note: 'About 2 h 50', side: 'left', sideM: 'left' },
+      { at: [-8.0089, 31.6295], icon: 'hotel', name: 'Marrakech', note: 'About 3 h 40', side: 'right', sideM: 'right' },
+    ],
+  },
   agafay: {
     title: 'Route map: Marrakech to the Agafay desert camp',
     legend: [], compassM: 'topleft', chip: { at: 0.45, text: '40 min drive' }, legs: [{ kind: 'car', road: 'agafay' }],

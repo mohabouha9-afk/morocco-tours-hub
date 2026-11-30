@@ -983,3 +983,45 @@ Update (2026-11-30): owner confirmed the Casablanca hub layover minimum stays "a
 Done (2026-11-30): Casablanca hub: "Want Casablanca in a longer tour?" box + closing banner "Plan Your Time in Casablanca" (homepage caravan photo). Owner to confirm copy. Next: section menu, sitemap, destinations card, links. Uncommitted.
 
 Done (2026-11-30): Casablanca hub finished: section menu (6 chips), sitemap entry, Destinations card, links from the Casablanca tours page, mosque tour, transfer and both Casablanca blog posts. Header/footer menu not touched (needs owner OK). Menu clicks checked at 1366, no sideways scroll at 375. Committed at the owner's request.
+
+**Research (2026-11-30, Rabat destination page):** next page after Casablanca, nothing built. Demand comparison, competitors, worries and proposed page in `.claude/research/rabat-hub-research-2026-11-30.md`. Awaiting 4 owner answers (stopover transfer, city day, Rabat pick-up, day trips).
+
+Done 2026-11-30: Rabat hub, section 1 only (destinations/rabat.html, built from the Casablanca shell: header/footer, hero "The calm capital", 4 facts: stay 1 day / Casablanca about 1 h 15 / Fes about 2 h 30 / museums shut Tuesday). Hero = rabat-mohammed-vi-tower.jpg as a stand-in (portrait, crops badly on laptop); free Unsplash options offered, not downloaded: unsplash.com/photos/QOse_cZFWzo, LsSwr8cqhwc, mbbC1JnzIxg. Not in sitemap, not linked yet. Owner to confirm: Tuesday museum closing, and the 4 service questions in the research file (needed before section 3).
+
+Update 2026-11-30: Rabat hub section 2 "Why Rabat?" added (same layout as Why Casablanca; honest line: for souks and a big medina, stay in Fes or Marrakech). Next is section 3 "How are you seeing Rabat?", which needs the 4 service answers.
+
+Update 2026-11-30: Rabat hub section 3 is now "Morocco Tours & Services in Rabat" (replaces the proposed "How are you seeing Rabat?"): one slider row, 2 Rabat desert tours then 4 enquiry cards (city tour, Meknes & Volubilis day trip, stop on your way, airport transfer). CSS .rb-tlist. OWNER TO CONFIRM the 4 services are really offered, plus "Luggage stays in the car" and Rabat-Sale airport pick-up.
+
+Update 2026-11-30: owner confirmed ("Yes, all four") the Rabat services: city tour, Meknes & Volubilis day trip, stop on the way, airport transfer.
+
+Update 2026-11-30: Rabat hub section 4 "Your Rabat Day" (#rabat-day, reuses .dt-prog, new .rb-day): Chellah 1h30, Hassan Tower+Mausoleum 45 min, Kasbah of the Udayas 1h, medina 1h; half-day and Tuesday notes; city tour enquiry. OWNER TO CONFIRM the visit times (my estimates), free kasbah entry, Chellah open Tuesday (third-party sources).
+
+Update 2026-11-30: Rabat "Your Rabat Day" side box is now a "Note" with bullets (half day, Tuesday), then the city tour recommendation and button.
+
+Update 2026-11-30: Rabat "Note" card background changed to soft sand (--sand #f7f1e6).
+
+Update 2026-11-30: Rabat "Your Rabat Day" intro rewritten to explain who the route is for, the 4 h 15 of visits plus lunch and rides, and self-guided or with our driver.
+
+Update 2026-11-30: researched the Rabat private city tour page (.claude/research/rabat-city-tour-research-2026-11-30.md). Not built; awaiting owner OK and 4 answers.
+
+Update 2026-11-30: owner answered for the Rabat city tour (both lengths, English local guide, Casablanca start, both stations). Ready to build; photos need an OK.
+
+Done 2026-11-30: built tours/rabat-private-city-tour.html (day-trip layout; new "Where Do You Start?" cards, half/full day programme switch .rc-switch, "Which Day Are You Coming?" notes, route map rabat-city; form has Start from + Length). Rabat hub card and button link to it; added to sitemap. Photos are stand-ins from existing Rabat images (no Chellah/kasbah lanes; free Unsplash candidates in the research file await OK). OWNER TO CONFIRM: visit times and full-day programme, start from Casablanca at 08:30, medina riad meeting at the gate, "we tell you if a sight is closed", water in the car, Chellah 70 MAD, lunch about EUR 10-15, end in another city, Sale add-on. Casablanca hub "Rabat Day Trip" card still goes to contact. Uncommitted.
+
+Update 2026-11-30: owner approved three free Unsplash photos (Unsplash License checked on each page): rabat-chellah-ruins.jpg (soufiane koraichi, LsSwr8cqhwc) = city tour hero and its hub card; rabat-udayas-ocean.jpg (Fahad Al Rabbani Jillani, mbbC1JnzIxg) = tour gallery; rabat-hassan-tower-esplanade.jpg (Hongbin, QOse_cZFWzo) = Rabat hub hero. Still no kasbah-lanes photo. Replaces the stand-in note above.
+
+Update 2026-11-30: Casablanca hub "Rabat Day Trip" card now opens the Rabat city tour page (Chellah image, "View Details").
+
+Update 2026-11-30: Rabat hub sections "Rabat on Your Way" (#on-your-way: tall route map rabat-hub + 4 drive cards to WhatsApp) and "Rabat Month by Month" (climate from climatestotravel 1991-2020) added after "Your Rabat Day". Owner to confirm: bags stay in car, the Meknes/Volubilis route with a Rabat stop the same day, drive times. Still open: FAQ + form, longer-tour box + banner, section menu, sitemap, destinations card, links. Uncommitted.
+
+Update 2026-11-30: Marrakech (about 3 h 40) added to the Rabat hub map (road rabat-marrakech). Map only, no card or text change.
+
+Update 2026-11-30 (owner): removed the four cards under the Rabat hub map and the whole "Rabat Month by Month" section; added a fifth key fact "Best March to May / October and November too" (.trust--five). Do not bring Month by Month back on this page.
+
+Update 2026-11-30 (owner: "just 4 key facts"): removed the "Museums shut Tuesday" fact (still said in Your Rabat Day) and the five-column CSS; facts are Stay 1 day, Casablanca, Fes, Best March to May.
+
+Update 2026-11-30: Rabat hub FAQ (9 questions, FAQPage JSON-LD) + enquiry form with "Arriving from / Going to", after the map (same layout as Casablanca). OWNER TO CONFIRM: free kasbah entry, airport/station pick-up, luggage stays in car. Still open: longer-tour box, banner, section menu, sitemap, destinations card, links.
+
+Update 2026-11-30: Rabat hub longer-tour box + closing banner "Plan Your Rabat Day" added after the FAQ (Casablanca pattern). Still open: section menu, sitemap, destinations card, links. Uncommitted.
+
+Update 2026-11-30: Rabat hub made reachable: section menu (tbar), sitemap entry, card on destinations/index.html, links from the Casablanca hub, both 3-day Rabat desert tours and the Rabat blog post. Header/footer menus NOT changed. Uncommitted.

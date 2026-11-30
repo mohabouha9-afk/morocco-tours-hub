@@ -3365,3 +3365,47 @@ body.page-swap { background: #fffdf9; }
 
 /* Agadir hub: "How Many Days", three cards */
 @media (min-width: 761px) { .fs-days.ag-days .happart__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
+
+/* Rabat hub: two tours then four services in one slider row (swipe on phones) */
+@media (max-width: 640px) { .fs-tlist.ag-tlist.rb-tlist .htours__list { grid-template-columns: repeat(6, 80%); } }
+
+/* Rabat hub: "Your Rabat Day", route timeline with a side note box */
+.rb-day__grid { display: grid; gap: 20px; margin-top: 22px; }
+.rb-day .dt-prog__n { box-shadow: 0 0 0 4px #fffdf9; }
+.rb-day__side { display: flex; flex-direction: column; align-items: flex-start; background: var(--sand, #f7f1e6); }
+.rb-day__side h3 { margin: 0 0 10px; }
+.rb-day__side ul { margin: 0 0 18px; padding-left: 18px; display: grid; gap: 8px; font-size: .88rem; line-height: 1.7; color: var(--ink); }
+.rb-day__side li::marker { color: var(--gold); }
+.rb-day__side p { margin: 0 0 18px; font-size: .88rem; line-height: 1.7; color: var(--ink); }
+.rb-day__side .hdest__btn { margin-top: auto; }
+@media (min-width: 900px) { .rb-day__grid { grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; align-items: stretch; } }
+
+/* Rabat city tour: "Where do you start" cards, half/full day switch, day-of-week notes */
+.rc-start { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rc-start li { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 12px; align-content: start; padding: 16px 18px; }
+.rc-start svg { grid-row: span 3; width: 22px; height: 22px; color: var(--gold); }
+.rc-start h3 { margin: 0 0 4px; font-size: .86rem; }
+.rc-start b { font-size: .8rem; font-weight: 600; color: var(--gold-deep); }
+.rc-start p { margin: 4px 0 0; font-size: .84rem; line-height: 1.6; color: var(--muted); }
+.rc-switch { display: inline-flex; gap: 4px; margin: 0 0 12px; padding: 4px; background: #fff; border: 1px solid var(--line); border-radius: 999px; }
+.rc-switch[hidden] { display: none; }
+.rc-switch button { padding: 9px 22px; border: 0; border-radius: 999px; background: transparent; font: inherit; font-size: .82rem; font-weight: 600; color: var(--ink); cursor: pointer; }
+.rc-switch button:hover { color: var(--gold-deep); }
+.rc-switch button:active { opacity: .7; }
+.rc-switch button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.rc-switch button[aria-pressed="true"] { background: var(--gold); color: var(--navy-deep); }
+.rc-plan + .rc-plan { margin-top: 24px; }
+.rc-plan[hidden] { display: none; }
+.rc-plan__sub { margin: 0 0 12px; font-size: .86rem; color: var(--muted); }
+.rc-switch:not([hidden]) ~ .rc-plan { margin-top: 0; }
+.rc-switch:not([hidden]) ~ .rc-plan .rc-plan__h { display: none; }
+.rc-days { margin: 0; display: grid; gap: 10px; }
+.rc-days > div { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 12px; font-size: .86rem; line-height: 1.6; }
+.rc-days dt { font-weight: 600; color: var(--gold-deep); }
+.rc-days dd { margin: 0; color: var(--ink); }
+@media (max-width: 640px) { .rc-start { grid-template-columns: 1fr; } .rc-days > div { grid-template-columns: 1fr; gap: 0; } }
+.dt-form__row.rc-form3 { grid-template-columns: minmax(0, 1.35fr) minmax(0, .85fr) minmax(0, 1fr); gap: 8px; }
+@media (max-width: 480px) { .dt-form__row.rc-form3 { grid-template-columns: 1fr 1fr; } .rc-form3 .form-field:first-child { grid-column: 1 / -1; } }
+.page-hero__bg img.rc-hero { object-position: 22% 24%; }
+.page-hero__bg img.rb-hero { object-position: 60% 24%; }
+

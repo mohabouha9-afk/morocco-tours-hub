@@ -404,3 +404,20 @@ function moroccoForm(form) {
   }, { rootMargin: '-140px 0px -55% 0px' });
   Object.keys(map).forEach(function (id) { io.observe(document.getElementById(id)); });
 })();
+
+/* Half day / full day switch (.rc-switch): without JS both programmes stay visible */
+(function () {
+  var box = document.querySelector('.rc-switch');
+  if (!box) return;
+  var btns = box.querySelectorAll('button[data-show]'), plans = document.querySelectorAll('.rc-plan');
+  var sel = document.getElementById('dt-length');
+  function show(k) {
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-show') === k); });
+    plans.forEach(function (p) { p.hidden = p.getAttribute('data-plan') !== k; });
+    if (sel) sel.selectedIndex = k === 'full' ? 1 : 0;
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-show')); }); });
+  if (sel) sel.addEventListener('change', function () { show(sel.selectedIndex ? 'full' : 'half'); });
+  box.hidden = false;
+  show('half');
+})();
