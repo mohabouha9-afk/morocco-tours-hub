@@ -949,3 +949,5 @@ Update (2026-11-30): Agadir arrivals map: added Zagora desert (about 7 h, OSRM) 
 **Done 2026-11-30 (Agadir hub linked):** added to sitemap.xml, an Agadir card on destinations/index.html, and links from tours/morocco-tours-from-agadir.html, destinations/marrakech.html and destinations/essaouira.html (arrival cards). Header/footer menus not changed (needs owner OK). Uncommitted.
 
 **Done 2026-11-30 (city hubs "longer tour" box):** added the `dtl-combine` box (tailored "Want X in a longer tour?") above the closing banner on destinations agadir, fes and tangier; the other destination pages already had one. Uncommitted.
+
+Done (2026-11-30): Agadir hub: added the section menu (.tbar, Fes pattern) after "Why Agadir?": Tours, Day Trips, Up the Coast, Things to Do, How Many Days, Getting Here, Month by Month. Checked 1366, 768, 375.
