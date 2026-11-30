@@ -909,3 +909,43 @@ Update (2026-11-29) — Marrakech FAQ + enquiry form (owner: "FAQ and unquiry fo
 Update (2026-11-29) — Marrakech hub: owner asked to remove the "Which Desert Is for You?" table. Section deleted (shared sdh-deserts CSS kept, used elsewhere). Not committed.
 
 Update (2026-11-30) — Marrakech hub: tried a navy "which desert?" box under Agafay; owner had it removed. Do not propose it again. Since the table removal, the page body has no links to the Merzouga or Erg Chigaga & Zagora guides.
+
+Done (2026-11-30): Agadir hub started: new destinations/agadir.html, section 1 only (hero + 4 key facts, photo agadir-oufella-beach.jpg, order approved). Owner to confirm: airport "about 45 min", winter "about 21°C", photo (only 748px wide, soft on laptop). Not yet in sitemap, destinations index or menus; add when the page is complete. Uncommitted.
+
+Update (2026-11-30): Agadir hub: weather key fact is now "Mild all year" (about 21°C winter, 27°C summer days); section 2 "Why Agadir?" built. Section menu (tbar) to add once later sections exist. Next: section 3 day trips (owner questions open). Uncommitted.
+
+Update (2026-11-30): Agadir hub: "Why Agadir?" title and gold rule centred like "Why Fes?" (paragraphs stay left). Uncommitted.
+
+Update (2026-11-30): Agadir hub: section 3 "Our Morocco Tours from Agadir" built (intro covers the Sahara/Merzouga; cards 3-day, 4-day, 6-day coast; button to all 5 tours). Owner moved tours ahead of day trips. Owner to confirm the choice of three cards. Uncommitted.
+
+Update (2026-11-30): Agadir hub tours section now shows all 5 tours (3, 4, 5, 6, 12 days) in the homepage slider: 4 per view with gold arrows on laptop, 3 on tablet, swipe on phones with an end arrow link (class .ag-tlist). This replaces the three-card choice. Uncommitted.
+
+**Done (2026-11-30) — Agadir day trips** (owner: 4 most booked, cards linking to the contact form): `#day-trips` `.tg-list--trips .ag-trips` after the tours: Paradise Valley, sand dunes quad/sandboarding, Taroudant & Tiout, Souss-Massa 4x4; each links to contact.html ("Send Enquiry"; no pages yet). Navy name blocks until photos approved. Choice rests on GetYourGuide counts (research); Taroudant is a judgment pick. Owner to confirm: they run all four, quad partner, pick-up wording, 5-star rows. Uncommitted.
+
+**Update (2026-11-30) — Agadir day-trip photos** (owner approved download): Pexels, no credit: paradise-valley-cliff-jump (16788644, Jawad Ijmek), taroudant-ramparts (36685468, Damien Paye), tiznit-coast-cliffs (36063361, mouad simou; stand-in for Souss-Massa, not the park). Sand dunes keeps the name block: no verified Agadir photo, owner or quad-partner photo wanted. Uncommitted.
+
+Done (2026-11-30): Agadir hub: section 5 "Up the Coast from Agadir" (#coast, .ag-coast) built: Taghazout, Imsouane (enquiry links), Essaouira (hub link), text link to the 6-day tour; drive times from OSRM research, no stars. Checked 1366, 768, 375. Owner to confirm: Taghazout and Imsouane run as private day trips. Next: Things to Do in Agadir. Uncommitted.
+
+Done (2026-11-30): Agadir hub: section 6 "Things to Do in Agadir" (#things-to-do, .ag-todo, Essaouira icon-card pattern, no photos, no booking): Oufella, Souk El Had, beach, marina and boat trips, hammam, Crocoparc. Taghazout evening dropped (already in "Up the Coast"). 3/2 columns, phone swipe. Checked 1366, 768, 375. Owner to confirm: the copy, boat trips and Crocoparc. Next: How Many Days? Uncommitted.
+
+Update (2026-11-30): Agadir hub "Things to Do": owner wanted organised paragraphs instead of cards. Now four titled paragraphs (hill, Souk El Had, beach/marina/boats, grey days and children), .ag-todo__cols, 2 columns, 1 on phones. Checked 1366 and 375. Copy to confirm. Uncommitted.
+
+Done (2026-11-30): Agadir hub: section 7 "How Many Days in Agadir?" (#how-many-days, Fes/Marrakech .fs-days cards, no new CSS): one, three, five, seven or more days with links. Checked 1366, 768, 375, links 200. Copy to confirm. Next: How Are You Arriving? (airport, cruise port, Marrakech, Essaouira, route map; airport transfer and cruise pick-up still unconfirmed). Uncommitted.
+
+Update (2026-11-30): Agadir hub "How Many Days": owner removed the seven-days card and merged one and two days. Now three cards (One or Two, Three, Five), three across from 761px. Checked 1366, 768, 375. Copy to confirm. Uncommitted.
+
+Done (2026-11-30): Agadir hub: section 8 "How Are You Arriving in Agadir?" (#getting-here, Fes .fs-getting pattern + route map key agadir-hub, new route essaouira-agadir): plane, cruise ship, from Marrakech (4-day tour), from Essaouira. Owner confirmed airport and cruise-port pick-up. Owner to confirm: private drive from Essaouira, "shape the day around your sailing time", copy. Checked 1366 and 375. Next: Month by Month. Uncommitted.
+
+Update (2026-11-30): Agadir arrivals map: added Zagora desert (about 7 h, OSRM) and Merzouga desert ("3 days or more"), road drawn Agadir - Zagora - Merzouga (routes agadir-zagora, zagora-merzouga). Labels repositioned; checked 1366 and 375. Uncommitted.
+
+**Done 2026-11-30 (Agadir hub, section 9):** added "Agadir Month by Month" after the arrivals map in `destinations/agadir.html` (same table as Fes/Marrakech, 4 rows, air + sea temperatures from climatestotravel via the research file). Checked 1366/768/375. Uncommitted. Next: "Why Visit Agadir With Us".
+
+**Update 2026-11-30 (Agadir hub):** owner skipped section 10 "Why Visit Agadir With Us"; do not propose it again for this page. Next: section 11, FAQ + enquiry form.
+
+**Done 2026-11-30 (Agadir hub, section 11):** FAQ (7 questions) + enquiry form + FAQPage JSON-LD in `destinations/agadir.html` (Fes/Marrakech pattern). Owner to confirm: Taghazout pick-up, free cancellation up to 24 h for Agadir, alcohol sold in some supermarkets. Uncommitted. Left: closing banner, sitemap, destinations/index.html card.
+
+**Done 2026-11-30 (Agadir hub, section 12):** closing banner "Plan Your Days in Agadir" (photo taghazout-surfers-sunset, not a hero use) added to `destinations/agadir.html`. Page sections complete, uncommitted. Left: sitemap.xml, destinations/index.html card, links in from the Agadir tours page and Essaouira/Marrakech hubs; header/footer menu only with owner OK.
+
+**Done 2026-11-30 (Agadir hub linked):** added to sitemap.xml, an Agadir card on destinations/index.html, and links from tours/morocco-tours-from-agadir.html, destinations/marrakech.html and destinations/essaouira.html (arrival cards). Header/footer menus not changed (needs owner OK). Uncommitted.
+
+**Done 2026-11-30 (city hubs "longer tour" box):** added the `dtl-combine` box (tailored "Want X in a longer tour?") above the closing banner on destinations agadir, fes and tangier; the other destination pages already had one. Uncommitted.

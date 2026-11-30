@@ -68,6 +68,18 @@ const TRIPS = {
       { at: [-5.0003, 34.0331], icon: 'minaret', name: 'Fes', note: 'Private transfer', start: true, side: 'right', sideM: 'left' },
     ],
   },
+  'agadir-hub': {
+    title: 'Route map: arriving in Agadir by plane or cruise ship, from Marrakech by road, down the coast from Essaouira, with the road on to the Zagora and Merzouga deserts',
+    legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'About 3 h from Marrakech', textM: '3 h' }, pad: [90, 60, 110, 40], padM: [90, 70, 40, 40],
+    legs: [{ kind: 'car', road: 'agadir-mk' }, { kind: 'car', road: 'essaouira-agadir' }, { kind: 'car', road: 'agadir-zagora' }, { kind: 'car', road: 'zagora-merzouga' }],
+    stops: [
+      { at: [-9.5981, 30.4278], icon: 'port', name: 'Agadir', note: 'Airport and cruise port', side: 'bottom', sideM: 'bottom' },
+      { at: [-8.0089, 31.6295], icon: 'minaret', name: 'Marrakech', note: 'About 3 h', start: true, side: 'right', sideM: 'right' },
+      { at: [-9.7700, 31.5125], icon: 'port', name: 'Essaouira', note: 'About 3 h', start: true, side: 'left', sideM: 'top' },
+      { at: [-5.838, 30.3326], icon: 'palm', name: 'Zagora desert', note: 'About 7 h', side: 'bottom', sideM: 'bottom' },
+      { at: [-4.01269, 31.07816], icon: 'tent', name: 'Merzouga desert', nameM: 'Merzouga', note: '3 days or more', side: 'bottom', sideM: 'bottom' },
+    ],
+  },
   agafay: {
     title: 'Route map: Marrakech to the Agafay desert camp',
     legend: [], compassM: 'topleft', chip: { at: 0.45, text: '40 min drive' }, legs: [{ kind: 'car', road: 'agafay' }],

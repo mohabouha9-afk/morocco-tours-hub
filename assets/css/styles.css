@@ -3251,8 +3251,8 @@ body.page-swap { background: #fffdf9; }
 @media (max-width: 640px) { .site2 .tg-doors .tg-lead { font-size: .84rem; line-height: 1.65; } }
 
 /* Fes hub: "Why Fes?" title centred; "Start With the Medina" = one featured medina-tour card, photo beside the sights */
-#fs-intro-title { text-align: center; }
-#fs-intro-title::after { margin-left: auto; margin-right: auto; }
+#fs-intro-title, #ag-intro-title { text-align: center; }
+#fs-intro-title::after, #ag-intro-title::after { margin-left: auto; margin-right: auto; }
 .fs-start { scroll-margin-top: 96px; }
 .site2 .fs-start .head-row { text-align: left; align-items: flex-start; }
 .site2 .fs-start .head-row h2::after { margin-left: 0; }
@@ -3337,3 +3337,27 @@ body.page-swap { background: #fffdf9; }
 .site2 .hub-led p.hub-lead { max-width: none; margin: 18px 0 0; font-size: .95rem; line-height: 1.85; text-align: left; color: var(--ink); }
 @media (max-width: 640px) { .site2 .hub-led p.hub-lead { font-size: .9rem; line-height: 1.8; } }
 @media (min-width: 761px) { .site2 .hub-led .htours__head--corner p.hub-lead { padding-right: 240px; } }
+
+/* Agadir hub: all five tours in the homepage slider (4 per view on laptop, 3 on tablet, swipe on phones) inside the .fs-tlist layout */
+@media (min-width: 641px) { .fs-tlist.ag-tlist .htours__list { grid-template-columns: none; grid-auto-columns: calc((100% - 60px) / 4); } .fs-tlist.ag-tlist .htours__list > li:nth-child(3) { grid-column: auto; justify-self: stretch; width: auto; } }
+@media (min-width: 641px) and (max-width: 1100px) { .fs-tlist.ag-tlist .htours__list { grid-auto-columns: calc((100% - 40px) / 3); } }
+@media (max-width: 640px) { .fs-tlist.ag-tlist .htours__list { grid-template-columns: repeat(5, 80%) 34%; } }
+
+/* Agadir hub: day-trip name blocks until photos are approved */
+.ag-trips .htour__media .ag-ph { display: flex; height: 150px; align-items: center; justify-content: center; padding: 12px; background: var(--navy); color: #fff; font-family: var(--serif); font-size: 1.35rem; text-align: center; }
+.ag-trips .htour__media img[src$="paradise-valley-cliff-jump.jpg"] { object-position: 50% 30%; }
+
+/* Agadir hub: "Up the Coast", three place cards in the .fs-tlist layout (no end card on phones) */
+@media (max-width: 640px) { .fs-tlist.ag-coast .htours__list { grid-template-columns: repeat(3, 80%); } }
+.ag-coast .htour__media img[src$="imsouane-surf-waves.jpg"] { object-position: 50% 70%; }
+.ag-coast .htour__media img[src$="taghazout-beach-cafes.jpg"] { object-position: 50% 60%; }
+
+/* Agadir hub: "Things to Do" as titled paragraphs, two columns, one on phones */
+.ag-todo__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 56px; }
+.ag-todo__cols > div { border-top: 1px solid var(--line); padding-top: 20px; }
+.ag-todo__cols h3 { margin: 0 0 8px; font-size: 1.05rem; }
+.ag-todo__cols p { margin: 0; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+@media (max-width: 760px) { .ag-todo__cols { grid-template-columns: 1fr; gap: 22px; } .ag-todo__cols p { font-size: .9rem; line-height: 1.8; } }
+
+/* Agadir hub: "How Many Days", three cards */
+@media (min-width: 761px) { .fs-days.ag-days .happart__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
