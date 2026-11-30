@@ -3291,6 +3291,10 @@ body.page-swap { background: #fffdf9; }
 @media (min-width: 1025px) { .fs-tlist.fs-trips .htours__list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 641px) and (max-width: 1024px) { .fs-tlist.fs-trips .htours__list > li:nth-child(3) { grid-column: auto; justify-self: stretch; width: auto; } }
 @media (max-width: 640px) { .fs-tlist.fs-trips .htours__list { grid-template-columns: repeat(4, 80%); } }
+/* Casablanca hub: five service cards, 3 + 2 centred on laptop, 2 + 2 + 1 on tablet, swipe on phones */
+@media (min-width: 1025px) { .fs-tlist.fs-trips.cb-services .htours__list { grid-template-columns: repeat(6, minmax(0, 1fr)); } .fs-tlist.cb-services .htours__list > li { grid-column: span 2; } .fs-tlist.cb-services .htours__list > li:nth-child(4) { grid-column: 2 / span 2; } }
+@media (min-width: 641px) and (max-width: 1024px) { .fs-tlist.fs-trips.cb-services .htours__list > li:nth-child(5) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 10px); } }
+@media (max-width: 640px) { .fs-tlist.fs-trips.cb-services .htours__list { grid-template-columns: repeat(5, 80%); } }
 /* Fes hub: "How Many Days": left title and intro, four in a row on laptop */
 .site2 .fs-days .happart__head { text-align: left; align-items: flex-start; }
 .fs-days .happart__head h2::after { margin-left: 0; }

@@ -969,3 +969,17 @@ Update (2026-11-30): Casablanca hub: tours slider heading is now "Morocco Tours 
 Done (2026-11-30): Casablanca hub: section 5 "Our Services in Casablanca" (owner asked for day trips + private transfers in cards): Rabat Day Trip, El Jadida Day Trip, Casablanca Airport Transfer, Casablanca to Marrakech Transfer; Fes fs-trips 4-card layout; first three go to contact, last to the transfer page. El Jadida has a navy placeholder (.cb-services .ag-ph) until a free-licence photo is approved. Checked 1366 (screenshot), 768 and 375 (measurements). Owner to confirm copy, "Azemmour if you like", "met at arrivals". Next: "On a Layover or a Cruise?"; section menu later. Uncommitted.
 
 Update (2026-11-30): Casablanca hub: El Jadida card photo: owner approved Pexels 6608895 (Tom D’Arby, location tagged El Jadida, no credit shown), saved as el-jadida-medina-lane.jpg; placeholder and its extra CSS selector removed. Checked on a narrow pane. Uncommitted.
+
+Update (2026-11-30): Casablanca hub: owner chose one "Layover or Cruise Visit" card in "Our Services in Casablanca" instead of a separate "On a Layover or a Cruise?" section. Five cards (.cb-services: 3 + 2 laptop, 2 + 2 + 1 tablet, swipe phone), one new lead sentence, photo reuses casablanca.webp. Checked 1366, 768, 375. Owner to confirm copy, "From 6 hours" and the photo. Uncommitted.
+
+Done (2026-11-30): Casablanca hub: section 6 "Things to Do in Casablanca", short box like Tangier (.sdh-near.tg-todo) with a button to the blog guide. Checked 1366, 768, 375. Owner to confirm copy. Next: "How Many Days?" (ask first: the box already points to the blog for it). Uncommitted.
+
+Done (2026-11-30): Casablanca hub: "Casablanca Month by Month" table (4 rows, Agadir/Fes .tg-months pattern, climate from research file). Owner skipped "How Many Days?" and "How Are You Arriving?" (answer Fes/Tangier arrival in the FAQ). Checked 1366, 768, 375. Owner to confirm copy. Next: FAQ + enquiry form. Uncommitted.
+
+Done (2026-11-30): Casablanca hub: FAQ (8 questions incl. Fes/Tangier arrival) + enquiry form (#faq, #enquiry, Agadir pattern) + FAQPage JSON-LD. Checked 1366 (screenshot), 768 and 375 (measurements); form not test-sent. Owner to confirm copy, "about 6 hours" layover minimum (the mosque tour page says about 7), train links, late-arrival wording. Next: "Want Casablanca in a longer tour?" box + closing banner, section menu, then sitemap, destinations card and links. Uncommitted.
+
+Update (2026-11-30): owner confirmed the Casablanca hub layover minimum stays "about 6 hours" (card and FAQ). The mosque tour page FAQ still says about 7; not changed.
+
+Done (2026-11-30): Casablanca hub: "Want Casablanca in a longer tour?" box + closing banner "Plan Your Time in Casablanca" (homepage caravan photo). Owner to confirm copy. Next: section menu, sitemap, destinations card, links. Uncommitted.
+
+Done (2026-11-30): Casablanca hub finished: section menu (6 chips), sitemap entry, Destinations card, links from the Casablanca tours page, mosque tour, transfer and both Casablanca blog posts. Header/footer menu not touched (needs owner OK). Menu clicks checked at 1366, no sideways scroll at 375. Committed at the owner's request.
