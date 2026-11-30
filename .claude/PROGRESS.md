@@ -951,3 +951,21 @@ Update (2026-11-30): Agadir arrivals map: added Zagora desert (about 7 h, OSRM) 
 **Done 2026-11-30 (city hubs "longer tour" box):** added the `dtl-combine` box (tailored "Want X in a longer tour?") above the closing banner on destinations agadir, fes and tangier; the other destination pages already had one. Uncommitted.
 
 Done (2026-11-30): Agadir hub: added the section menu (.tbar, Fes pattern) after "Why Agadir?": Tours, Day Trips, Up the Coast, Things to Do, How Many Days, Getting Here, Month by Month. Checked 1366, 768, 375.
+
+**Research (2026-11-30, Casablanca destination page):** new page, nothing built. Demand, competitors, traveller worries and proposed structure in `.claude/research/casablanca-hub-research-2026-11-30.md`. Awaiting owner answers (day trips, layover, cruise port, airport transfer).
+
+Done (2026-11-30): Casablanca hub: owner approved the structure and confirmed they run Rabat/El Jadida day trips, layover tours with airport pick-up and drop-off, cruise-port pick-up and airport-to-hotel transfers. New destinations/casablanca.html, section 1 only (hero + 4 key facts, navy hero until a photo is approved). Checked 1366, 768, 375. Not in sitemap or linked yet. Copy to confirm. Uncommitted.
+
+Update (2026-11-30): Casablanca hub banner: owner approved Pexels 33143809 (Walid Ahmad, no credit), saved as casablanca-hassan-ii-sunset.jpg, crop hp-45. Checked 1366 (crop) and 375. Uncommitted.
+
+Done (2026-11-30): Casablanca hub: section 2 "Why Casablanca?" (title centred like Fes/Agadir). Checked 1366, 768, 375. Owner to confirm copy. Next: section menu once later sections exist, then the Hassan II Mosque and city tour card. Uncommitted.
+
+Done (2026-11-30): Casablanca hub: section 3 "Hassan II Mosque & City Tour" feature card (reuses the Fes fs-start card, tour hero casablanca.webp, 6 sights, link to the city tour; no price). Checked 1366, 768, 375. Owner to confirm copy. Next: "Our Morocco Tours from Casablanca" slider; section menu once later sections exist. Uncommitted.
+
+Done (2026-11-30): Casablanca hub: section 4 "Our Morocco Tours from Casablanca" slider (Agadir ag-tlist layout): 4, 6, 7, 8 days and the 10-day round trip (picked over the 10-day to Marrakech because it ends in Casablanca), tour-page hero photos, view-all to the Casablanca tours page. Checked 1366, 768, 375. Owner to confirm copy and the airport-start line. Next: Day Trips from Casablanca (Rabat, El Jadida); section menu once later sections exist. Uncommitted.
+
+Update (2026-11-30): Casablanca hub: tours slider heading is now "Morocco Tours from Casablanca" (owner: without "Our"). Uncommitted.
+
+Done (2026-11-30): Casablanca hub: section 5 "Our Services in Casablanca" (owner asked for day trips + private transfers in cards): Rabat Day Trip, El Jadida Day Trip, Casablanca Airport Transfer, Casablanca to Marrakech Transfer; Fes fs-trips 4-card layout; first three go to contact, last to the transfer page. El Jadida has a navy placeholder (.cb-services .ag-ph) until a free-licence photo is approved. Checked 1366 (screenshot), 768 and 375 (measurements). Owner to confirm copy, "Azemmour if you like", "met at arrivals". Next: "On a Layover or a Cruise?"; section menu later. Uncommitted.
+
+Update (2026-11-30): Casablanca hub: El Jadida card photo: owner approved Pexels 6608895 (Tom D’Arby, location tagged El Jadida, no credit shown), saved as el-jadida-medina-lane.jpg; placeholder and its extra CSS selector removed. Checked on a narrow pane. Uncommitted.

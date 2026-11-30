@@ -3251,8 +3251,8 @@ body.page-swap { background: #fffdf9; }
 @media (max-width: 640px) { .site2 .tg-doors .tg-lead { font-size: .84rem; line-height: 1.65; } }
 
 /* Fes hub: "Why Fes?" title centred; "Start With the Medina" = one featured medina-tour card, photo beside the sights */
-#fs-intro-title, #ag-intro-title { text-align: center; }
-#fs-intro-title::after, #ag-intro-title::after { margin-left: auto; margin-right: auto; }
+#fs-intro-title, #ag-intro-title, #cb-intro-title { text-align: center; }
+#fs-intro-title::after, #ag-intro-title::after, #cb-intro-title::after { margin-left: auto; margin-right: auto; }
 .fs-start { scroll-margin-top: 96px; }
 .site2 .fs-start .head-row { text-align: left; align-items: flex-start; }
 .site2 .fs-start .head-row h2::after { margin-left: 0; }
