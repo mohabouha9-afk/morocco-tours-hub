@@ -57,6 +57,16 @@ const TRIPS = {
       { at: [-5.0003, 34.0331], icon: 'arch', name: 'Fes', note: 'Via the desert', start: true, side: 'right', sideM: 'left' },
     ],
   },
+  'essaouira-hub': {
+    title: 'Route map: the roads to Essaouira from Marrakech and up the coast from Agadir',
+    legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'No train: road or air', textM: 'No train' }, pad: [80, 60, 80, 60], padM: [55, 50, 55, 50],
+    legs: [{ kind: 'car', road: 'essaouira' }, { kind: 'car', road: 'essaouira-agadir' }],
+    stops: [
+      { at: [-9.76932, 31.51094], icon: 'port', name: 'Essaouira', note: 'Airport near town', side: 'top', sideM: 'top' },
+      { at: [-8.0089, 31.6295], icon: 'minaret', name: 'Marrakech', note: 'About 3 h', start: true, side: 'bottom', sideM: 'bottom' },
+      { at: [-9.5981, 30.4278], icon: 'view', name: 'Agadir', note: 'About 3 h', start: true, side: 'right', sideM: 'right' },
+    ],
+  },
   'chefchaouen-hub': {
     title: 'Route map: the roads to Chefchaouen from Tangier past Tetouan, from Fes, and from Casablanca through Rabat',
     legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'Everyone comes by road', textM: 'By road' }, pad: [80, 60, 80, 60], padM: [55, 50, 55, 50],
