@@ -3440,3 +3440,45 @@ body.page-swap { background: #fffdf9; }
 /* Ouarzazate hub: same soft gold-cream tint on the "Visiting Aït Ben Haddou" cards */
 .oz-ksar .happart-card { background: var(--cream-2); border-color: rgba(192, 145, 59, .38); }
 .happart.oz-ksar .happart-card p { color: var(--ink); }
+
+/* Tours from Marrakech: intro link */
+.mk-intro .cstart__intro p a { color: var(--gold-deep); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+.mk-intro .cstart__intro p a:hover { color: var(--navy); }
+.mk-intro .cstart__intro p a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.mk-intro .cstart__intro p a:active { opacity: .7; }
+
+/* Tours from Marrakech: 8 tours per section (desert, grand), two rows on laptop (no view-all), one swipe row on phones */
+html body main .section.mk-tours { padding-top: 32px; }
+.mk-tours .htours__list { margin-top: 28px; }
+@media (max-width: 640px) { .mk-tours .htours__list { margin-top: 22px; } }
+
+/* Tours from Marrakech: 7 day trips, last row full width on laptop (4+3), centred on tablet (2+2+2+1) */
+@media (min-width: 1025px) { .mk-trips .htours__list { grid-template-columns: repeat(12, minmax(0, 1fr)); } .mk-trips .htours__list > li { grid-column: span 3; } .mk-trips .htours__list > li:nth-child(n+5) { grid-column: span 4; } }
+@media (min-width: 641px) and (max-width: 1024px) { .mk-trips .htours__list > li:nth-child(7) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 10px); } }
+
+/* Tours from Marrakech: 5 student/group tours, laptop 3+2 full width, tablet 2+2+1 centred */
+@media (min-width: 1025px) { .mk-student .htours__list { grid-template-columns: repeat(6, minmax(0, 1fr)); } .mk-student .htours__list > li { grid-column: span 2; } .mk-student .htours__list > li:nth-child(n+4) { grid-column: span 3; } }
+@media (min-width: 641px) and (max-width: 1024px) { .mk-student .htours__list > li:nth-child(5) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 10px); } }
+
+/* Tours from Marrakech: 3 family / honeymoon / yoga tours, full width on laptop; tablet 2 + 1 centred */
+@media (min-width: 1025px) { .mk-special .htours__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 641px) and (max-width: 1024px) { .mk-special .htours__list > li:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 10px); } }
+
+/* Navy ticket variant (brand navy) next to the gold "Popular" ticket */
+.htour__ribbon--navy span { background: linear-gradient(90deg, var(--navy-deep, #0a2033), #14344f 50%, var(--navy-deep, #0a2033)); }
+
+/* Tours from Marrakech: "Why private", three short paragraphs of at most 2 lines each */
+.mk-priv .cstart__intro p + p { margin-top: 12px; }
+
+/* Tours from Marrakech: sticky jump bar above the tour sections; anchors stop below header + bar */
+html body main .section.mk-tours { scroll-margin-top: 140px; }
+
+/* Floating jump bars (see main.js): fixed under the header, shown only from the first to the last linked section */
+.tbar.bar-float, .cat-nav.bar-float { position: fixed; top: 76px; left: 0; right: 0; margin-top: 0; visibility: hidden; opacity: 0; transform: translateY(-10px); pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s; }
+.tbar.bar-float.is-in, .cat-nav.bar-float.is-in { visibility: visible; opacity: 1; transform: none; pointer-events: auto; transition: opacity .2s ease, transform .2s ease; }
+@media (prefers-reduced-motion: reduce) { .tbar.bar-float, .cat-nav.bar-float, .tbar.bar-float.is-in, .cat-nav.bar-float.is-in { transition: none; } }
+.cat-nav.bar-float ~ section[id] { scroll-margin-top: 140px; }
+
+/* Tours from Marrakech: the intro line under "Prefer to start elsewhere?" runs about 2 lines on laptop */
+.mk-other .cother__sub { max-width: 84ch; line-height: 1.7; }
+@media (min-width: 1025px) { .mk-other .cother__box { max-width: 1120px; } .mk-other .cother__box a { padding-left: 10px; padding-right: 10px; } .mk-other .cother__box a span { white-space: nowrap; } }

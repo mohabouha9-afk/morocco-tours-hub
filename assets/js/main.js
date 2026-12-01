@@ -421,3 +421,34 @@ function moroccoForm(form) {
   box.hidden = false;
   show('half');
 })();
+
+// Floating jump bar (hub pages, day trips, city tour pages): hidden at the top, slides in under the header
+// when the first linked section reaches the top and hides again after the last linked section ends.
+(function () {
+  var bars = document.querySelectorAll('nav.tbar--dt, nav.cat-nav');
+  Array.prototype.forEach.call(bars, function (bar) {
+    var targets = Array.prototype.map.call(bar.querySelectorAll('a[href^="#"]'), function (a) {
+      return document.getElementById(a.getAttribute('href').slice(1));
+    }).filter(Boolean);
+    if (!targets.length) return;
+    bar.classList.add('bar-float');
+    bar.setAttribute('aria-hidden', 'true');
+    var on = false, queued = false;
+    function set(v) {
+      if (v === on) return;
+      on = v;
+      bar.classList.toggle('is-in', v);
+      bar.setAttribute('aria-hidden', v ? 'false' : 'true');
+    }
+    function check() {
+      queued = false;
+      var top = Infinity, bottom = -Infinity;
+      targets.forEach(function (t) { var r = t.getBoundingClientRect(); top = Math.min(top, r.top); bottom = Math.max(bottom, r.bottom); });
+      set(top <= 180 && bottom > 180);
+    }
+    function req() { if (!queued) { queued = true; requestAnimationFrame(check); } }
+    window.addEventListener('scroll', req, { passive: true });
+    window.addEventListener('resize', req);
+    check();
+  });
+})();

@@ -1093,3 +1093,57 @@ Update 2026-12-01 (Essaouira hub, owner: "finish this page"): final check passed
 Update 2026-12-01 (owner: "all ok"): Essaouira and Ouarzazate hubs: airport flights and pick-up wording, drive and bus times, day-trip hours, film lists, studio price and steps/carrier advice confirmed as written on the pages (Essaouira keeps "ask about a pick-up"). Still open: enquiry form test-send on both.
 
 Update 2026-12-01 (owner: "add the line"): Ait Ben Haddou day trip FAQ "Atlas Film Studios or Taourirt Kasbah?" now says parts of the kasbah are closed for restoration, choose the studios for a full visit. Source: 2025-26 visitor reports and local guides, no official notice found (https://riadchay.com/en/journal/kasbah-taourirt/). Remove when restoration ends. Uncommitted.
+
+**Handoff (2026-12-01): next is the "tours from city" pages, starting with tours/morocco-tours-from-marrakech.html.** Research and proposed section order saved in `.claude/research/tours-from-marrakech-research-2026-12-01.md`. Page not changed yet; owner must approve the order, then build section by section.
+
+**Update (2026-12-01, tours from Marrakech):** added a full-width intro "Private & Shared Tours from Marrakech" (`.mz-intro.mk-intro`, one link only, on "Sahara" to the desert hub) under the trust strip; SEO pass on its text comes later. Old "Why Start Your Tour in Marrakech?" block still below (owner to decide). Hero and trust strip still say "all private / no groups". Checked 1366 (3 lines), 768, 375. Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** intro retitled "Private Marrakech Tours" (shared sentence removed). Old "Sahara Desert Tours" section (11 cards) replaced by "Marrakech Desert Tours" (`#desert.mk-desert`): 8 cards (3, 3, 4, 5, 6, 8, 10, 12 days), "Top Pick" ribbon on 3-day Merzouga (owner to confirm), 4x2 laptop, swipe row on phones, view-all to the desert hub. Placed right after the intro; old "Why Start" block still below it. 8/10/12-day cards also appear in Grand tours. The tour finder was not built (owner moved on). Not committed.
+
+**Update (2026-12-01, tours from Marrakech desert section):** owner removed view-all (button and phone end card) and "Top Pick"; ribbons now "Popular" (3-day Merzouga) and "Recommended" (5-day to Fes), my choice, owner to confirm. Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** new "Grand Morocco Tours" section (`#grand.mk-grand`, shares `.mk-tours`) right after the desert section: intro + 8 cards (7, 7, 8, 10, 10, 12, 14, 15 days; the 13-day card left out), no ribbons. The 8, 10 (Tangier) and 12-day cards also appear in the desert section. Old 9-card Grand section removed. Not committed.
+
+**Update (2026-12-01, tours from Marrakech Grand section):** cards now start with the longest tour (15, 14, 12, 10, 10, 8, 7, 7 days). Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** "Coast & Short Breaks" replaced by "Essaouira & Atlantic Coast Tours" (`#coast.mk-coast`): intro + 4 cards (3, 4, 7, 18 days), one row on laptop, swipe row on phones. The 6-day Marrakech & Surroundings tour (one riad + Ourika, Ouzoud, Aït Ben Haddou day trips, not a coast tour) is no longer listed on this page: owner to say where it goes (day trips section?). Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** "Day Trips from Marrakech" rebuilt (`#daytrip.mk-trips`): intro + 7 cards copied from the Marrakech hub (real descriptions, Three Valleys added; heading duplicate fixed), nearest first, last row centred. No 8th card: Toubkal trek and 6-day Marrakech & Surroundings are not day trips (owner to say where the 6-day goes). Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** "Student & Group Tours" rebuilt (`#student.mk-student`) and placed BEFORE Day Trips (owner: "before this there is student tours"; if they meant after, swap). Intro + 5 cards (3 Merzouga, 3 to Fes, 4, 5 days student; shared 3-day group last, card now says "Shared tour" instead of "Private tour"). Laptop 3+2 centred. Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** old Family, Yoga and Honeymoon sections merged into one "Family, Honeymoon & Wellness Tours" (`#travellers.mk-special`) right after Student & Group Tours, with an intro saying we also plan trips for specific travellers; 3 cards with Family / Honeymoon / Yoga labels. Browse box updated. Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** Family/Honeymoon/Wellness cards now fill the full width on laptop (3 columns) instead of sitting centred with empty sides (owner did not like the gaps). Student (3+2) and Day trips (4+3) still centre their last row. Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** Student (3+2) and Day trips (4+3) now fill the full width on laptop too (last row cards wider); tablet still centres the single last card. Not committed.
+
+**Update (2026-12-01, tours from Marrakech desert section):** "Recommended" ticket is now navy (`.htour__ribbon--navy`), "Popular" stays gold (owner suggestion). Not committed.
+
+**Update (2026-12-01, tours from Marrakech desert section):** "Popular" ticket is navy too, same as "Recommended" (owner: same colour for popular). Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** new text section "Why Private Marrakech Tours?" (`#why-private.mk-why`) after Day Trips, before the old "Why Start" block: why private, what every tour includes (private vehicle, English-speaking guide, riad/hotel pick-up; multi-day adds accommodation and meals), and why the Sahara (local, desert-based agency, team of desert people: owner wording; footer/About say based in Marrakech, owner to confirm). Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** "Why Private Marrakech Tours?" rebuilt as 4 short cards (Always Private, Your Own Pace, What's Included, Desert People) in the hub `.happart` style, replacing the single text block (owner: nobody reads one block). `.mk-priv`. Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** "Why Private Marrakech Tours?" is plain text again (owner: not cards), now three separate paragraphs of at most 2 lines each (why private / what is included / why the Sahara). Card version removed. Not committed.
+
+**Update (2026-12-01, tours from Marrakech, top of page):** hero script line and tour count removed; new line "Private tours from one day to 18 days, with pick-up at your Marrakech riad or hotel. Come back here or finish in another city."; trust bar on this page now Private Tours / Riad Pick-up / Local Driver-Guides / 24/7 Support / Free Cancellation (+ Flexible Payment on phones). Hero photo NOT changed (current marrakech.webp shows a painted face; the image folder has no unused wide Marrakech photo: owner to approve a free-licence photo). Not committed.
+
+**Update (2026-12-01, tours from Marrakech, hero photo):** hero is now `marrakech-koutoubia-atlas-rooftops.webp` (Unsplash, photo by Gunnar Ridderstrom, Unsplash License, no attribution needed; source https://unsplash.com/photos/MTq2fMONeYY; owner approved the download). Replaces marrakech.webp (painted face). Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** owner: "move the filter to above". The category links moved from the old "Why Start" block (right column box, removed) to a sticky `.cat-nav` chip bar right above the first tour section (Desert 8, Grand 8, Essaouira & Coast 4, Student & Group 5, Family/Honeymoon/Yoga 3, Day Trips 7), in page order; anchors get `scroll-margin-top`. Old hidden cat-nav removed; the "Why Start" block is now text only. Interpreted "filter" as this jump bar (the real filter was never built). Not committed.
+
+**Update (2026-12-01, tours from Marrakech jump bar):** owner: no numbers on the chips, and the bar should appear when you reach the desert tours. Chips are now plain labels; the bar (`.cat-nav.mk-bar`) is hidden at the top, slides in under the header when the desert section reaches the top and hides again after the day trips (small inline script, scroll + rAF). Not committed.
+
+**Update (2026-12-01, floating jump bars site-wide, owner: apply to all pages with a filter bar):** shared script at the end of `assets/js/main.js` + `.bar-float` CSS: the sticky jump bar (`nav.tbar--dt` on the 12 destination hubs and day-trips.html, `nav.cat-nav` on the Marrakech, Agadir, Casablanca, Fes and Tangier "tours from" pages) is hidden at the top, slides in under the header when the first linked section reaches the top and hides after the last linked section. Numbers removed from the 4 city pages' chips and their "Browse by Tour Type" box removed (same as Marrakech); Marrakech inline script replaced by the shared one. NOT touched: tours/index.html, sahara-desert-tours.html, desert-tours-from-marrakech.html, desert-tours-from-fes.html (real filters with switches/counts), tours-from-errachidia (no bar). Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** added Reviews (same 4 approved reviews block as the desert hub), FAQ (8 questions, FAQPage JSON-LD) and Send an Enquiry form in the hub two-column block (`#faq`, `#enquiry`), before "Prefer to start elsewhere?". Answers use facts already on site pages (deposit 20-30%, free cancellation 24 h, riad pick-up at nearest gate, shared 3-day group tour, inclusions). Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** "Prefer to start elsewhere?" now has a short intro (we run private tours from Casablanca, Tangier, Fes, Errachidia and Agadir too, same private service); "View All FAQs" button removed from the FAQ. Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** "From Casablanca" button now stays on one line on laptop (box 1120px, tighter padding, no wrap). Not committed.
+
+**Update (2026-12-01, tours from Marrakech):** removed the old "Why Start Your Tour in Marrakech?" text block (owner request); "Why Private Marrakech Tours?" now leads into Reviews. Not committed.
+
+**Handoff (2026-12-01): tours/morocco-tours-from-marrakech.html is finished (owner: "we are done with this page"), uncommitted along with the floating jump bar on 17 pages.** Next: the other tours-from-city pages (Fes, Casablanca, Tangier, Agadir, Errachidia) rebuilt on the Marrakech pattern. Start a new session: read `.claude/OWNER-PROFILE.md` and the memory note next-task-tours-from-city-pages, then search PROGRESS.md for the city.
