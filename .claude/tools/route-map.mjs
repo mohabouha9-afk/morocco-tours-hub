@@ -44,6 +44,19 @@ const TRIPS = {
       { at: [-4.01269, 31.07816], icon: 'tent', name: 'Merzouga', note: 'Erg Chebbi dunes', side: 'bottom' },
     ],
   },
+  'ouarzazate-hub': {
+    title: 'Route map: the roads to Ouarzazate from Marrakech past Aït Ben Haddou, from Agadir, and from Fes through Merzouga',
+    legend: [], tall: true, compassM: 'topright', chip: { at: 0.2, text: 'No train: road or air', textM: 'No train' }, pad: [90, 60, 110, 40], padM: [55, 45, 45, 45],
+    legs: [{ kind: 'car', road: 'abh' }, { kind: 'car', road: 'ag4-d1' }, { kind: 'car', road: 'oz2-d1' }, { kind: 'car', road: 'fm4-d1' }],
+    stops: [
+      { at: [-6.9063, 30.9189], icon: 'kasbah', name: 'Ouarzazate', note: 'Airport by the town', side: 'bottom', sideM: 'bottom' },
+      { at: [-7.1319, 31.047], icon: 'view', name: 'Aït Ben Haddou', note: 'The ksar', side: 'right', sideM: 'top', mini: true },
+      { at: [-8.0089, 31.6295], icon: 'minaret', name: 'Marrakech', note: 'About 4 h', start: true, side: 'top', sideM: 'top' },
+      { at: [-9.5981, 30.4278], icon: 'port', name: 'Agadir', note: 'About 6 h', start: true, side: 'bottom', sideM: 'right' },
+      { at: [-4.01269, 31.07816], icon: 'tent', name: 'Merzouga', note: 'A full day', start: true, side: 'bottom', sideM: 'bottom' },
+      { at: [-5.0003, 34.0331], icon: 'arch', name: 'Fes', note: 'Via the desert', start: true, side: 'right', sideM: 'left' },
+    ],
+  },
   'chefchaouen-hub': {
     title: 'Route map: the roads to Chefchaouen from Tangier past Tetouan, from Fes, and from Casablanca through Rabat',
     legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'Everyone comes by road', textM: 'By road' }, pad: [80, 60, 80, 60], padM: [55, 50, 55, 50],
