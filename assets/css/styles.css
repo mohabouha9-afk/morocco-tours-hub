@@ -3496,3 +3496,13 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 /* Tours from Marrakech: the intro line under "Prefer to start elsewhere?" runs about 2 lines on laptop */
 .mk-other .cother__sub { max-width: 84ch; line-height: 1.7; }
 @media (min-width: 1025px) { .mk-other .cother__box { max-width: 1120px; } .mk-other .cother__box a { padding-left: 10px; padding-right: 10px; } .mk-other .cother__box a span { white-space: nowrap; } }
+
+/* Tours page: section titles sit on the left with a short paragraph under them (hero, closing banner and cards unchanged) */
+.page-tours main .head-row { align-items: flex-start; text-align: left; }
+.page-tours main .head-row h2::after { margin-left: 0; }
+.page-tours main .head-row p { margin: 0; max-width: 72ch; text-align: left; }
+.page-tours main .head-row p.m-paras { font-size: .94rem; line-height: 1.65; }
+.page-tours main .hrev__head { text-align: left; }
+.page-tours main .hrev__head h2::after { margin-left: 0; }
+.page-tours main .hrev__head .tsec__lead, .page-tours main .hrev__head .hhow__lead { margin-left: 0; margin-right: 0; text-align: left; }
+@media (max-width: 640px) { .page-tours main .head-row p.m-paras { font-size: .84rem; } }
