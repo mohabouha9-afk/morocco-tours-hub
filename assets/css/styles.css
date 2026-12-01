@@ -561,6 +561,11 @@ p { margin: 0 0 1em; }
 .htours__track { position: relative; }
 .htours__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 .htours__list > li { min-width: 0; }
+/* Few cards: a list of exactly 3 or 2 cards fills the row on laptop instead of leaving empty columns (:where keeps it weaker than every page-specific layout) */
+@media (min-width: 1025px) {
+  .htours__list:where(:not(.htours__list--slider):has(> li:nth-child(3):last-child)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .htours__list:where(:not(.htours__list--slider):has(> li:nth-child(2):last-child)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .htours__list--slider { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc((100% - 60px) / 4);
   overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 2px; scrollbar-width: none; padding: 4px 2px 10px; margin: -4px -2px -10px; }
 .htours__list--slider::-webkit-scrollbar { display: none; }
@@ -577,7 +582,7 @@ p { margin: 0 0 1em; }
 /* diagonal corner ribbon (top-right), brand gold: "Popular" / "Best Seller" */
 .htour__ribbon { position: absolute; top: 0; right: 0; width: 112px; height: 112px; overflow: hidden; pointer-events: none; }
 .htour__ribbon span { position: absolute; top: 24px; right: -40px; width: 170px; padding: 6px 0; transform: rotate(45deg); text-align: center;
-  background: linear-gradient(90deg, var(--gold-deep), var(--gold) 50%, var(--gold-deep)); color: #fff;
+  background: linear-gradient(90deg, var(--navy-deep, #0a2033), #14344f 50%, var(--navy-deep, #0a2033)); color: #fff;
   font-size: .66rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; box-shadow: 0 4px 10px rgba(10,32,51,.3); }
 .htour__body { display: flex; flex-direction: column; flex: 1; padding: 16px 16px 18px; }
 .htour__title { margin: 0; font-family: var(--serif); font-size: 1.02rem; line-height: 1.35; color: var(--ink);
@@ -3083,6 +3088,14 @@ body.page-swap { background: #fffdf9; }
   :is(.page-tours, .page-sdh) .browse-view:not([data-view="theme"]) .section:not(.is-open) .tour-grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc((100% - 48px) / 4); justify-content: safe center; overflow-x: auto; scroll-snap-type: x proximity; padding: 4px 0 12px; scrollbar-width: none; }
   :is(.page-tours, .page-sdh) .browse-view:not([data-view="theme"]) .htour { scroll-snap-align: start; }
 }
+/* Tours page: a city or days row with exactly 3 or 2 cards fills the row instead of sitting centred at quarter width; theme lists with 3 or 2 cards do the same */
+@media (min-width: 1101px) {
+  :is(.page-tours, .page-sdh) .browse-view:not([data-view="theme"]) .section:not(.is-open) .tour-grid:has(> .htour:nth-child(3):last-child) { grid-auto-columns: calc((100% - 32px) / 3); }
+  :is(.page-tours, .page-sdh) .browse-view:not([data-view="theme"]) .section:not(.is-open) .tour-grid:has(> .htour:nth-child(2):last-child) { grid-auto-columns: calc((100% - 16px) / 2); }
+  :is(.page-tours, .page-sdh) .browse-view[data-view="theme"] .tour-grid:has(> .htour:nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  :is(.page-tours, .page-sdh) .browse-view[data-view="theme"] .tour-grid:has(> .htour:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 641px) and (max-width: 1100px) { :is(.page-tours, .page-sdh) .browse-view .tour-grid:has(> .htour:nth-child(2):last-child) { grid-auto-columns: calc((100% - 16px) / 2); } }
 :is(.page-tours, .page-sdh) .tall { display: none; margin: 20px auto 0; min-width: 220px; padding: 11px 22px; border: 1.5px solid var(--gold); border-radius: 6px; background: transparent; color: var(--gold-deep); font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; }
 :is(.page-tours, .page-sdh) .is-capped .tall { display: block; }
 :is(.page-tours, .page-sdh) a.tall { display: block; width: fit-content; text-align: center; }
@@ -3429,14 +3442,10 @@ body.page-swap { background: #fffdf9; }
 #how-to-visit .happart-card .sdh-link, #blue-city .happart-card .sdh-link, #getting-here[aria-labelledby="cc-get"] .happart-card .sdh-link, #getting-here[aria-labelledby="oz-get"] .happart-card .sdh-link, #getting-here[aria-labelledby="es-get"] .happart-card .sdh-link { color: #855c1c; }
 #how-to-visit .happart-card .sdh-link:hover, #blue-city .happart-card .sdh-link:hover, #getting-here[aria-labelledby="cc-get"] .happart-card .sdh-link:hover, #getting-here[aria-labelledby="oz-get"] .happart-card .sdh-link:hover, #getting-here[aria-labelledby="es-get"] .happart-card .sdh-link:hover { color: var(--navy); }
 
-/* Chefchaouen hub: the two day-trip cards sit centred on laptop and swipe in one row on phones (no scrollbar) */
-@media (min-width: 1025px) { [aria-labelledby="cc-tours"] .htours__list { grid-template-columns: repeat(2, minmax(0, 360px)); justify-content: center; } }
 @media (max-width: 640px) { [aria-labelledby="cc-tours"] .htours__list { grid-template-columns: repeat(2, 80%); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; } [aria-labelledby="cc-tours"] .htours__list::-webkit-scrollbar { display: none; } [aria-labelledby="cc-tours"] .htours__list > li { scroll-snap-align: start; } }
 /* Chefchaouen hub: every tour with a night in town, in the .ag-tlist slider; phones swipe any number of cards */
 @media (max-width: 640px) { .fs-tlist.ag-tlist.cc-tlist .htours__list { grid-template-columns: none; grid-auto-columns: 80%; } }
 
-/* Ouarzazate hub: three tour cards, same size as a four-column row, centred on laptop */
-@media (min-width: 1025px) { .dtl-list.oz-tlist .htours__list.dtl-grid, .dtl-list.es-nights .htours__list.dtl-grid { grid-template-columns: repeat(3, calc((100% - 60px) / 4)); justify-content: center; } }
 @media (min-width: 761px) { .happart.mz-combos.oz-ksar .happart__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1025px) { .happart.mz-combos.oz-ksar .happart__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 /* Ouarzazate hub: same soft gold-cream tint on the "Visiting Aït Ben Haddou" cards */
@@ -3466,8 +3475,6 @@ html body main .section.mk-tours { padding-top: 32px; }
 @media (min-width: 1025px) { .mk-special .htours__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 641px) and (max-width: 1024px) { .mk-special .htours__list > li:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 10px); } }
 
-/* Navy ticket variant (brand navy) next to the gold "Popular" ticket */
-.htour__ribbon--navy span { background: linear-gradient(90deg, var(--navy-deep, #0a2033), #14344f 50%, var(--navy-deep, #0a2033)); }
 
 /* Tours from Marrakech: "Why private", three short paragraphs of at most 2 lines each */
 .mk-priv .cstart__intro p + p { margin-top: 12px; }
