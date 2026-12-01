@@ -1147,3 +1147,5 @@ Update 2026-12-01 (owner: "add the line"): Ait Ben Haddou day trip FAQ "Atlas Fi
 **Update (2026-12-01, tours from Marrakech):** removed the old "Why Start Your Tour in Marrakech?" text block (owner request); "Why Private Marrakech Tours?" now leads into Reviews. Not committed.
 
 **Handoff (2026-12-01): tours/morocco-tours-from-marrakech.html is finished (owner: "we are done with this page"), uncommitted along with the floating jump bar on 17 pages.** Next: the other tours-from-city pages (Fes, Casablanca, Tangier, Agadir, Errachidia) rebuilt on the Marrakech pattern. Start a new session: read `.claude/OWNER-PROFILE.md` and the memory note next-task-tours-from-city-pages, then search PROGRESS.md for the city.
+
+**Update (2026-12-01):** committed as 08a5f4e (not pushed): Marrakech tours page rebuild, floating jump bar on 17 pages, new hero photo.
