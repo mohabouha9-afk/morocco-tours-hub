@@ -1298,3 +1298,9 @@ Update (2026-12-01, owner: "why Morocco tours, make it in a text. add why privat
 **Update (2026-12-02, owner: real difference between days, longer card texts) — tours/index.html.** Days cards rewritten. 2-3 and 4-5 use the owner wording (short on time: quick taste of the Sahara, camel trek, camp, night under the stars; 4-5: explore without being rushed, "most popular" is the owner claim). 6-8 and 9+ written by me from the tour pages (7/8-day: Rabat, Meknes and Volubilis, Fes day, Merzouga camp, gorges, Ait Ben Haddou, one way Casablanca to Marrakech; 10/14-day: two nights Fes and dunes, Chefchaouen, Essaouira on the 14-day, round trip). Owner to confirm 6-8 and 9+. Uncommitted.
 
 **Update (2026-12-02, owner: it is about what is written, not the number of lines) — tours/index.html.** Days cards 6-8 and 9+ rewritten in the same style as 2-3 and 4-5 (who it is for and what it feels like, then the key places), no place lists. Owner to confirm. Uncommitted.
+
+**Update (2026-12-02, owner: add Private or Shared) — tours/index.html, styles.css (end).** New plain text section "Private or Shared Morocco Tour?" before Short on Time? Day Trips, same text and ink style as the Sahara page, plus one line: all tours private except student/group trips. Uncommitted.
+
+**Update (2026-12-02, owner: View all links to the city pages) — tours/index.html.** Marrakech, Casablanca, Tangier and Fes rows now end with a static "View all X tours" link to their tours-from page; Sahara row links to sahara-desert-tours.html (replacing the open-as-grid button). Grand, Northern, Coast, Student and theme-more keep the grid button (no page exists). Uncommitted.
+
+**Update (2026-12-02, owner: fix meta) — tours/index.html.** Meta, og and twitter descriptions now say 2 to 21 days (was 3 to 14). H1 "79" kept: the page lists 79 tours; the 85 in the review counted day trips. Committed with the days cards, Private or Shared and the View all links.

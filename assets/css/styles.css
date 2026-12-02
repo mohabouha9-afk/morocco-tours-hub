@@ -3584,3 +3584,9 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .page-tours .tdays__card ul { flex: 1; display: flex; flex-direction: column; margin-top: 0; }
 .page-tours .tdays__card li { flex: 1; display: flex; }
 .page-tours .tdays__card li a { flex: 1; display: flex; align-items: center; padding: 8px 0; }
+
+/* Tours page "Private or Shared Morocco Tour?": plain text section, same ink style as the Sahara page */
+.page-tours main .tps { padding-top: 40px; padding-bottom: 8px; }
+.page-tours main .tps .tps-lead { margin: 18px 0 0; max-width: none; text-align: left; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+.page-tours main .tps .tps-lead + .tps-lead { margin-top: 12px; }
+@media (max-width: 640px) { .page-tours main .tps { padding-top: 28px; } .page-tours main .tps .tps-lead { font-size: .9rem; line-height: 1.8; } }
