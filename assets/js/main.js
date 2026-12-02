@@ -443,7 +443,7 @@ function moroccoForm(form) {
     function check() {
       queued = false;
       var top = Infinity, bottom = -Infinity;
-      targets.forEach(function (t) { var r = t.getBoundingClientRect(); top = Math.min(top, r.top); bottom = Math.max(bottom, r.bottom); });
+      targets.forEach(function (t) { var r = t.getBoundingClientRect(); if (!r.height) return; top = Math.min(top, r.top); bottom = Math.max(bottom, r.bottom); });
       set(top <= 180 && bottom > 180);
     }
     function req() { if (!queued) { queued = true; requestAnimationFrame(check); } }

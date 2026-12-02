@@ -3066,11 +3066,6 @@ body.page-swap { background: #fffdf9; }
   :is(.page-tours, .page-sdh) #list-city a { padding-left: 9px; padding-right: 7px; gap: 5px; }
   :is(.page-tours, .page-sdh) #list-city a > svg { display: none; }
 }
-/* tours page: one-line guide to the three browse tabs */
-.page-tours .tguide { list-style: none; margin-top: 36px; margin-bottom: 0; padding-top: 0; padding-bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; font-size: .86rem; color: var(--muted); }
-.page-tours .tguide b { color: var(--navy); font-weight: 600; }
-.page-tours .tguide + .tbar { margin-top: 14px; }
-@media (max-width: 640px) { .page-tours .tguide { flex-direction: column; align-items: center; margin-top: 24px; font-size: .8rem; } }
 /* tours page: "By days" chips are just the number */
 .page-tours .tbar__list[data-view="days"] { gap: 6px; }
 .page-tours .tbar__list[data-view="days"] a { justify-content: center; min-width: 34px; padding: 7px 6px; }
@@ -3556,3 +3551,25 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .page-sdh .sdh-every .happart-card { background: #fff; }
 @media (min-width: 1101px) { .page-sdh .sdh-every .happart__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; } .page-sdh .sdh-every .happart-card { padding: 20px 14px 22px; } .page-sdh .sdh-every .happart-card h3 { font-size: .8rem; } .page-sdh .sdh-every .happart-card p { font-size: .82rem; line-height: 1.6; } }
 
+
+/* Tours page: "Private Morocco Tours" intro text (left title, full-width ink paragraphs) */
+.page-tours .tp-intro { padding-top: 48px; }
+.page-tours .tp-intro .cstart__intro p { max-width: none; }
+@media (max-width: 640px) { .page-tours .tp-intro { padding-top: 32px; } }
+@media (min-width: 761px) { .page-tours .tp-intro .cstart__title { text-align: center; } .page-tours .tp-intro .cstart__title::after { margin-left: auto; margin-right: auto; } }
+
+/* Tours page "Best Morocco Tours": intro in the full-width ink style (same as the Sahara page) */
+.page-tours main .tpick .hrev__head .tsec__lead { max-width: none; margin-top: 18px; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+@media (max-width: 640px) { .page-tours main .tpick .hrev__head .tsec__lead { font-size: .9rem; line-height: 1.8; } }
+
+/* Tours page filter: plain text chips, no icons and no tour counts */
+.page-tours .tbar__list svg, .page-tours .tbar__list b { display: none; }
+.page-tours .tbar__list a { padding: 7px 12px; }
+
+/* Tours page "Morocco Tours from Marrakech": intro in the full-width ink style */
+.page-tours main :is(#morocco-tours-from-marrakech, #morocco-tours-from-casablanca, #morocco-tours-from-tangier, #morocco-tours-from-fes, #morocco-tours-from-errachidia, #morocco-tours-from-agadir, #morocco-tours-from-more, #desert, #grand, #northern, #coast, #student, #theme-more) .head-row p.m-paras { max-width: none; margin-top: 18px; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+@media (max-width: 640px) { .page-tours main :is(#morocco-tours-from-marrakech, #morocco-tours-from-casablanca, #morocco-tours-from-tangier, #morocco-tours-from-fes, #morocco-tours-from-errachidia, #morocco-tours-from-agadir, #morocco-tours-from-more, #desert, #grand, #northern, #coast, #student, #theme-more) .head-row p.m-paras { font-size: .9rem; line-height: 1.8; } }
+
+/* Tours page "Short on Time? Day Trips": intro in the full-width ink style (same as Best Morocco Tours) */
+.page-tours main .tdt .hrev__head .tsec__lead { max-width: none; margin-top: 18px; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+@media (max-width: 640px) { .page-tours main .tdt .hrev__head .tsec__lead { font-size: .9rem; line-height: 1.8; } }

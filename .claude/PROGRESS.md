@@ -1232,3 +1232,47 @@ Update (2026-12-01, owner: "why Morocco tours, make it in a text. add why privat
 **Update (2026-12-02, owner: "also from reviews") — sahara-desert-tours.html.** The intro paragraph under "Reviews From Our Travellers" removed; title and cards stay. Uncommitted.
 
 **Update (2026-12-02, owner: "under Add to Your Desert Tour add a section: private or shared Morocco desert, ~4 lines split into 2, favour private a little") — sahara-desert-tours.html + styles.css (end, `.sdh-ps`).** New section "Private or Shared Morocco Desert Tour?" between Add to Your Desert Tour and the activities boxes: 2 cards (Private: Our Way / Shared: Lower Cost), 2 short sentences each, private favoured; side by side on tablet/PC, stacked on phone. Shared-tour facts are general market facts (fixed route and schedule, full minibus, cheaper per person), not from our site; owner to confirm. No price. Uncommitted. Final form (owner: "I want texts, not cards"): title + 2 plain paragraphs in the intro style (`.sdh-ps` added to the lead rule), no cards or columns.
+
+**Done (2026-12-02) — Sahara page work committed** (see git log; not pushed).
+
+**Done (2026-12-02) — tours/index.html research (page not changed).** Audit at 1366 (9,549px; browse block 51%), SERP check for "private Morocco tours" (marketplaces + local operators; Gate to Morocco read) and the "private vs group" cluster; OpenSEO out of credits. Findings, lessons from the Sahara work and a proposed order saved in `.claude/research/tours-page-structure-review-2026-12-02.md`. H1 says 79 tours (page has 85) and the meta says "3 to 14 days" (tours run 2 to 21): flagged for the owner. Waiting for approval before building.
+
+**Update (2026-12-02, owner: "start with a section of private Morocco tours, explain the kind of tours we offer") — tours/index.html + styles.css (end, `.tp-intro`).** New first section "Private Morocco Tours" between the trust strip and Best Morocco Tours: left title, 4 idea-spans in the Sahara intro style (private by design; kinds of tours: desert 2-7 days, Grand 9-21, imperial cities, Chefchaouen, coast, day trips; 9 start cities, loops or one way, customisable; price agreed first, no shopping stops, small deposit + balance on arrival; student trips = the one shared option). Facts from the page's own rows and FAQ; wording is mine, owner to confirm. Uncommitted.
+
+**Update (2026-12-02, owner: "too long, just three lines") — tours/index.html.** "Private Morocco Tours" intro cut to 3 spans, about 3 lines at 1366: private by design; kinds of tours + 9 start cities, round trip or one way; price agreed first, no shopping stops. The deposit line and the student-trips-are-shared note were dropped (owner to say if either should return). Uncommitted.
+
+**Update (2026-12-02, owner: "title in the middle, just for PC") — styles.css.** "Private Morocco Tours" title and its gold rule are centred from 761px up; the paragraph stays left, phone unchanged. Uncommitted.
+
+**Update (2026-12-02, owner: "next section, Best Morocco Tours, with an intro") — tours/index.html + styles.css (end).** Intro under "Best Morocco Tours" rewritten in the full-width ink style, 2 spans (the four tours: three 3-day Sahara routes from Marrakech/Fes + the 10-day Casablanca to Marrakech; private, one driver-guide, any stop can change). Facts from the 4 cards. Wording is mine, owner to confirm. Uncommitted.
+
+**Update (2026-12-02, owner: "remove these three, make the filter appear when you reach this section") — tours/index.html + main.js + styles.css.** The "By city / By theme / By days" guide lines above the filter are removed (with their `.tguide` CSS). The Tours page filter bar now has `tbar--float`: hidden at the top, it slides in under the header from the first city section to the Day Trips section (the last section its chips link to). main.js floating-bar script now ignores hidden targets (zero height), so the hidden Theme/Days views no longer keep the bar on. Checked at 1366: hidden at top and at Best Morocco Tours, shown from Marrakech to Day Trips, Theme tab works. Phone not checked. Uncommitted.
+
+**Update (2026-12-02, owner: "remove the icon and number from the filter, keep it simple") — styles.css (end).** Tours page filter chips are plain text: the pin icons and the count badges are hidden by `.page-tours .tbar__list svg, b` (markup untouched; Days chips were already just numbers). Uncommitted.
+
+**Update (2026-12-02, owner: "Morocco tours from Marrakech, give an intro") — tours/index.html + styles.css (end).** Intro of "Morocco Tours from Marrakech" rewritten in the full-width ink style, 3 spans (33 private tours; 2-5 days dunes at Merzouga/Zagora/Erg Chigaga, 6-18 days add Fes, Essaouira, imperial cities, Atlantic coast; back to Marrakech or finish in Fes, Casablanca, Tangier). Count and days from the section's own cards (33 titles, 2 to 18 days). Wording is mine, owner to confirm. Uncommitted.
+
+**Update (2026-12-02, owner: "Morocco tours from Casablanca, keep the intro but change its form") — styles.css.** The Casablanca intro text is unchanged; it now uses the same full-width ink style as the Marrakech one (`#morocco-tours-from-casablanca` added to that rule). Uncommitted.
+
+**Update (2026-12-02, owner: "the same for the next one") — styles.css.** "Morocco Tours from Tangier" intro text unchanged, now in the full-width ink style (`#morocco-tours-from-tangier` added to the rule). Uncommitted.
+
+**Update (2026-12-02, owner: "the same for other cities sections") — styles.css.** Intro text unchanged, full-width ink style now also on Fes, Errachidia, Agadir and "Ouarzazate, Merzouga & Rabat" (all 7 city sections match). Uncommitted.
+
+**Update (2026-12-02, owner: "the same for day trips") — styles.css (end).** Intro of "Short on Time? Day Trips" (text unchanged) uses the full-width ink style. Uncommitted.
+
+**Update (2026-12-02, owner's wording for the day trips intro) — tours/index.html.** "Short on Time? Day Trips" intro now: in addition to desert tours and city tours we offer short day trips from Marrakech, Fes and Tangier (Agafay, Atlas, Ouzoud, Essaouira, Volubilis & Meknes, Chefchaouen), and any can be added to one of your tours. Trips listed come from the 6 cards. Uncommitted.
+
+**Update (2026-12-02, owner: "add enquiry, above the FAQ on mobile") — tours/index.html.** Enquiry form (copied from the Sahara page, ids `tf-*`, enquiry "Morocco Tours", WhatsApp text for a private Morocco tour) added to the FAQ section "Questions Before You Book": right of the FAQ on laptop (>=1025px), above it on phone and tablet (same `tg-faq tg-enq-first` classes as the city pages). Form test (send) not done. Uncommitted.
+
+**Update (2026-12-02, owner: "apply also to theme, without too long texts") — styles.css.** Theme sections (Sahara, Grand, Northern, Coast, Student, Family-Yoga-Photo-Honeymoon) intros: text unchanged (already 2 short sentences), full-width ink style like the city sections. Uncommitted.
+
+**Update (2026-12-02, owner: "remove ask about this") — tours/index.html.** The "Ask about these →" link is removed from the five theme section heads (Grand, Northern, Coast, Student, Family-Yoga-Photo-Honeymoon). The "Compare all desert tours" link on the Sahara section was not asked and stays. Uncommitted.
+
+**Update (2026-12-02, owner: "add two lines text for Sahara desert") — tours/index.html.** "Sahara Desert Tours" intro (Theme tab) grew from 1 to about 3 lines: 31 private tours, 2 to 10 days, to Merzouga/Zagora/Erg Chigaga, start in 8 cities; most include a sunset camel ride and a camp night. Count, days and start cities from the section's cards (31 titles). "Most include" is mine, owner to confirm. Uncommitted.
+
+**Update (2026-12-02, owner: "remove") — tours/index.html.** The "Compare all desert tours →" link under the Sahara Desert Tours intro (Theme tab) is removed. Uncommitted.
+
+**Update (2026-12-02, owner: "add more for student tours section") — tours/index.html.** "Student & Group Tours" intro lengthened (Theme tab): 6 tours of 3 to 5 days from Marrakech or Tangier, 5 private for the student group + 1 shared (title says so), camp night in each, free teacher place on large groups on the 3-day Merzouga student tour. Facts from the 6 cards. "Each includes a camp night" is mine, owner to confirm. Uncommitted.
+
+**Update (2026-12-02, owner: "swap day trips and student tours") — tours/index.html.** Read as the Theme chips: "Student & Group" now comes before "Day Trips" in the filter (order: Sahara, Grand, Northern, Coast, Student, Day Trips, Family, Yoga, Photography, Honeymoon). The page sections themselves were not moved (Day Trips stays after How Many Days). Owner to say if they meant moving the sections. Uncommitted.
+
+**Done (2026-12-02) — Tours page work committed** (see git log; not pushed). Next: move How Many Days up and restyle, Private or Shared, reviews, booking intro, heading/meta numbers.
