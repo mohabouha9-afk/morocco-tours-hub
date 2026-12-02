@@ -1592,6 +1592,68 @@ body:is(.home, .site2) { --serif: "Oswald", "Arial Narrow", sans-serif; }
 .tbar ~ .bsearch__empty { margin-bottom: 64px; }
 /* Day Trips page: no switch, one list of all 13 names; no search icon on phones (owner) */
 @media (max-width: 640px) { .tbar--dt .bcat__toggle, .tbar--dt .bsearch { display: none; } }
+/* Day Trips page: "Which day trip is right for you?" — one plain table (trip, best for, time out) */
+.dtl-pick__wrap { margin-top: 22px; background: #fff; border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow-sm); overflow: hidden; }
+.dtl-pick__table { width: 100%; border-collapse: collapse; text-align: left; }
+.dtl-pick__table thead th { padding: 12px 18px; background: var(--cream-2); border-bottom: 1px solid var(--line); font-family: "Oswald", sans-serif; font-size: .74rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--navy); }
+.dtl-pick__table tbody tr + tr > * { border-top: 1px solid var(--line); }
+.dtl-pick__table tbody tr { transition: background-color .15s ease; }
+.dtl-pick__table tbody tr:hover { background: var(--cream); }
+.dtl-pick__table td, .dtl-pick__table tbody th { padding: 13px 18px; font-size: .92rem; line-height: 1.45; font-weight: 400; color: var(--ink); }
+.dtl-pick__table tbody th { width: 38%; font-family: "Oswald", sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: .02em; }
+.dtl-pick__table tbody th a { color: var(--navy); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+.dtl-pick__table tbody th a:hover { color: var(--gold-deep); }
+.dtl-pick__table tbody th a:active { opacity: .7; }
+.dtl-pick__table tbody th a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.dtl-pick__table td:last-child { white-space: nowrap; font-weight: 600; color: var(--gold-deep); }
+@media (max-width: 640px) {
+  .dtl-pick__table thead th { padding: 10px 12px; }
+  .dtl-pick__table td, .dtl-pick__table tbody th { padding: 11px 12px; font-size: .84rem; }
+  .dtl-pick__table tbody th { width: 40%; font-size: .9rem; }
+}
+/* Day Trips page, day-trips section: left title + one-line intro, and 4 cards over 3 wider ones on laptops */
+#day-trips .head-row, #experiences .head-row { align-items: flex-start; text-align: left; }
+#day-trips .head-row h2::after, #experiences .head-row h2::after { margin-left: 0; }
+#day-trips .head-row p, #experiences .head-row p { margin: 14px 0 0; font-size: .95rem; line-height: 1.7; color: var(--ink); }
+#experiences .head-row p > span { display: block; }
+@media (min-width: 1025px) {
+  #day-trips .dtl-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  #day-trips .dtl-grid > li { grid-column: span 3; }
+  #day-trips .dtl-grid > li:nth-last-child(-n+3) { grid-column: span 4; }
+  #experiences .dtl-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  #experiences .dtl-grid > li { grid-column: span 3; }
+  #experiences .dtl-grid > li:nth-last-child(-n+2) { grid-column: span 6; }
+}
+/* Day Trips page: "Too far for one day?" — 5 short cards (place, drive, what to do instead, link); swipe row on phones */
+.dtl-far { background: var(--sand); }
+.dtl-far__list { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.dtl-far__list > li { min-width: 0; }
+.dtl-far__card { display: flex; flex-direction: column; height: 100%; padding: 18px 18px 16px; background: #fff; border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow-sm); }
+.dtl-far__card h3 { margin: 0; font-family: "Oswald", sans-serif; font-size: 1.05rem; font-weight: 600; letter-spacing: .02em; line-height: 1.25; color: var(--navy); }
+.dtl-far__card p { margin: 8px 0 0; font-size: .86rem; line-height: 1.55; color: var(--ink); }
+.dtl-far__card .dtl-far__drive { margin-top: 4px; font-weight: 400; color: var(--ink); }
+.dtl-far__card a { margin-top: auto; padding-top: 12px; font-size: .86rem; font-weight: 600; color: var(--gold-deep); text-decoration: underline; text-underline-offset: 4px; }
+.dtl-far__card a:hover { color: var(--navy); }
+.dtl-far__card a:active { opacity: .7; }
+.dtl-far__card a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 1024px) { .dtl-far__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .dtl-far__list { display: flex; gap: 10px; margin-left: -24px; margin-right: -24px; padding: 4px 24px 6px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 24px; scrollbar-width: none; }
+  .dtl-far__list::-webkit-scrollbar { display: none; }
+  .dtl-far__list > li { flex: none; width: clamp(210px, 60%, 250px); scroll-snap-align: start; }
+}
+/* Day Trips page: first (intro) section is centred */
+@media (min-width: 641px) {
+  .dtl-intro-sec .cstart__intro { text-align: center; }
+  .dtl-intro-sec .cstart__title::after { margin-left: auto; margin-right: auto; }
+  .dtl-intro-sec .cstart__intro p { margin-left: auto; margin-right: auto; }
+}
+/* Day Trips bar: 21 chips stay on ONE row on laptops too (same sideways row as tablet + phone, edge fades out) */
+@media (min-width: 1025px) {
+  .tbar--dt .tbar__bar { justify-content: flex-start; gap: 10px; }
+  .tbar--dt .tbar__list { flex: 1 1 auto; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding: 2px 0; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); }
+  .tbar--dt .tbar__list li:last-child { padding-right: 40px; }
+}
 /* Day Trips page: a chip briefly rings its card in gold (opacity only) */
 .tbar--dt ~ .dtl-list .htour { position: relative; }
 .htour.is-flash::after { content: ""; position: absolute; inset: -4px; border: 2px solid var(--gold); border-radius: 13px; pointer-events: none; opacity: 0; animation: dt-flash 2s ease; }
