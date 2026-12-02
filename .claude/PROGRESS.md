@@ -1343,3 +1343,9 @@ Update (2026-12-02, owner: move view all to the bottom) - Merzouga hub Desert To
 Update (2026-12-02, owner: Why Book section) - Merzouga hub "Why Book Merzouga With Us": 6 cards in one row from 1101 px (was 3x2), navy background with white title, cards stay white. Scoped class .mz-why. Navy was my choice (owner did not name a color), easy to swap. Phone/tablet layouts unchanged, not rechecked. Uncommitted.
 
 Update (2026-12-02, owner: "add enquiry") - Merzouga hub: enquiry form (copied from tours/index.html, ids mzq-*, enquiry "Merzouga", WhatsApp text for a private stay in Merzouga) added to the FAQ section, right of the FAQ on laptop (>=1025 px), above it on phone/tablet (tg-faq tg-enq-first, section id faq). Wording mine, owner to confirm. Checked 1366 and phone width; form send not tested. Uncommitted.
+
+Update (2026-12-02, owner: phone keeps the old view-all) - Merzouga hub Desert Tours: laptop keeps the centred "View all desert tours" button below the cards; phone is back to the end tile "View More Desert Tours" in the swipe row (button hidden under 641 px via .mz-more). Checked 1366 and 375. Uncommitted.
+
+Update (2026-12-02, owner: text section at the bottom) - Merzouga hub: new text-only section "Why Visit Merzouga" (#why-visit, .mz-visit, cstart/mk-intro style, 2 paragraphs, .m-paras) after the enquiry/FAQ row and before "Want to add Merzouga to a Morocco tour?". Facts from the page (150 m dunes, camel, camp, stars, quad/buggy/4x4, Medfouna bread class, 2 nights); links to #things-to-do and #month-by-month. Wording mine, owner to confirm. Checked laptop; phone not checked. Uncommitted.
+
+Update (2026-12-02, owner) - Merzouga hub: "Why Visit Merzouga" moved above the enquiry + FAQ row (now right after "Why Book Merzouga With Us"). Uncommitted.

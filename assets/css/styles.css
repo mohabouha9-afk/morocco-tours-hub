@@ -3641,3 +3641,5 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
   .mz-why .happart__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
   .mz-why .happart-card { padding: 20px 16px 22px; }
 }
+
+@media (max-width: 640px) { #desert-tours .mz-more { display: none; } }
