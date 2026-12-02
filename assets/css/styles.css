@@ -3615,8 +3615,29 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .page-sdm main > .sdm-inc { background: var(--sand); padding-bottom: 40px; }
 
 /* Fes desert page: note card under the tour list, says the details live on each tour page */
-.page-sdm .sdm-note { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 22px; background: var(--navy); border: 1px solid var(--navy-800); border-radius: 10px; box-shadow: 0 8px 24px rgba(14,42,65,.18); }
-.page-sdm .sdm-note svg { flex: none; width: 26px; height: 26px; margin-top: 1px; color: var(--gold-light); }
-.page-sdm .sdm-note p { margin: 0; font-size: .92rem; line-height: 1.7; color: rgba(255,255,255,.82); }
-.page-sdm .sdm-note b { color: #fff; font-weight: 600; }
-@media (max-width: 640px) { .page-sdm .sdm-note { padding: 16px 16px; gap: 12px; } .page-sdm .sdm-note p { font-size: .88rem; line-height: 1.65; } .page-sdm .sdm-note b { display: block; } }
+:is(.page-sdm, .page-xp) .sdm-note { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 22px; background: var(--navy); border: 1px solid var(--navy-800); border-radius: 10px; box-shadow: 0 8px 24px rgba(14,42,65,.18); }
+:is(.page-sdm, .page-xp) .sdm-note svg { flex: none; width: 26px; height: 26px; margin-top: 1px; color: var(--gold-light); }
+:is(.page-sdm, .page-xp) .sdm-note p { margin: 0; font-size: .92rem; line-height: 1.7; color: rgba(255,255,255,.82); }
+:is(.page-sdm, .page-xp) .sdm-note b { color: #fff; font-weight: 600; }
+@media (max-width: 640px) { :is(.page-sdm, .page-xp) .sdm-note { padding: 16px 16px; gap: 12px; } :is(.page-sdm, .page-xp) .sdm-note p { font-size: .88rem; line-height: 1.65; } :is(.page-sdm, .page-xp) .sdm-note b { display: block; } }
+
+/* ==========================================================================
+   Experiences page (body.page-xp): titles and intros start on the left, short intro under each experience,
+   jump bar floats in once the first experience is reached, enquiry form instead of the blog column
+   ========================================================================== */
+.page-xp main .xexp .head-row { justify-content: flex-start; margin-bottom: 0; }
+.page-xp main .xexp .head-row > div, .page-xp main :is(.hrev__head, .hfaq__head) { text-align: left; }
+.page-xp main :is(.xexp .head-row h2, .hrev__head h2)::after { margin-left: 0; margin-right: 0; }
+.page-xp main .xp-lead { margin: 14px 0 24px; max-width: none; font-size: .95rem; line-height: 1.85; color: var(--ink); text-align: left; }
+@media (max-width: 640px) { .page-xp main .xp-lead { font-size: .9rem; line-height: 1.8; } }
+.page-xp main section.xexp { scroll-margin-top: 140px; }
+.page-xp .xp-bar .tbar__bar { justify-content: center; }
+.page-xp .xrb .tg-enq { max-width: none; margin: 0; }
+@media (min-width: 1025px) { .page-xp .xrb__grid { grid-template-columns: minmax(0, 1fr) 400px; align-items: start; } }
+.page-xp .sdm-intro .cstart__intro { text-align: left; }
+.page-xp .sdm-intro .cstart__title::after, .page-xp .sdm-intro .cstart__intro p { margin-left: 0; margin-right: 0; max-width: none; }
+.page-xp .sdm-intro { padding-bottom: 8px; }
+.page-xp .sdm-intro .cstart__title { text-align: center; }
+.page-xp .sdm-intro .cstart__title::after { margin-left: auto; margin-right: auto; }
+.page-xp .xp-why .head-row, .page-xp .xp-why .head-row > div { align-items: flex-start; text-align: left; }
+.page-xp .xp-why .head-row h2::after { margin-left: 0; margin-right: 0; }
