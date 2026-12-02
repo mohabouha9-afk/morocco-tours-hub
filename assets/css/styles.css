@@ -2590,19 +2590,9 @@ body.page-swap { background: #fffdf9; }
 
 /* Merzouga hub (destinations/merzouga.html): the 6 activity cards sit 3 per row on laptops (4 + 2 left a gap) */
 @media (min-width: 1101px) { .htours__list.mz-grid3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-/* Merzouga hub: "Getting to Merzouga" = route map, then Marrakech / Fes / Errachidia cards (swipe on phones) */
-.mz-ways .rmap { margin-bottom: 14px; }
-.mz-ways .happart-card { display: flex; flex-direction: column; align-items: flex-start; }
-.mz-ways .happart-card p + p { margin-top: 6px; }
-.mz-ways .happart-card p.mz-way__fact { font-weight: 600; color: var(--ink); }
-.mz-ways__note { margin: 14px 0 0; font-size: .84rem; line-height: 1.65; color: var(--muted); }
-@media (min-width: 761px) { .mz-ways .happart__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
-@media (max-width: 760px) {
-  .mz-ways .happart__grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 2px; padding-bottom: 6px; gap: 10px; }
-  .mz-ways .happart__grid > li { flex: 0 0 80%; scroll-snap-align: start; }
-}
 /* Merzouga hub: "How Are You Coming?" = 3 choices in one row, sideways swipe on phones */
 .mz-doors .happart-card { display: flex; flex-direction: column; align-items: flex-start; }
+.mz-doors.mz-doors--sand .happart-card { background: var(--sand); border-color: var(--gold-light); }
 .mz-doors__links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: auto !important; padding-top: 12px; }
 @media (min-width: 641px) { .mz-doors .happart__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
 @media (max-width: 640px) {
@@ -3642,3 +3632,12 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .page-xp .sdm-intro .cstart__title::after { margin-left: auto; margin-right: auto; }
 .page-xp .xp-why .head-row, .page-xp .xp-why .head-row > div { align-items: flex-start; text-align: left; }
 .page-xp .xp-why .head-row h2::after { margin-left: 0; margin-right: 0; }
+
+/* Merzouga hub: "Why Book Merzouga With Us" = navy band, 6 cards in one row on laptops */
+.mz-why, .page-swap main > .mz-why.happart { background: var(--navy); }
+.mz-why .happart__head h2 { color: #fff; }
+.mz-why .happart-card { background: #fff; border-color: transparent; }
+@media (min-width: 1101px) {
+  .mz-why .happart__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+  .mz-why .happart-card { padding: 20px 16px 22px; }
+}

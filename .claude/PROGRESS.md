@@ -1329,3 +1329,17 @@ Update (2026-12-02, owner) — Experiences page: "Why Private Morocco Tours" now
 Update (2026-12-02, owner) — Experiences page "Why Private Morocco Tours": paragraph made longer with keywords (private driver-guide, Sahara desert tours, imperial cities, luxury, honeymoon, family, tailor-made) + a separate bold line after a gap (.xp-lead--more). Wording mine: owner to confirm. Uncommitted.
 Update (2026-12-02, owner) — Experiences page "Why Private Morocco Tours": the bold "Tell us your dates…" line removed. Uncommitted.
 Update (2026-12-02, owner) — Fes and Marrakech desert pages: "The Road to Merzouga" section background changed from plain to sand (var(--sand)), one rule in styles.css after the .sdm-inc rule. Owner chose to keep sand. Uncommitted.
+
+Update (2026-12-02, owner: "Merzouga sahara desert" paragraph) - destinations/merzouga.html: new intro section "Merzouga Sahara Desert" (.mz-sahara, cstart/mk-intro pattern, .m-paras, 4 spans) between the trust bar and "How Are You Coming?". Facts from the page (150 m dunes, 9-10 h Marrakech, 8 h Fes, 2 nights); link to #desert-tours. Wording mine, owner to confirm. Checked at phone width only. Uncommitted.
+
+Update (2026-12-02, owner: card color) - Merzouga hub "How Are You Coming?" cards now sand (#f7f1e6) with a light-gold border; scoped by new class .mz-doors--sand (other hubs share .mz-doors, untouched). Uncommitted.
+
+Update (2026-12-02, owner: remove) - Merzouga hub: "Getting to Merzouga" section removed (map + 3 cards + note), its Getting There link in the jump bar, its .mz-ways CSS and the Leaflet css/js links. Uncommitted.
+
+Update (2026-12-02, owner: ticket on best) - Merzouga hub Desert Tours: "Top Pick" ribbon on the 3-Day Marrakech to Merzouga card (same pick as the Marrakech page, owner to confirm). Uncommitted.
+
+Update (2026-12-02, owner: move view all to the bottom) - Merzouga hub Desert Tours: corner link "View more desert tours" and the in-row end tile removed; one centred gold button "View all desert tours" (.hdest__more) under the 4 cards, all screen sizes. Checked at about 1200 px; phone not checked. Uncommitted.
+
+Update (2026-12-02, owner: Why Book section) - Merzouga hub "Why Book Merzouga With Us": 6 cards in one row from 1101 px (was 3x2), navy background with white title, cards stay white. Scoped class .mz-why. Navy was my choice (owner did not name a color), easy to swap. Phone/tablet layouts unchanged, not rechecked. Uncommitted.
+
+Update (2026-12-02, owner: "add enquiry") - Merzouga hub: enquiry form (copied from tours/index.html, ids mzq-*, enquiry "Merzouga", WhatsApp text for a private stay in Merzouga) added to the FAQ section, right of the FAQ on laptop (>=1025 px), above it on phone/tablet (tg-faq tg-enq-first, section id faq). Wording mine, owner to confirm. Checked 1366 and phone width; form send not tested. Uncommitted.
