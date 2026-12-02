@@ -3613,3 +3613,10 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 @media (max-width: 640px) { .page-sdm main .sdm-lead { font-size: .9rem; line-height: 1.8; } }
 /* Marrakech desert page: "Included on Every Tour" on the sand background, like the Sahara page (owner) */
 .page-sdm main > .sdm-inc { background: var(--sand); padding-bottom: 40px; }
+
+/* Fes desert page: note card under the tour list, says the details live on each tour page */
+.page-sdm .sdm-note { display: flex; gap: 14px; align-items: flex-start; margin: 28px 0 0; padding: 18px 22px; background: var(--navy); border: 1px solid var(--navy-800); border-radius: 10px; box-shadow: 0 8px 24px rgba(14,42,65,.18); }
+.page-sdm .sdm-note svg { flex: none; width: 26px; height: 26px; margin-top: 1px; color: var(--gold-light); }
+.page-sdm .sdm-note p { margin: 0; font-size: .92rem; line-height: 1.7; color: rgba(255,255,255,.82); }
+.page-sdm .sdm-note b { color: #fff; font-weight: 600; }
+@media (max-width: 640px) { .page-sdm .sdm-note { padding: 16px 16px; gap: 12px; } .page-sdm .sdm-note p { font-size: .88rem; line-height: 1.65; } .page-sdm .sdm-note b { display: block; } }
