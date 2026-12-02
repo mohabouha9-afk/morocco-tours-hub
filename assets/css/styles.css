@@ -3590,3 +3590,26 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .page-tours main .tps .tps-lead { margin: 18px 0 0; max-width: none; text-align: left; font-size: .95rem; line-height: 1.85; color: var(--ink); }
 .page-tours main .tps .tps-lead + .tps-lead { margin-top: 12px; }
 @media (max-width: 640px) { .page-tours main .tps { padding-top: 28px; } .page-tours main .tps .tps-lead { font-size: .9rem; line-height: 1.8; } }
+
+/* ==========================================================================
+   Marrakech desert page (body.page-sdm): titles and paragraphs start on the left (only "Private Marrakech Desert Tours" stays
+   centred; hero and closing banner too), the filter floats in when the tour list is reached
+   ========================================================================== */
+.page-sdm main :is(.head-row, .head-row > div, .hrev__head, .hfaq__head) { text-align: left; }
+.page-sdm main .head-row { align-items: flex-start; }
+.page-sdm main .head-row > div { width: 100%; }
+.page-sdm main :is(.head-row h2, .hrev__head h2)::after { margin-left: 0; margin-right: 0; }
+.page-sdm main .tsec__lead { max-width: none; margin: 10px 0 0; text-align: left; }
+.page-sdm main .sdm-days__lead { max-width: none; margin-left: 0; margin-right: 0; text-align: left; }
+@media (max-width: 640px) {
+  .page-sdm .sdm-intro .cstart__intro { text-align: left; }
+  .page-sdm .sdm-intro .cstart__title::after, .page-sdm .sdm-intro .cstart__intro p { margin-left: 0; margin-right: 0; }
+}
+/* Marrakech desert page: "The Road to Merzouga" title stays centred (owner) */
+.page-sdm .sdm-route .head-row, .page-sdm .sdm-route .head-row > div { text-align: center; align-items: center; }
+.page-sdm .sdm-route .head-row h2::after { margin-left: auto; margin-right: auto; }
+/* Marrakech desert page, second section intro: same ink style as the first section */
+.page-sdm main .sdm-lead { margin: 18px 0 0; max-width: none; font-size: .95rem; line-height: 1.85; color: var(--ink); text-align: left; }
+@media (max-width: 640px) { .page-sdm main .sdm-lead { font-size: .9rem; line-height: 1.8; } }
+/* Marrakech desert page: "Included on Every Tour" on the sand background, like the Sahara page (owner) */
+.page-sdm main > .sdm-inc { background: var(--sand); padding-bottom: 40px; }

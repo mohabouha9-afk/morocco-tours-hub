@@ -1304,3 +1304,15 @@ Update (2026-12-01, owner: "why Morocco tours, make it in a text. add why privat
 **Update (2026-12-02, owner: View all links to the city pages) — tours/index.html.** Marrakech, Casablanca, Tangier and Fes rows now end with a static "View all X tours" link to their tours-from page; Sahara row links to sahara-desert-tours.html (replacing the open-as-grid button). Grand, Northern, Coast, Student and theme-more keep the grid button (no page exists). Uncommitted.
 
 **Update (2026-12-02, owner: fix meta) — tours/index.html.** Meta, og and twitter descriptions now say 2 to 21 days (was 3 to 14). H1 "79" kept: the page lists 79 tours; the 85 in the review counted day trips. Committed with the days cards, Private or Shared and the View all links.
+
+**Update (2026-12-02, owner: Marrakech desert page first section, titles left, filter at second section) — desert-tours-from-marrakech.html + main.js + styles.css (block at the end, `.page-sdm`).** First section retitled "Private Marrakech Desert Tours", cut from two paragraphs to one 3-line `m-paras` paragraph (same facts). Titles and paragraphs start left (list, road, days, which desert, included, reviews, FAQ); only the first title, hero and closing banner stay centred. The filter is now `tbar--float` with `data-float-for="all-tours"` (new fallback in main.js for bars without anchor links): hidden at the top, slides in when the tour list reaches the header, hides after it. Checked laptop and phone (text checks). Research note: `.claude/research/desert-tours-from-marrakech-optimise-2026-12-02.md`. Uncommitted.
+
+**Update (2026-12-02, owner):** Marrakech desert page: "The Road to Merzouga" title back to centred (`.page-sdm .sdm-route`). Uncommitted.
+
+**Update (2026-12-02, owner):** Marrakech desert page: second section "Marrakech Desert Tours" got a 3-sentence intro (15 tours, 2 to 9 days, the three popular starts, how to use the filter), ink style like the first section (`.sdm-lead`). Wording mine, owner to confirm. Uncommitted.
+
+**Update (2026-12-02, owner):** Marrakech desert page: "Which Desert Fits You?" got a one-line intro (`.sdm-lead`). Uncommitted.
+
+**Update (2026-12-02, owner):** Marrakech desert page: "Included on Every Tour" now on the sand background (as on the Sahara page), white card kept. Uncommitted.
+
+**Update (2026-12-02, owner):** Marrakech desert page: "Read Before You Go" blog aside removed; enquiry form (copied from the Sahara page, ids `sdm-*`, trip "Desert Tours from Marrakech") now sits right of the FAQ on laptop and above it on phone/tablet (`tg-faq tg-enq-first`, id `faq`). Blog articles are no longer linked from this page (owner decision). Checked laptop. Uncommitted.

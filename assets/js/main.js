@@ -430,6 +430,7 @@ function moroccoForm(form) {
     var targets = Array.prototype.map.call(bar.querySelectorAll('a[href^="#"]'), function (a) {
       return document.getElementById(a.getAttribute('href').slice(1));
     }).filter(Boolean);
+    if (!targets.length && bar.dataset.floatFor) { var ft = document.getElementById(bar.dataset.floatFor); if (ft) targets.push(ft); } // bars without links: data-float-for = id of the section they belong to
     if (!targets.length) return;
     bar.classList.add('bar-float');
     bar.setAttribute('aria-hidden', 'true');
