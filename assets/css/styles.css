@@ -3506,3 +3506,34 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .page-tours main .hrev__head h2::after { margin-left: 0; }
 .page-tours main .hrev__head .tsec__lead, .page-tours main .hrev__head .hhow__lead { margin-left: 0; margin-right: 0; text-align: left; }
 @media (max-width: 640px) { .page-tours main .head-row p.m-paras { font-size: .84rem; } }
+
+/* ==========================================================================
+   Homepage: short left-aligned paragraph under each title, "view all" buttons below the cards,
+   What Sets Us Apart = one row of sand cards on laptop (same sand as the agency panel)
+   ========================================================================== */
+.home .hrev__head, .home .fleet__head { text-align: left; }
+.home .hrev__head h2::after, .home .fleet__head h2::after { margin-left: 0; margin-right: 0; }
+.home .hlead { margin: 12px 0 0; max-width: 80ch; text-align: left; font-size: .92rem; line-height: 1.65; color: var(--muted); }
+.home .hmore--notlap { display: flex; }
+.home .htours__more { margin-top: 28px; }
+@media (max-width: 640px) {
+  .home .hlead { font-size: .84rem; line-height: 1.6; margin-top: 10px; }
+  .home .htours__more { display: none; }
+}
+.home .happart--row .happart-card { background: var(--sand); }
+@media (min-width: 1101px) {
+  .home .happart--row .happart__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+  .home .happart--row .happart-card { padding: 20px 16px 22px; }
+  .home .happart--row .happart-card h3 { font-size: .78rem; line-height: 1.3; }
+  .home .happart--row .happart-card p { font-size: .82rem; line-height: 1.55; }
+}
+
+/* ==========================================================================
+   Sahara desert tours page: titles start on the left (the first "Why Morocco Desert Tours" stays centred),
+   a short 2-line paragraph under each title, the filter bar floats in at "Desert Tours from Marrakech"
+   ========================================================================== */
+.page-sdh main :is(.head-row, .head-row > div, .hrev__head, .hfaq__head) { text-align: left; }
+.page-sdh main :is(.head-row h2, .hrev__head h2)::after { margin-left: 0; margin-right: 0; }
+.page-sdh main .sdh-lead { margin: 10px 0 0; max-width: 80ch; text-align: left; font-size: .92rem; line-height: 1.65; color: var(--muted); }
+@media (max-width: 640px) { .page-sdh main .sdh-lead { font-size: .84rem; line-height: 1.6; } }
+.page-sdh main .sdh-lead + .htours__list, .page-sdh main .head-row .sdh-lead { margin-bottom: 0; }

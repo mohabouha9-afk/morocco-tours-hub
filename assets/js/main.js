@@ -425,7 +425,7 @@ function moroccoForm(form) {
 // Floating jump bar (hub pages, day trips, city tour pages): hidden at the top, slides in under the header
 // when the first linked section reaches the top and hides again after the last linked section ends.
 (function () {
-  var bars = document.querySelectorAll('nav.tbar--dt, nav.cat-nav');
+  var bars = document.querySelectorAll('nav.tbar--dt, nav.tbar--float, nav.cat-nav');
   Array.prototype.forEach.call(bars, function (bar) {
     var targets = Array.prototype.map.call(bar.querySelectorAll('a[href^="#"]'), function (a) {
       return document.getElementById(a.getAttribute('href').slice(1));
