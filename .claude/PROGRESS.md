@@ -1276,3 +1276,25 @@ Update (2026-12-01, owner: "why Morocco tours, make it in a text. add why privat
 **Update (2026-12-02, owner: "swap day trips and student tours") — tours/index.html.** Read as the Theme chips: "Student & Group" now comes before "Day Trips" in the filter (order: Sahara, Grand, Northern, Coast, Student, Day Trips, Family, Yoga, Photography, Honeymoon). The page sections themselves were not moved (Day Trips stays after How Many Days). Owner to say if they meant moving the sections. Uncommitted.
 
 **Done (2026-12-02) — Tours page work committed** (see git log; not pushed). Next: move How Many Days up and restyle, Private or Shared, reviews, booking intro, heading/meta numbers.
+
+**Update (2026-12-02, owner handoff: "move How Many Days up and restyle") — tours/index.html, styles.css (end).** "How Many Days Do You Have?" moved from below the browse block to right after "Best Morocco Tours" (before the filter bar; the Days content and links are unchanged). Restyled: left title, intro in the full-width ink style, sand cards with gold dash like the Sahara page. Checked at 1366 and 375 (cards scroll sideways on phone, no page overflow); 768 not checked. Uncommitted. Still open: Private or Shared section, reviews strip (owner picks reviews), booking intro, H1/meta numbers (85 tours, 2 to 21 days).
+
+**Update (2026-12-02, owner: "finish how many days: intro clarifies best choices by days and what each includes") — tours/index.html.** Days section intro rewritten (2 spans): these are our best private tours for the time you have, then what each length covers (2-3 dunes + camp night, 4-5 shorter drives or full dunes day, 6-8 imperial cities + Sahara, 9+ adds Chefchaouen and coast). Facts from the 4 cards; wording mine, owner to confirm. Uncommitted.
+
+**Update (2026-12-02, owner: "descriptions should be in the cards") — tours/index.html.** Days section: what each length includes moved into the 4 cards (2-3 reach the dunes with a camp night, plus the Zagora tip; 4-5 shorter drives or a full dunes day; 6-8 imperial cities + Sahara; 9+ adds Chefchaouen and the coast). Intro now 2 short sentences (best private tours for your time; each card shows what the days include). Uncommitted.
+
+**Update (2026-12-02, owner: "text should fill the card, looks thrown there") — styles.css (end).** Days cards: description text bigger (1.05rem, ink colour), tighter padding so the text fills the card; links back to .85rem so they stay on one line. Checked at 1366 only. Uncommitted.
+
+**Update (2026-12-02, owner: gap inside the day cards) — styles.css (end).** Days cards no longer stretch to equal height: grid align-items start, links follow the text directly. Uncommitted.
+
+**Update (2026-12-02, owner: card bottoms uneven) — styles.css (end).** Days cards equal height again with no gap: first card wider (1.5fr) on laptop, link rows share the spare height. Uncommitted.
+
+**Update (2026-12-02, owner: cards back to normal size) — styles.css (end).** Days cards: four equal columns again (1.5fr first card undone); equal height and spread link rows kept. Uncommitted.
+
+**Update (2026-12-02, owner: normal card size and font) — styles.css (end).** Days cards back to the original size and fonts (padding, h3 1.1rem, text .84rem, links .85rem, equal columns, links at the bottom); kept only the sand background and the ink intro. Uncommitted.
+
+**Update (2026-12-02, owner: no empty spaces in the day cards) — styles.css (end).** Days cards (original size and fonts): link rows share the spare height so the shorter cards have no empty gap. Uncommitted.
+
+**Update (2026-12-02, owner: real difference between days, longer card texts) — tours/index.html.** Days cards rewritten. 2-3 and 4-5 use the owner wording (short on time: quick taste of the Sahara, camel trek, camp, night under the stars; 4-5: explore without being rushed, "most popular" is the owner claim). 6-8 and 9+ written by me from the tour pages (7/8-day: Rabat, Meknes and Volubilis, Fes day, Merzouga camp, gorges, Ait Ben Haddou, one way Casablanca to Marrakech; 10/14-day: two nights Fes and dunes, Chefchaouen, Essaouira on the 14-day, round trip). Owner to confirm 6-8 and 9+. Uncommitted.
+
+**Update (2026-12-02, owner: it is about what is written, not the number of lines) — tours/index.html.** Days cards 6-8 and 9+ rewritten in the same style as 2-3 and 4-5 (who it is for and what it feels like, then the key places), no place lists. Owner to confirm. Uncommitted.
