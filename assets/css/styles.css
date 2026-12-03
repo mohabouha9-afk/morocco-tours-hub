@@ -3824,3 +3824,51 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .darr__hint { margin: 16px 0 0; font-size: .9rem; color: var(--ink); }
 @media (max-width: 900px) { .darr__cities { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 400px) { .darr__city { padding: 10px 10px; font-size: .9rem; } }
+
+/* ===== Phones: inner-page hero fills the first screen (photo first, content starts after the scroll; owner 2026-12-03) ===== */
+@media (max-width: 640px) {
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child { min-height: calc(100svh - var(--hero-strip, 0px)); display: flex; flex-direction: column; justify-content: flex-start; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner { width: 100%; box-sizing: border-box; }
+}
+/* phones: title block stays at the top, the text/facts under it drop to the bottom so the photo shows in the middle */
+@media (max-width: 640px) {
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner { flex: 1; display: flex; flex-direction: column; padding-bottom: 40px; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner > h1 + * { margin-top: auto; }
+}
+/* phones: bigger hero type so the text fills the screen better */
+@media (max-width: 640px) {
+  .site2 .site-header--overlay + .mobile-nav + main > .page-hero:first-child h1 { font-size: clamp(2rem, 9.5vw, 2.4rem); line-height: 1.06; margin-top: 8px; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .script { font-size: clamp(1.4rem, 6vw, 1.7rem); line-height: 1.15; margin-top: .25em; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner > h1 + p { font-size: 1rem; line-height: 1.6; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .breadcrumb { font-size: .9rem; }
+}
+/* phones: tour + day-trip heroes with a key-facts list lift it above the sticky book bar */
+@media (max-width: 640px) {
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner:has(> .dt-facts) { padding-bottom: 96px; }
+}
+/* phones: the flex column stretched the location tag across the screen; keep it its natural width */
+@media (max-width: 640px) {
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner > .dt-hero__loc { align-self: flex-start; }
+}
+/* phones: key facts follow the title directly (no big gap); the spare height shows as photo under them */
+@media (max-width: 640px) {
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner > h1 + .dt-facts { margin-top: 28px; }
+}
+/* phones: a hero with only a title (no paragraph/facts) rests the title at the bottom, so the area under the text is not left empty */
+@media (max-width: 640px) {
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner > h1:last-child { margin-top: auto; }
+}
+/* phones, final hero spacing (owner: no big empty areas): text block centred in the full-screen hero so the spare height splits into two small photo bands; a hero with only a title is compact instead of full-screen */
+@media (max-width: 640px) {
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner { justify-content: center; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner > h1 + * { margin-top: 22px; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner > h1 + .dt-facts { margin-top: 28px; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child .page-hero__inner > h1:last-child { margin-top: 8px; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child:has(.page-hero__inner > h1:last-child) { min-height: 0; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child:has(.page-hero__inner > h1:last-child) .page-hero__inner { padding-top: 120px; padding-bottom: 48px; }
+}
+/* phones: only heroes that have a facts list or a trust strip under them fill the screen; every other hero (blog, hubs, short intros) is compact so no big empty band appears */
+@media (max-width: 640px) {
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child:not(:has(.dt-facts)):not(:has(+ .trust--lift)) { min-height: 0; }
+  .site-header--overlay + .mobile-nav + main > .page-hero:first-child:not(:has(.dt-facts)):not(:has(+ .trust--lift)) .page-hero__inner { padding-top: 120px; padding-bottom: 48px; justify-content: flex-start; }
+}

@@ -455,3 +455,17 @@ function moroccoForm(form) {
     check();
   });
 })();
+
+/* phones: inner-page hero + the trust strip under it together fill the first screen (sets --hero-strip = strip height) */
+(function () {
+  var hero = document.querySelector('main > .page-hero:first-child');
+  var strip = hero && hero.nextElementSibling;
+  if (!strip || !strip.classList.contains('trust--lift')) return;
+  function set() {
+    var phone = window.matchMedia('(max-width: 640px)').matches;
+    hero.style.setProperty('--hero-strip', phone ? strip.offsetHeight + 'px' : '0px');
+  }
+  set();
+  window.addEventListener('resize', set);
+  window.addEventListener('load', set);
+})();
