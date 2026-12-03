@@ -3571,6 +3571,9 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .home .hrev__head, .home .fleet__head { text-align: left; }
 .home .hrev__head h2::after, .home .fleet__head h2::after { margin-left: 0; margin-right: 0; }
 .home .hlead { margin: 12px 0 0; max-width: 80ch; text-align: left; font-size: .92rem; line-height: 1.65; color: var(--muted); }
+/* Popular tours, Sahara tours and desert activities intros: the agreed full-width ink style (as on the Tours page) */
+.home :is(.htours--popular, .htours--desert, .htours--mzact) .hlead { max-width: none; margin-top: 18px; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+@media (max-width: 640px) { .home :is(.htours--popular, .htours--desert, .htours--mzact) .hlead { font-size: .9rem; line-height: 1.8; margin-top: 14px; } }
 .home .hmore--notlap { display: flex; }
 .home .htours__more { margin-top: 28px; }
 @media (max-width: 640px) {
@@ -3715,3 +3718,109 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 }
 
 @media (max-width: 640px) { #desert-tours .mz-more { display: none; } }
+
+/* Destinations page: "Where to Go in Morocco" intro (left title, full-width ink paragraphs, as on the Tours page) */
+.page-swap .dintro { padding-bottom: 8px; }
+.page-swap .dintro .hrev__head { text-align: left; margin-bottom: 0; }
+.page-swap .dintro .hrev__head h2::after { margin-left: 0; margin-right: 0; }
+.page-swap .dintro__lead { margin: 18px 0 0; max-width: none; font-size: .95rem; line-height: 1.85; color: var(--ink); }
+@media (max-width: 640px) { .page-swap .dintro__lead { font-size: .9rem; line-height: 1.8; margin-top: 14px; } }
+
+/* Destinations page: four region rows of 3 destination cards. Places, not products: photo with the name on it, no frame, no button, so they never look like the tour / day-trip / service cards. Swipe row on phones. */
+.page-swap .dreg { background: transparent; }
+.page-swap main > .dreg--alt { background: var(--cream); }
+.dreg[id] { scroll-margin-top: 150px; }
+.page-swap .dreg .hrev__head { text-align: left; margin-bottom: 20px; }
+.page-swap .dreg .hrev__head h2::after { margin-left: 0; margin-right: 0; }
+.dreg .dintro__lead { margin-top: 14px; }
+@media (min-width: 641px) { .dreg .htours__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
+.dcard { display: flex; flex-direction: column; height: 100%; padding: 10px 10px 16px; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 4px 16px rgba(14,42,65,.06); color: inherit; text-decoration: none; transition: transform .25s ease, box-shadow .25s ease; }
+.dcard__media { position: relative; display: block; overflow: hidden; border-radius: 10px; aspect-ratio: 4 / 3; }
+.dcard__media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.dcard__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(9,26,42,0) 45%, rgba(9,26,42,.82) 100%); }
+.dcard__name { position: absolute; left: 16px; right: 16px; bottom: 12px; z-index: 2; font-family: var(--serif); font-size: 1.35rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.15; color: #fff; }
+.dcard__best { display: block; margin: 14px 8px 0; font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-deep); }
+.dcard__desc { display: block; margin: 6px 8px 0; font-size: .88rem; line-height: 1.7; color: var(--ink); }
+.dcard__go { display: flex; align-items: center; justify-content: center; gap: 8px; margin: auto 8px 0; padding: 11px 16px; border-radius: 999px; background: var(--sand); font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-deep); transition: background-color .25s ease, color .25s ease; }
+.dcard__go svg { width: 16px; height: 16px; transition: transform .25s ease; }
+.dcard:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(14,42,65,.13); }
+.dcard:hover .dcard__media img { transform: scale(1.06); }
+.dcard:hover .dcard__go { background: var(--gold); color: #fff; }
+.dcard:hover .dcard__go svg { transform: translateX(4px); }
+.dcard:active .dcard__go { background: var(--gold-deep); }
+.dcard:active { transform: translateY(0); }
+.dcard:active .dcard__media img { transform: scale(1.02); }
+.dcard:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 14px; }
+@media (max-width: 640px) {
+  .dreg .htours__list { grid-auto-flow: column; grid-template-columns: repeat(3, 80%); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 24px 12px; margin: 0 -24px; scroll-padding-left: 24px; }
+  .dreg .htours__list::-webkit-scrollbar { display: none; }
+  .dreg .htours__list > li { scroll-snap-align: start; }
+  .dcard__name { font-size: 1.2rem; }
+}
+
+/* Destinations page: "Morocco on the Map" (title and line on the left like the other sections) */
+.page-swap .dmap .hrev__head { text-align: left; margin-bottom: 20px; }
+.page-swap .dmap .hrev__head h2::after { margin-left: 0; margin-right: 0; }
+.dmap .dintro__lead { margin-top: 14px; }
+.dmap .rmap--tall .rmap__map { height: 560px; }
+@media (max-width: 640px) { .dmap .rmap--tall .rmap__map { height: 440px; } }
+
+/* Destinations page: "How Long, and Where?" three rows by trip length (big day count, text and place links, our tours) */
+.page-swap main > .darr { background: var(--cream); }
+.page-swap .ddays .hrev__head { text-align: left; margin-bottom: 20px; }
+.page-swap .ddays .hrev__head h2::after { margin-left: 0; margin-right: 0; }
+.ddays .dintro__lead { margin-top: 14px; }
+.ddays[id] { scroll-margin-top: 150px; }
+.ddays__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+.dday { display: grid; grid-template-columns: 150px minmax(0, 1.5fr) minmax(0, 1fr); align-items: stretch; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 4px 16px rgba(14,42,65,.06); overflow: hidden; }
+.dday__len { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px 12px; background: var(--navy); color: #fff; text-align: center; }
+.dday__num { font-family: var(--serif); font-size: 2.5rem; font-weight: 700; line-height: 1; color: #fff; }
+.dday__unit { margin-top: 8px; font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #e4c27a; }
+.dday__body { padding: 24px 28px; }
+.dday__body h3 { margin: 0 0 8px; font-family: var(--serif); font-size: 1.3rem; line-height: 1.25; color: var(--navy); }
+.dday__body p { margin: 0; font-size: .9rem; line-height: 1.75; color: var(--ink); }
+.dday__places { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px !important; }
+.dday__places span { margin-right: 4px; font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-deep); }
+.dday__places a { padding: 5px 13px; border: 1px solid var(--line); border-radius: 999px; background: var(--sand); font-size: .8rem; color: var(--navy); text-decoration: none; transition: background-color .25s ease, color .25s ease, border-color .25s ease; }
+.dday__places a:hover, .dday__places a:focus-visible { background: var(--gold); border-color: var(--gold); color: #fff; }
+.dday__places a:active { background: var(--gold-deep); border-color: var(--gold-deep); color: #fff; }
+.dday__places a:focus-visible, .dday__tours a:focus-visible, .ddays__note a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.dday__tours { padding: 24px 28px; background: var(--sand); border-left: 1px solid var(--line); }
+.dday__tours h4 { margin: 0 0 10px; font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-deep); }
+.dday__tours ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.dday__tours a { display: block; padding: 6px 0; font-size: .88rem; line-height: 1.45; font-weight: 600; color: var(--navy); text-decoration: none; transition: color .25s ease, transform .25s ease; }
+.dday__tours a::after { content: " →"; color: var(--gold-deep); }
+.dday__tours a:hover, .dday__tours a:focus-visible { color: var(--gold-deep); transform: translateX(3px); }
+.dday__tours a:active { color: var(--navy); }
+.ddays__note { margin: 20px 0 0; font-size: .9rem; line-height: 1.7; color: var(--ink); }
+.ddays__note a { font-weight: 600; color: var(--gold-deep); }
+.ddays__note a:hover { text-decoration: underline; }
+@media (max-width: 900px) {
+  .dday { grid-template-columns: 1fr; }
+  .dday__len { flex-direction: row; justify-content: flex-start; gap: 10px; padding: 14px 20px; }
+  .dday__unit { margin-top: 0; }
+  .dday__num { font-size: 1.9rem; }
+  .dday__body, .dday__tours { padding: 20px; }
+  .dday__tours { border-left: 0; border-top: 1px solid var(--line); }
+}
+
+/* Destinations page: "Your Tour Starts Where You Land" text plus a wrap of departure-city links */
+.page-swap .darr .hrev__head { text-align: left; margin-bottom: 20px; }
+.page-swap .darr .hrev__head h2::after { margin-left: 0; margin-right: 0; }
+.darr .dintro__lead { margin-top: 14px; }
+.darr .dintro__lead > span { display: block; }
+.darr .dintro__lead > span + span { margin-top: .8em; }
+.darr[id] { scroll-margin-top: 150px; }
+.darr__label { margin: 0 0 14px; font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-deep); }
+.darr__cities { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.darr__city { display: flex; align-items: center; gap: 8px; height: 100%; padding: 12px 14px; background: #fff; border: 1px solid var(--line); border-radius: 6px; font-size: .95rem; font-weight: 500; line-height: 1.2; color: var(--navy); text-decoration: none; transition: border-color .18s ease, transform .18s ease; }
+.darr__city > svg:first-child { width: 16px; height: 16px; flex: none; color: var(--gold); }
+.darr__city span { flex: 1; min-width: 0; }
+.darr__city .cstart__chev { width: 14px; height: 14px; flex: none; color: var(--muted); transition: transform .18s ease; }
+.darr__city:hover, .darr__city:focus-visible { border-color: var(--gold); }
+.darr__city:hover .cstart__chev, .darr__city:focus-visible .cstart__chev { transform: translateX(2px); color: var(--gold-deep); }
+.darr__city:active { transform: scale(.98); }
+.darr__city:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.darr__hint { margin: 16px 0 0; font-size: .9rem; color: var(--ink); }
+@media (max-width: 900px) { .darr__cities { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 400px) { .darr__city { padding: 10px 10px; font-size: .9rem; } }

@@ -257,12 +257,14 @@ function moroccoForm(form) {
     });
     // drive-time tag on the road: tries points along the first leg (preferred spot first) and keeps
     // the first one that touches no pin, label, compass or legend — so it never covers anything
-    var road = data.legs[0].path.map(ll);
-    var chip = L.tooltip({ permanent: true, direction: 'center', className: 'rmap-chip', interactive: false }).setLatLng(road[0]).setContent((narrow && data.chip.textM) || data.chip.text).addTo(map);
+    var hasChip = !!(data.legs[0] && data.chip); // a pin-only map (no road) has no drive-time tag
+    var road = hasChip ? data.legs[0].path.map(ll) : [[0, 0]];
+    var chip = !hasChip ? null : L.tooltip({ permanent: true, direction: 'center', className: 'rmap-chip', interactive: false }).setLatLng(road[0]).setContent((narrow && data.chip.textM) || data.chip.text).addTo(map);
     // position by real distance along the road (mountain bends have many more points than straight roads)
     var cum = [0]; for (var q = 1; q < road.length; q++) cum.push(cum[q - 1] + Math.hypot(road[q][0] - road[q - 1][0], road[q][1] - road[q - 1][1]));
     var pointAt = function (t) { var goal = cum[cum.length - 1] * Math.max(0, Math.min(1, t)); for (var q = 1; q < cum.length; q++) { if (cum[q] >= goal) { var f = (goal - cum[q - 1]) / ((cum[q] - cum[q - 1]) || 1); return [road[q - 1][0] + (road[q][0] - road[q - 1][0]) * f, road[q - 1][1] + (road[q][1] - road[q - 1][1]) * f]; } } return road[road.length - 1]; };
     var placeChip = function () {
+      if (!hasChip) return;
       var el = chip.getElement(); if (!el) return;
       var tries = []; for (var k = 0.08; k <= 0.921; k += 0.04) tries.push(k);
       tries.sort(function (x, y) { return Math.abs(x - data.chip.at) - Math.abs(y - data.chip.at); });
