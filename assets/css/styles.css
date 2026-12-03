@@ -2055,6 +2055,7 @@ body:is(.home, .site2) { --serif: "Oswald", "Arial Narrow", sans-serif; }
 .dt-book__label { margin: 0; font-size: .7rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); }
 .dt-book__price { margin: 0 0 2px; font-family: var(--serif); font-size: 1.7rem; font-weight: 700; color: var(--ink); line-height: 1.15; }
 .dt-book__note { margin: 0 0 10px; font-size: .8rem; color: var(--muted); }
+.dt-book__per { font-family: var(--sans, 'Poppins', sans-serif); font-size: .78rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
 .dt-book__trust { display: flex; gap: 9px; margin: 0 0 12px; padding: 8px 12px; border-radius: 6px; background: var(--sand); font-size: .78rem; color: var(--muted); }
 .dt-book__trust svg { width: 17px; height: 17px; flex: none; color: var(--gold); margin-top: 1px; }
 .dt-book__trust b { display: block; color: var(--ink); font-size: .8rem; }
