@@ -1699,7 +1699,16 @@ body:is(.home, .site2) { --serif: "Oswald", "Arial Narrow", sans-serif; }
    About page (2026-11-12): Our Story (= homepage "Our Agency" panel), Mission & Vision,
    What Makes Us Different, Our Values, team swipe row, closing CTA
    ========================================================================== */
-.amv, .adiff, .avalues, .site2 .team { background: var(--cream); } /* one background like the homepage */
+.amv, .adiff, .aorigin, .site2 .team { background: var(--cream); } /* one background like the homepage */
+/* Our Story (founder's origin): short centred text column */
+.aorigin__in { max-width: 780px; text-align: center; }
+.aorigin h2 { margin: 0 0 18px; }
+.aorigin h2::after { content: ""; display: block; width: 44px; height: 2px; margin: 12px auto 0; background: var(--gold); border-radius: 2px; }
+.aorigin__lead { margin: 0 auto 20px; max-width: 30em; font-family: var(--serif); font-size: clamp(1.15rem, 1rem + .6vw, 1.45rem); font-weight: 600; line-height: 1.4; color: var(--ink); }
+.aorigin__in > p:not(.aorigin__lead):not(.aorigin__sign) { margin: 0 auto 12px; max-width: 40em; font-size: .94rem; line-height: 1.8; color: var(--muted); }
+.aorigin__sign { margin: 22px 0 0; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gold-deep); }
+.aorigin__sign b { display: block; font-family: var(--serif); font-size: 1.2rem; letter-spacing: .02em; text-transform: none; color: var(--ink); }
+@media (max-width: 640px) { .aorigin__in > p:not(.aorigin__lead):not(.aorigin__sign) { font-size: .9rem; line-height: 1.7; } }
 .astory .habout__media img { height: 400px; object-position: 50% 64%; }
 @media (max-width: 1100px) { .astory .habout__media img { height: 360px; } }
 @media (max-width: 640px) { .astory .habout__media img { height: 280px; } }
@@ -2371,7 +2380,8 @@ body.page-swap { background: #fffdf9; }
 @media (max-width: 640px) { .page-swap .trust--lift { background: var(--cream); } }
 .page-swap .cat-nav { background: rgba(255,253,249,.96); }
 /* About: its sections set their own cream background, and the Our Story panel was white on cream */
-.page-swap .habout, .page-swap .amv, .page-swap .adiff, .page-swap .avalues, .page-swap .team { background: transparent; }
+.page-swap .habout, .page-swap .amv, .page-swap .adiff, .page-swap .aorigin, .page-swap .team { background: transparent; }
+.page-swap .avalues { background: var(--cream); } /* owner 2026-12-03: Our Values on cream, white cards on top */
 .page-swap .habout__panel { background: var(--cream); }
 /* Morocco by Experience: jump bar, experience sections and reviews + blog row set their own cream */
 .page-swap .xjump, .page-swap main > .xexp, .page-swap .hrev { background: transparent; }
