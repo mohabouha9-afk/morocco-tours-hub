@@ -32,7 +32,7 @@
 - Plain static site, **no build step, no templating**: ~190 HTML pages, one `assets/css/styles.css` (tokens in `:root`), one `assets/js/main.js`.
 - **Header and footer are copy-pasted into every page** → change them by script only, and confirm with the owner first.
 - `styles.css` is shared: add page-scoped classes, check other pages don't break. Remove dead markup/CSS when rebuilding.
-- Keep SEO plumbing intact: `<title>`, meta, canonical, hreflang, JSON-LD, `sitemap.xml`, `robots.txt`, URLs. No price anywhere (page or JSON-LD).
+- Keep SEO plumbing intact: `<title>`, meta, canonical, hreflang, JSON-LD, `sitemap.xml`, `robots.txt`, URLs. Prices are the "From" prices already on service pages (EUR, per person, JSON-LD `Offer`; owner to confirm since commit 0954ad5, 2026-12-03). Never invent or change a price; the blueprints' older "no price" lines are superseded.
 - Semantic HTML, one `h1`; hover + focus-visible + active on every clickable; animate only `transform`/`opacity`, never `transition: all`.
 - Images: real files from `assets/images/` with `alt`, `width`/`height`, `loading="lazy"` (not the hero). New photos only with free licences and the owner's OK.
 - Preview: `node serve.mjs` → http://localhost:3000 (paths are root-absolute, never `file:///`). Check at 1366×768, 768 and 375 yourself; prefer text checks, one screenshot when it helps.
