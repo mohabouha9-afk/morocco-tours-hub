@@ -156,6 +156,16 @@ p { margin: 0 0 1em; }
 .dropdown--mega a.dropdown__all:hover { color: var(--navy); }
 .dropdown--mega a.dropdown__all:hover svg { transform: translateX(3px); }
 .dropdown--dest { min-width: 210px; }
+/* 3- and 4-column mega menus (Tours, Day Trips & Activities, Destinations) and right-aligned dropdowns */
+.dropdown--cols3 { min-width: 720px; }
+.dropdown--cols3 .dropdown__cols { grid-template-columns: repeat(3, 1fr); gap: 0 18px; }
+.dropdown--cols3 .dropdown__col:first-child { border-right: 0; padding-right: 0; }
+.dropdown--cols3 .dropdown__col + .dropdown__col { border-left: 1px solid var(--line); padding-left: 14px; }
+.dropdown--plain a.dropdown__link { display: block; padding: 7px 10px; border-radius: 8px; font-size: .88rem; font-weight: 500; color: var(--navy); white-space: nowrap; }
+.dropdown--plain a.dropdown__link:hover { background: var(--sand); color: var(--gold-deep); }
+.dropdown--plain .dropdown__label { white-space: nowrap; }
+.dropdown__more { font-weight: 700 !important; color: var(--gold-deep) !important; }
+.dropdown--end { left: auto; right: 0; }
 
 /* Browse-by toggle (tours listing) */
 .browse-view[hidden] { display: none; }
