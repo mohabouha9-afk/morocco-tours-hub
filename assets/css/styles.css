@@ -3872,3 +3872,63 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
   .site-header--overlay + .mobile-nav + main > .page-hero:first-child:not(:has(.dt-facts)):not(:has(+ .trust--lift)) { min-height: 0; }
   .site-header--overlay + .mobile-nav + main > .page-hero:first-child:not(:has(.dt-facts)):not(:has(+ .trust--lift)) .page-hero__inner { padding-top: 120px; padding-bottom: 48px; justify-content: flex-start; }
 }
+
+/* ===== Laptop detail layout (≥1101px): overview | at a glance, highlights | gallery (big photo + thumbnails), itinerary centred; phone/tablet keep the single column ===== */
+.dt-route, .dt-lap-only { display: none; }
+/* at a glance + highlights cards: all screen sizes (phone, tablet, laptop) */
+.dt-top__gl { margin-top: 24px; padding: 22px 20px 6px; background: #f7f2e9; border: 1px solid #e9dfcc; border-radius: 16px; }
+.dt-top__gl .dt-h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; font-family: var(--serif); font-size: 1.1rem; font-weight: 500; letter-spacing: .01em; text-transform: none; }
+.dt-top__gl .dt-h2::before { content: 'i'; display: grid; place-items: center; width: 20px; height: 20px; flex: none; border: 1.5px solid var(--gold); border-radius: 50%; color: var(--gold); font: italic 700 .72rem/1 Georgia, serif; }
+.dt-top__gl .dt-h2::after { display: none; }
+.dt-top__gl .dt-glance { margin-top: 0; grid-template-columns: minmax(0, 1fr); background: none; border: 0; border-radius: 0; overflow: visible; }
+.dt-top__gl .dt-glance > div { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; background: none; border-top: 1px solid #e3d9c5; }
+.dt-top__gl .dt-glance > div:first-child { border-top: 0; }
+.dt-top__gl .dt-glance svg { display: none; }
+.dt-top__gl .dt-glance dt { font-size: .82rem; }
+.dt-top__gl .dt-glance dd { text-align: right; }
+.dt-top__hi { margin-top: 40px; }
+.dt-top__hi .dt-high { margin-top: 0; padding: 18px 18px; border-radius: 12px; }
+.dt-top__hi .dt-high h3 { display: none; }
+.dt-top__hi .dt-ticks { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+.dt-top__hi .dt-ticks li { align-items: center; gap: 14px; }
+.dt-top__hi .dt-ticks li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.dt-top__hi .dt-ticks svg { box-sizing: content-box; width: 17px; height: 17px; margin-top: 0; padding: 8px; border-radius: 8px; background: rgba(201, 162, 74, .16); }
+@media (max-width: 640px) { .dt-top__hi .dt-ticks { grid-template-columns: minmax(0, 1fr); gap: 10px; } .dt-top__hi { margin-top: 36px; } }
+.dt-top__ga { margin-top: 48px; }
+.dt-itin, .dt-grid { margin-top: 48px; }
+@media (max-width: 640px) { .dt-top__ga, .dt-itin, .dt-grid { margin-top: 36px; } }
+@media (min-width: 1101px) {
+  .dt-top { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); column-gap: 44px; row-gap: 44px; align-items: start; }
+  .dt-top__ga { margin-top: 0; }
+  .dt-lap-only { display: block; }
+  /* overview column stretches to the height of the glance card; the route sits at the bottom */
+  .dt-top__ov { align-self: stretch; display: flex; flex-direction: column; padding: 26px 30px 24px; background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+  .dt-route { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: auto 0 0; padding-top: 18px; border-top: 1px solid var(--line); font-family: var(--serif); font-size: .86rem; color: var(--ink); }
+  .dt-route i { font-style: normal; color: var(--gold); }
+  /* at a glance and highlights: roomier on laptop, stretch to the row height */
+  .dt-top__gl, .dt-top__hi { margin-top: 0; }
+  .dt-top__gl { align-self: stretch; display: flex; flex-direction: column; padding: 26px 30px 12px; }
+  .dt-top__gl .dt-h2 { margin-bottom: 8px; font-size: 1.15rem; }
+  .dt-top__gl .dt-glance { flex: 1; grid-auto-rows: 1fr; }
+  .dt-top__gl .dt-glance > div { padding: 17px 0; }
+  .dt-top__hi .dt-high { padding: 22px 24px; }
+  .dt-top__hi .dt-ticks { gap: 12px 28px; align-content: space-evenly; }
+  /* gallery: one big photo, the rest as a row of thumbnails */
+  .dt-top__ga .dt-gal { gap: 10px; }
+  .dt-top__ga .dt-gal--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dt-top__ga .dt-gal--4 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dt-top__ga .dt-gal--6 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .dt-top__ga .dt-gal figure:first-child { grid-column: 1 / -1; }
+  .dt-top__ga .dt-gal img { height: 78px; }
+  /* second row: highlights and gallery end at the same line (the big photo and the cards flex to fill) */
+  .dt-top__hi, .dt-top__ga { align-self: stretch; display: flex; flex-direction: column; }
+  .dt-top__ga .dt-gal { flex: 1; grid-template-rows: minmax(0, 1fr) auto; }
+  .dt-top__ga .dt-gal figure:first-child { position: relative; min-height: 150px; }
+  .dt-top__ga .dt-gal figure:first-child img { position: absolute; inset: 0; height: 100%; }
+  .dt-top__hi .dt-high { flex: 1; display: flex; }
+  .dt-top__hi .dt-ticks { flex: 1; }
+  .dt-itin, .dt-grid { margin-top: 60px; }
+  .dt-itin { max-width: 880px; margin-left: auto; margin-right: auto; }
+  .dt-itin .dt-h2 { text-align: center; }
+  .dt-itin .dt-h2::after { margin-left: auto; margin-right: auto; }
+}

@@ -1421,3 +1421,35 @@ Done/Update (2026-12-03): phones (<=640px) inner-page hero now fills the first s
 Update (2026-12-03): phone inner-page hero reworked: min-height 100svh minus the trust strip (--hero-strip set by a small script at the end of main.js), title block top, paragraph just above the strip, strip below in its normal style; type sizes title 2-2.4rem, paragraph 1rem. Checked on sahara-desert-tours.html at 375x667.
 
 Update (2026-12-03): phone heroes, no big empty bands: full-screen only with a facts list (tours, day trips, activities) or a trust strip (hubs); text centred so spare height splits into two photo bands; all other heroes (blog, reviews, destinations index, About) compact (120px photo above, 48px below). Rules at the end of styles.css (max-width 640px). Measured on all ~217 pages at 375x740.
+
+**Update 2026-12-03 (laptop detail layout, TEST on 2 pages, uncommitted):** on laptop (>=1101px) the body now has a top zone `.dt-top` (Overview | "Tour/Day Trip at a Glance" card; Highlights | Gallery) and, for tours, the Itinerary centred full width (`.dt-itin`, 880px, like moroccofabuloustravel.com); the rest stays in `.dt-grid` with the sticky booking box. Phone/tablet unchanged (single column; the extra h2 `.dt-lap-h` are hidden there). Applied only to `tours/3-days-desert-tour-marrakech-to-merzouga.html` and `tours/marrakech-agafay-desert-day-trip.html`. CSS at the end of styles.css. Owner to confirm before rolling out to the other pages (booking box now starts below the itinerary / top zone).
+
+**Update 2026-12-03 (b):** owner did not like the 2-column top zone; laptop now stacks Overview, At a Glance (3-col card), Highlights (3 columns), Gallery (4/6 across) each full width; itinerary stays centred. Same two test pages, text sizes unchanged.
+
+**Update 2026-12-03 (c):** laptop layout restyled to match tourtomorocco.com 4-day Merzouga page: Overview | At a Glance card (label left, value right); Highlights as one card per line | Gallery as one big photo + thumbnail row; itinerary (tours) centred. Same 2 test pages, uncommitted, not rolled out; owner to confirm.
+
+**Update 2026-12-03 (d):** laptop At a Glance card restyled to the owner screenshot (warm tinted card, info icon + title inside, label left / value right, divider lines). Day-trip page uses the same CSS. Test pages only, uncommitted.
+
+**Update 2026-12-03 (e):** laptop Overview column stretches to the glance card height; a route line (from the itinerary stops) sits at its bottom under a divider (.dt-route, hidden on tablet/phone). Test pages only, uncommitted.
+
+**Update 2026-12-03 (f):** laptop Overview got a 3rd paragraph (`.dt-lead.dt-lap-only`, hidden below 1101px) built only from facts already on each page (tour: day-by-day character; day trip: pick-up 10:00, camel, camp, sunset, back 18:30, optional dinner). Glance card now stretches to the same height as the Overview (rows spread evenly). Copy is new: owner to confirm. Test pages only, uncommitted.
+
+**Update 2026-12-03 (g):** laptop Highlights now in two columns of cards (a lone last item spans both). Test pages only, uncommitted.
+
+**Update 2026-12-03 (h):** laptop second row: Highlights and Gallery now end on the same line (columns stretch; big photo and highlight cards flex to fill). Same 2 test pages, uncommitted.
+
+**Update 2026-12-03 (i):** Agafay day trip Highlights: added "Welcome mint tea at the camp", "Hotel or riad pick-up and drop-off", "No shopping stops, the day is yours" (all already on the page: Included list and glance) plus the "And much more along the way" line. Applies to all screen sizes. Owner to confirm.
+
+**Update 2026-12-03 (j):** laptop layout applied to a 2nd tour: `tours/4-day-marrakech-to-merzouga-desert-tour.html` (same `.dt-top` structure + route line from its itinerary stops; its overview was already long, so no extra paragraph). Script used: scratchpad restructure2.mjs (same logic as the earlier pages). Uncommitted.
+
+**Update 2026-12-03 (k):** laptop Highlights are now ONE white card (two columns of items with the tinted icon squares) instead of a card per item; still the same height as the Gallery. CSS only, affects all 3 test pages, uncommitted.
+
+**Update 2026-12-03 (l):** laptop layout (with Highlights card) applied to a 2nd day trip: `tours/fes-to-chefchaouen-day-trip.html` (route line Fes → Ouazzane → Chefchaouen → Fes; overview already 2 paragraphs, no extra paragraph). Uncommitted. Test pages now: 3-day Merzouga, 4-day Merzouga, Agafay day trip, Fes–Chefchaouen day trip.
+
+**Update 2026-12-03 (m):** laptop detail layout rolled out to all tour, day-trip and activity pages that use the standard structure (112 pages by script `rollout.mjs`, each page checked on its own: standard grid, overview parts, gallery count, tag balance, no text lost). Measured at 1366 on every page: Overview = Glance and Highlights = Gallery heights match; 16 pages also checked at 375, no overflow, extra headings/route hidden. Route line comes from each page map stops; 11 activity pages without a usable map have no route line (blank under the overview). NOT converted (different structure, owner to decide): casablanca-to-marrakech-transfer, fes-airport-transfer, marrakech-airport-transfer, merzouga-transfers, marrakech-hammam-experience, hassan-ii-mosque-casablanca-city-tour, tours/index and the six morocco-tours-from-* pages. Third-paragraph copy only on 2 test pages. Nothing committed.
+
+**Update 2026-12-03 (n):** the 11 activity pages without a route line got a laptop-only 3rd Overview paragraph (`.dt-lead.dt-lap-only`, hidden below 1101px) written only from facts on each page, so the Overview now reaches the glance card (leftover gap about 24px, same as pages with a route): erg-chigaga-luxury-desert-camp, marrakech-cooking-class, merzouga-4x4-desert-day-tour, merzouga-buggy-tour, merzouga-camel-trek-2-nights, merzouga-desert-camp-camel-ride, merzouga-luxury-desert-camp, merzouga-medfouna-cooking-class, merzouga-quad-biking, merzouga-stargazing-night, merzouga-sunset-camel-ride. New copy: owner to confirm. Uncommitted.
+
+**Update 2026-12-03 (o):** laptop Overview is now a white card (title inside, like the glance card). CSS only (.dt-top__ov inside the min-width:1101px block). Re-measured all 116 converted pages at 1366: Overview card and glance card same height, no empty gap under the text (max leftover under 60px), no horizontal overflow. Uncommitted.
+
+**Update (p) 2026-12-03:** The At-a-Glance card (warm card, info icon, label left/value right) and the Highlights card (icon squares, 2 columns, 1 column on phone) now apply on phone and tablet too, not laptop only. Checked at 375 (no overflow) and 1366 (Overview = Glance and Highlights = Gallery heights still equal). Uncommitted.
