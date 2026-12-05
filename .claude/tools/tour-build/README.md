@@ -67,6 +67,9 @@ page **wipes every edit made to that page afterwards**. Edit finished pages dire
 - `*-similar.json` — the 3 Similar Tours cards per page (made with `cards.js`).
 - `todra-hotels.json` — Todra Gorge hotels (Standard / Midrange / Luxury) with Tripadvisor links.
 
+## Section names (2026-12-05)
+The scripts hard-code the h2 names ("Overview", "Itinerary", "What's Included", "Accommodations"...). Since section names are now SEO-driven (see `.claude/PERFECT-TOUR.md` section 2), a new build script must take the h2 texts from the skill's brief, with the tab-bar labels and section ids unchanged. The `*-finish.js` files edited PERFECT-TOUR.md on past builds; do not copy that step (progress lives in `.claude/PROGRESS.md`).
+
 ## Next tour: how to reuse
 1. Copy the build script closest in length (3 or 4 days) to `build-<key>.js`, change `out`, URL, NAME,
    TITLE, DESC, HERO and every content block (days, highlights, gallery, included, costs, table,

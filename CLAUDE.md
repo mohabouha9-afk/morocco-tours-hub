@@ -18,7 +18,7 @@
 ## Current phase (2026-12-05)
 - [x] Homepage + global design · [x] day-trip, tour and hub blueprints · [x] all existing tours and day trips rebuilt
 - [→] **Content & SEO phase** with the `morocco-seo-content` skill (one page at a time); missing pages (new tours, activities, hubs) are added on the existing layouts.
-- [ ] Layout/design polish on chosen pages · [ ] Reviews rules pass · [ ] Google Keyword Planner connection · [ ] Deploy (301 redirects for the 5 deleted experience pages).
+- [ ] Layout/design polish on chosen pages · [ ] Reviews rules pass · Keyword Planner data: the owner pastes it on request (cannot be connected) · [ ] [ ] Deploy (301 redirects for the 5 deleted experience pages).
 
 ## How to work (owner rules)
 - Act as an expert in tourism, travel marketing and SEO. Copy follows the traveller's real worries and situation; every downside comes with its solution or a better-fit tour.

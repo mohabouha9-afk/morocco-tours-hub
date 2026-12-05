@@ -19,6 +19,14 @@ Start from the Part 1 brief. Read the module for the page family only. Invoke th
 
 **Anti-slop list (never):** em dashes; "unlock", "elevate", "seamless", "embark", "tapestry", "hidden gem" (unless it truly is), "in today's fast-paced world", "it's not just X, it's Y", "whether you're a... or a...", "look no further", empty superlatives, filler transitions, placeholder text, generic travel-brochure lines that fit any country. Vary sentence length. No exclamation marks in running copy.
 
+**Moments, not adjectives (owner, 2026-12-05; learned from competitor reading, see `.claude/research/competitor-writing-style-2026-12-05.md`).** Sell a day with the small real moments a traveller will remember, not with praise words.
+- Open each day or section with a time or an action; close it with where the traveller sleeps or what comes next.
+- One concrete moment per paragraph (a welcome, a stop, a walk, a sound), one surprising checkable fact per day or section (a height, a film, a distance).
+- Pair a conditional with its fallback in one line ("if there is time, otherwise the next morning").
+- Show the downside once, with its fix beside it, in the section where the reader meets it.
+- One short block per idea; vary sentence openings (no run of "You... You... You...").
+- A moment or fact only the owner can know (welcome tea, free time, which dune) is asked in the report as "Owner to confirm", never written on a guess.
+
 **Spelling and terms:** Marrakech, Merzouga, Erg Chebbi, Erg Chigaga, Chefchaouen, Aït Ben Haddou (match existing pages), riad, kasbah, medina, Berber/Amazigh as the page already uses. Currency EUR; local costs on the day in MAD only where a blueprint lists them.
 
 **Never:** tipping amounts, business names in trap warnings (name the trap type: fake guides, commission shops), invented stats, "best in Morocco" claims without proof, medical/visa promises without an official source.

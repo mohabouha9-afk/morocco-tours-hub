@@ -60,7 +60,7 @@ The owner wants search intent to win wherever it does not break layout, facts or
 | Need | First choice | Fallback |
 |---|---|---|
 | Real SERP, PAA, related searches | `mcp__serper__google_search`, `google_search_autocomplete` | WebSearch (extended mode for niche facts) |
-| Volume, CPC, difficulty | KeywordTool.io (Google Ads data), Keywords Everywhere, Mangools KWFinder, OpenSEO `research_keywords`; Google Keyword Planner once connected | `.claude/research/` files already saved, Google Trends for relative demand |
+| Volume, CPC, difficulty | KeywordTool.io (Google Ads data), Keywords Everywhere, Mangools KWFinder, OpenSEO `research_keywords`; **Google Keyword Planner via the owner (manual, see below)** | `.claude/research/` files already saved, Google Trends for relative demand |
 | Seasonality / trend | Google Trends MCP | Mangools `kwfinder_get_keyword_trends` |
 | Competitor page text | Firecrawl scrape, Serper `webpage_scrape` | WebFetch |
 | Own performance (after publish) | GSC via Mangools `gsc_search_analytics` / OpenSEO | GA4 via OpenSEO |
@@ -69,6 +69,8 @@ The owner wants search intent to win wherever it does not break layout, facts or
 | Images | `seo-images` skill | manual check of alt/width/height/size |
 | Blog briefs/outlines | `blog`, `seo-content-brief`, `seo-cluster` skills | this skill's Part 1 brief |
 | Intent/layout mismatch | `seo-sxo` skill | manual SERP page-type read |
+
+**Keyword Planner by hand (owner, 2026-12-05):** the owner has a Google Ads account and cannot connect it to Claude, but can paste Keyword Planner data on request (keyword ideas, monthly search volume, competition). At the end of Part 1 step 1.3, once the seed and candidate keywords are chosen, ask the owner for the Planner data in one short message: the exact keyword list (10-30), the country and language to select, and the columns wanted (avg monthly searches, 3-month and yearly change, competition, top-of-page bid). Keyword Planner has no keyword difficulty (its "competition" is advertiser competition), so take difficulty from Mangools or OpenSEO. Run the connected tools first, ask only for the keywords that decide the primary keyword, and record the pasted numbers in the research file with the date and the country selected.
 
 Search numbers from tools are estimates (20-50% off): use them for ranking opportunities, trends and relative size, not as promises. GSC is the ground truth for the site itself. AI never invents a volume.
 

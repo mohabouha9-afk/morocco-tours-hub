@@ -3943,3 +3943,14 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
   .dt-itin .dt-h2 { text-align: center; }
   .dt-itin .dt-h2::after { margin-left: auto; margin-right: auto; }
 }
+
+/* Itinerary day text: one short block per idea on every screen (owner, 2026-12-05) */
+.dt-prog--days .dt-prog__card p.m-paras > span { display: block; }
+.dt-prog--days .dt-prog__card p.m-paras > span + span { margin-top: 10px; }
+
+/* Phones: itinerary days use the full width, no number circle or line (owner, 2026-12-05); the box already says "Day N" */
+@media (max-width: 640px) {
+  .dt-prog--days::before { display: none; }
+  .dt-prog--days .dt-prog__n { display: none; }
+  .dt-prog--days li { gap: 0; }
+}
