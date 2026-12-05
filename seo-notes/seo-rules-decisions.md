@@ -1,3 +1,5 @@
+> **ARCHIVED 2026-12-05. Do not read for new work.** The `morocco-seo-content` skill, `OWNER-PROFILE.md` section 4 and the blueprints supersede this file. Known stale lines: image weight (now hero 200 KB, others 150 KB), FAQ rich results (retired 2026-05-07), the "rule-file edits needed" list (done).
+
 # SEO sources vs owner rules: decisions (2026-12-03)
 
 Compared the conflicts in `seo-content-knowledge-draft-1.md` section 17 against CLAUDE.md, OWNER-PROFILE.md, PERFECT-TOUR.md, PERFECT-DAY-TRIP.md and the git history. Default: keep the owner's rules, which were tested on the live pages. Change one only when the evidence is newer or the sources are clearly right. Everything marked "owner to confirm" is still the owner's call.

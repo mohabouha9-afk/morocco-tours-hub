@@ -1,4 +1,4 @@
-# Owner profile & site identity — read before any work
+# Owner profile & site identity — read for hubs, design and other pages; section 4 is also read for every tour and day trip
 
 This file sums up what has been learned about the owner of Morocco Tours Hub (how they decide, what they like and reject, how they want to work) plus the brand and design system built so far. The full dated log of each section lives in `.claude/PROGRESS.md` (search it, don't read it whole); this file is the short version that matters for the next job.
 
@@ -40,24 +40,36 @@ This file sums up what has been learned about the owner of Morocco Tours Hub (ho
 - Photos on review cards; 2×2 or 5-card review layouts; navy "featured" card when cards should all match.
 - Gold Moroccan arch frame around photos — keep photos simple, rounded.
 - Navy section backgrounds for card grids; "traveller worry" quotes above cards; extra WhatsApp buttons under sections.
-- A "View all" **card** at the end of a swipe row (use a plain gold arrow link), and that link on laptop (laptop gets an outlined button under the row).
+- A "View all" **card** at the end of a swipe row (use a plain gold arrow link). On the homepage the laptop gets an outlined button under the row, not that link. On tour and day-trip pages the laptop gets a text link above the cards (see the blueprints).
 - Big decorative kickers ("100% Private Tours", script lines above titles) — mostly removed.
 - Red ribbons (use brand gold); invented platform icons/award badges we don't have.
 - White page backgrounds site-wide (reverted to cream).
 - Stacked cards on phone for card groups (went back to one swipe row).
 
-## 4. Content rules
+## 4. Content rules (shared by every page type; the blueprints do not repeat them)
 
-- **Facts only from the site or verified sources.** Never invent prices, awards, stats or reviews. Review texts copied verbatim from `reviews.html`.
-- **No tipping amounts** anywhere.
-- Payment (owner confirmed): **20–30% deposit by bank transfer, balance on arrival in cash (EUR/USD/MAD) or by card.**
-- Owner facts for stats: **+7 years experience, 100% private, 100% local agency, 24/7 support in English.**
-- **Destination images show a monument or place, never a person.**
-- **Never use the same photo as hero on more than one page.** Pick from `assets/images/` (incl. the owner's own Instagram photos) and check sitewide first.
-- New photos: free licences only (Unsplash, no attribution), ask before downloading.
-- When I write new factual copy (programme times, inclusions), flag it for the owner to confirm.
+**Facts and money**
+- Facts only from the site, the owner or verified sources. Never invent prices, awards, stats or reviews. New factual copy (programme times, inclusions) is flagged "owner to confirm". Review texts are copied verbatim from `reviews.html`; review rules get their own pass later.
+- **Price:** the booking box and phone bar show the researched "From €X per person" already on the page, and the JSON-LD carries an `Offer` in EUR. Never invent or change a price. Booking note: "The price depends on your date/dates, your accommodation and the number of travellers." No "On request", no "we reply within 24 hours".
+- **Trust lines** in the booking box: **Transparent pricing** – What we agree on is what you pay · **Free cancellation** – Up to 24 hours before the tour/trip.
+- **Payment (owner confirmed):** 20-30% deposit by bank transfer, the rest on arrival or on the day in cash (EUR, USD or MAD) or by card. FAQ "How do I book and pay?" = 2 numbered steps + "Cancellation is free up to 24 hours before."
+- **Cancellation:** free up to 24 hours before.
+- **No tipping amounts** anywhere: "tips are up to you".
+- **Entrance fees** are never included and are paid on site; **lunches** are not included, with an honest approximate cost (the blueprints give the values).
+- **Owner facts for stats:** +7 years experience, 100% private, 100% local agency, 24/7 support in English.
+
+**People and vehicle**
+- The guide is a **local professional guide** (driver-guide on tours). Never write "licensed guide" (balloon pilots stay "licensed").
+- Vehicle: "Private air-conditioned 4×4 or minivan with driver (see our fleet → `../index.html#fleet`)"; child seats on request.
+- Promises the owner approved: WhatsApp confirmation of time and place the day before; medina riads = the driver meets you at the nearest gate; the driver stays with you all day; drop-off at a restaurant if you go out for dinner (day trips).
+
+**Images and SEO plumbing**
+- **Destination images show a monument or place, never a person.** Never use the same hero photo on more than one page: pick from `assets/images/` (incl. the owner's Instagram photos) and check sitewide first. New photos: free licences only (Unsplash, no attribution), ask before downloading.
 - Keep SEO plumbing intact (title, meta, canonical, hreflang, JSON-LD, sitemap, URLs). Deleted pages need 301 redirects at deploy time.
-- Use real search demand (DataForSEO, forums) to choose FAQ questions and blog posts.
+
+**Search demand and tools:** choose FAQ questions, section names and blog posts from real demand and forums. Connected tools: KeywordTool.io, Keywords Everywhere, Mangools, OpenSEO, Serper, Google Trends, Firecrawl, Search Console; Google Keyword Planner will be added later. The `morocco-seo-content` skill decides how to use them.
+
+**What SEO may change vs what stays fixed (owner, 2026-12-05):** section names (h2) and tab labels, the h1 and script line, hero facts, the 6 key facts, closing-banner title, meta and OG, FAQ, Think twice, Make It Your Own, image alts, internal links and JSON-LD may all be optimised for search intent, with the reason reported. Layout, markup and design, the booking box structure and its fixed lines above, header and footer (by script, owner confirms), URLs, routes and nights, and prices stay as they are unless the owner asks.
 
 ## 5. Brand identity
 

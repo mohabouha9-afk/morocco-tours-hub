@@ -1,3 +1,5 @@
+> **ARCHIVED 2026-12-05. Do not read for new work.** The `morocco-seo-content` skill, `OWNER-PROFILE.md` section 4 and the blueprints supersede this file. Known stale lines: image weight (now hero 200 KB, others 150 KB), FAQ rich results (retired 2026-05-07), the "rule-file edits needed" list (done).
+
 # SEO, GEO and content writing: first-draft knowledge list
 
 Raw extraction from the owner's learning folder. Nothing is filtered for fit yet. Section 17 flags what conflicts with current project rules. This is the input for the skill, not the skill.

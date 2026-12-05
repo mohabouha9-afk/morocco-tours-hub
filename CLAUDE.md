@@ -1,22 +1,24 @@
 # CLAUDE.md — Morocco Tours Hub website
 
 ## Read the right file for the job (only that one)
-- **Multi-day tour page:** read ONLY `.claude/PERFECT-TOUR.md`, then build.
-- **Day trip / experience / activity page:** `.claude/PERFECT-DAY-TRIP.md` (model page `tours/marrakech-agafay-desert-day-trip.html`).
+- **SEO / content / keyword / blog work:** invoke the `morocco-seo-content` skill (3 parts: prepare, write, revise). It outranks every other `seo-*` / `blog-*` skill; those are helpers only (no word-count minimums, no AI images of real places, FAQ markup optional). Its rules are strong defaults, not a cage: add your own expertise when it improves the page, say so in the report.
+- **Multi-day tour page:** `.claude/PERFECT-TOUR.md` + `.claude/OWNER-PROFILE.md` section 4 (shared business rules). Layout and build = the blueprint; research, keywords and copy = the skill first (it says what SEO may change).
+- **Day trip / experience / activity page:** `.claude/PERFECT-DAY-TRIP.md` (model page `tours/marrakech-agafay-desert-day-trip.html`) + OWNER-PROFILE section 4.
+- **Hub / destination page:** `.claude/PERFECT-HUB.md` (model page `destinations/fes.html`) + OWNER-PROFILE section 4.
 - **Any other page or design work:** `.claude/OWNER-PROFILE.md` (owner's taste, rejected ideas, brand, design system).
 - **History / a past fact** (which hotels a tour uses, saved routes, what was rejected, "owner to confirm" items): search `.claude/PROGRESS.md` with grep. Never read it whole.
 - **Logging:** after each finished change, add ONE short "Done/Update" paragraph at the end of `.claude/PROGRESS.md` (never in this file).
-- Research notes per page: `.claude/research/`. Build scripts and map tools: `.claude/tools/` (read `tools/tour-build/README` first; never re-run a script on a finished page).
+- Research notes per page: `.claude/research/`. Build scripts and map tools: `.claude/tools/` (read `tools/tour-build/README.md` first; never re-run a script on a finished page).
 
 ## The business
 - **Morocco Tours Hub**, local Moroccan operator, https://moroccotourshub.com/ — 100% private, tailor-made tours: Sahara desert (our strongest identity), imperial cities, Atlas, coast, day trips and activities.
 - Promise: private & customisable, local driver-guides, comfortable vehicles, small deposit + balance on arrival, transparent pricing ("what we agree on is what you pay").
 - WhatsApp **+212 621 460 083** → `https://wa.me/212621460083`.
 
-## Current phase (2026-11-19)
-- [x] Homepage + global design · [x] day-trip and tour blueprints · [x] all existing tours and day trips rebuilt
-- [→] **Adding missing pages** (new tours, activities, hubs) on the existing layouts.
-- [ ] Layout/design polish on chosen pages · [ ] Content & SEO phase · [ ] Deploy (301 redirects for the 5 deleted experience pages).
+## Current phase (2026-12-05)
+- [x] Homepage + global design · [x] day-trip, tour and hub blueprints · [x] all existing tours and day trips rebuilt
+- [→] **Content & SEO phase** with the `morocco-seo-content` skill (one page at a time); missing pages (new tours, activities, hubs) are added on the existing layouts.
+- [ ] Layout/design polish on chosen pages · [ ] Reviews rules pass · [ ] Google Keyword Planner connection · [ ] Deploy (301 redirects for the 5 deleted experience pages).
 
 ## How to work (owner rules)
 - Act as an expert in tourism, travel marketing and SEO. Copy follows the traveller's real worries and situation; every downside comes with its solution or a better-fit tour.
@@ -32,7 +34,8 @@
 - Plain static site, **no build step, no templating**: ~190 HTML pages, one `assets/css/styles.css` (tokens in `:root`), one `assets/js/main.js`.
 - **Header and footer are copy-pasted into every page** → change them by script only, and confirm with the owner first.
 - `styles.css` is shared: add page-scoped classes, check other pages don't break. Remove dead markup/CSS when rebuilding.
-- Keep SEO plumbing intact: `<title>`, meta, canonical, hreflang, JSON-LD, `sitemap.xml`, `robots.txt`, URLs. Prices are the "From" prices already on service pages (EUR, per person, JSON-LD `Offer`; owner to confirm since commit 0954ad5, 2026-12-03). Never invent or change a price; the blueprints' older "no price" lines are superseded.
+- Keep SEO plumbing intact: `<title>`, meta, canonical, hreflang, JSON-LD, `sitemap.xml`, `robots.txt`, URLs. Prices are the "From" prices already on service pages (EUR, per person, JSON-LD `Offer`; owner to confirm since commit 0954ad5, 2026-12-03). Never invent or change a price.
+- **What SEO may change (owner, 2026-12-05):** section names, h1, hero facts, the 6 key facts, banner title and copy follow search intent (reported each time); layout, design, booking-box structure, header/footer, routes and prices stay. Details: the skill's "Editable vs fixed" and OWNER-PROFILE section 4. If any rule file blocks effective SEO or content writing, fix the rule file and tell the owner.
 - Semantic HTML, one `h1`; hover + focus-visible + active on every clickable; animate only `transform`/`opacity`, never `transition: all`.
 - Images: real files from `assets/images/` with `alt`, `width`/`height`, `loading="lazy"` (not the hero). New photos only with free licences and the owner's OK.
 - Preview: `node serve.mjs` → http://localhost:3000 (paths are root-absolute, never `file:///`). Check at 1366×768, 768 and 375 yourself; prefer text checks, one screenshot when it helps.

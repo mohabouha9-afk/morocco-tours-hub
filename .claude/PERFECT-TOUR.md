@@ -3,7 +3,7 @@
 How to build (or rebuild) a multi-day tour page in `tours/`, the way the owner approved it on the
 3-day Marrakech → Merzouga page (2026-11-14) and the tours built after it (2-day Merzouga, 3-day and
 4-day Marrakech ⇄ Fes, 4-day and 5-day Fes → Marrakech, 5-day Marrakech → Fes, 4-day Marrakech → Erg Chigaga).
-**Owner (2026-11-17): for each new tour, read ONLY this file, then build.** Everything needed is here (process, rules, places in use, map tools); do not read OWNER-PROFILE.md or old research files first. Look up a related tour in `.claude/PROGRESS.md` (grep, never read it whole) only if a specific fact is missing.
+**Build rule (owner, 2026-12-05):** read this file plus `OWNER-PROFILE.md` section 4 (business rules shared with day trips: price, payment, cancellation, tips, guide, vehicle), then build. For research, keywords and copy, run the `morocco-seo-content` skill first; its Part 1 replaces step 2 below and its editable-vs-fixed list says what SEO may change. Look up a related tour in `.claude/PROGRESS.md` (grep, never read it whole) only if a specific fact is missing.
 Day trips have their own blueprint: `.claude/PERFECT-DAY-TRIP.md`.
 
 ---
@@ -12,18 +12,11 @@ Day trips have their own blueprint: `.claude/PERFECT-DAY-TRIP.md`.
 
 ## 1. The working process (always in this order)
 
-1. **Pick the tour** (section 10 lists what is left) and read its old page once (itinerary, links).
-2. **Research first. Never copy the previous page's content** (owner, 2026-11-15).
-   - Keyword volumes with **OpenSEO** (`get_keyword_metrics`, project "Default", US market).
-   - Who ranks on Google page 1 for the main keyword (`firecrawl_search`).
-   - Read 1–2 top pages in full: always **moroccofabuloustravel.com** (owner's reference for tours) +
-     the top GetYourGuide/Viator listing (rating, review count, pick-up/return times, inclusions,
-     the complaints in reviews).
-   - Forum worries: Reddit (read threads through Alexandria → `scrapecreators` `reddit/post-comments`;
-     Firecrawl can't scrape Reddit), TripAdvisor forum.
-   - Facts that change money/time (entrance fees, ticket rules, distances) from several sources;
-     when sources disagree, say so and write the safe version ("small fee at the door").
-   - Save everything to `.claude/research/<tour>-research.md` with links and short quotes.
+1. **Pick the tour** (all existing tours are rebuilt; new ones come from the content roadmap, section 10) and read its old page once (itinerary, links).
+2. **Research first. Never copy the previous page's content** (owner, 2026-11-15). Run the skill's Part 1 (keywords and volumes with the connected tools, SERP, top pages, forums, gap table, brief) and save it to `.claude/research/<tour-slug>-seo-<date>.md`. Tour extras the skill does not spell out:
+   - Always read **moroccofabuloustravel.com** (owner's reference for tours) and the top GetYourGuide/Viator listing: rating, review count, pick-up/return times, inclusions, the complaints in reviews. For grand tours, read the Google page-1 results in full, follow the proven route structure and answer the reviewers' complaints on the page (FAQ, Good to know).
+   - Reddit: read threads through Alexandria → `scrapecreators` `reddit/post-comments` (Firecrawl can't scrape Reddit); also the TripAdvisor forum.
+   - Facts that change money/time (entrance fees, ticket rules, distances) from several sources; when sources disagree, say so and write the safe version ("small fee at the door"). Check distances with OSRM.
 3. **Find what is unique about this tour** (e.g. the 5-day Marrakech → Fes ends with a guided Fes
    medina day). Lead with it: key fact 4, overview, one FAQ.
 4. **Ask the owner only what research can't answer** (pick-up time, who guides, camel ride length,
@@ -52,6 +45,8 @@ Day trips have their own blueprint: `.claude/PERFECT-DAY-TRIP.md`.
 Right column on laptop = **only the booking box**, so it follows the visitor down to the last line.
 Nothing else goes under it (tried and reverted: Make It Your Own, costs, guides, a comparison table).
 
+**Section names are SEO-driven (owner, 2026-12-05).** The names in the table are the default roles, not fixed text. Each `h2` may carry the search term and the intent where it reads naturally (e.g. "Overview" → "3-Day Marrakech to Merzouga Desert Tour", "Itinerary" → "Day-by-Day Itinerary", "What's Included" → "What's Included in the Price", "Accommodations" → "Where You Sleep: Riads and Desert Camp"). The tab-bar label stays short (1-2 words) and points to the same section `id`. Sibling tours must not share identical h2 sets. Layout, markup and the order below do not change.
+
 | # | Block | Notes |
 |---|---|---|
 | 1 | Hero `section.page-hero.dt-hero` | gold city chip, h1 = tour name + `.script` line, 4 facts: Duration, Start & end, Format: Private, Departures |
@@ -62,38 +57,27 @@ Nothing else goes under it (tried and reverted: Make It Your Own, costs, guides,
 | 6 | **What's Included** `#included` | Included / Not included / Good to know → **Costs on the way** → **Tour Map** (`h3.dt-h3` + `figure.rmap` + one-line note) |
 | 7 | **Accommodations** `#stay` | intro line + table + "Or similar, depending on availability…" note → **Is this tour for you?** = two boxes like the day trips: **Great for** (3 lines, tour-specific) + **Think twice if** (owner, 2026-11-15) |
 | 8 | **Reviews** `#reviews` | 4.9 from 5,000+ + Read more reviews + 3 site reviews (real, from reviews.html) |
-| 9 | **FAQ** `#faq` | 6 questions, first open, FAQPage JSON-LD built from the visible FAQ |
+| 9 | **FAQ** `#faq` | 6 questions (up to 8 when research shows more real ones), first open, FAQPage JSON-LD built from the visible FAQ |
 | 10 | **Make It Your Own** `#custom` | one line + 6 options in 2 columns (`.dt-ticks--2`), even number |
 | side | Booking box `aside.dt-aside.dt-aside--guides#book > .dt-aside__stick > .dt-book` | "Private tour" / **Book Your Dates** / price note / 2 trust lines / form → WhatsApp / Ask on WhatsApp / "Local agency · 7+ years · 24/7 +212…" |
 | 11 | **Similar Tours** `section.dt-others` | "View all tours" link above (laptop), 3 `.htour` cards, gold arrow link at the end of the swipe row (phones) |
 | 12 | Closing banner `section.hcta` | "Want to Change This Itinerary?" + "The N-day route is a starting point…" |
 | fixed | Phone bar `div.dt-mbar` | tour short name + "Free cancellation up to 24 h" + BOOK YOUR DATES |
 
-## 3. Fixed content (owner decisions — same on every tour)
+## 3. Fixed content for tours (owner decisions)
 
-- **Key facts = exactly 6, in this order:** Start & end (one card, "Fes → Marrakech" or "Marrakech")
-  · Type: Private tour · Accommodation: "Check below" (link to `#stay`) · **one tour-specific fact**
-  (e.g. "Desert night: Camp in the dunes", "Fes medina: Guided day included") · Payment: Small
-  deposit to book · Cancellation: Free up to 24 h before. Values short, one line each at 1366.
-- **No price** anywhere (not on the page, not in JSON-LD). Booking note: "The price depends on your
-  dates, your accommodation and the number of travellers." No "we reply within 24 hours".
-- Trust lines: **Transparent pricing** – What we agree on is what you pay · **Free cancellation** –
-  Up to 24 hours before the tour.
-- **Payment:** 20–30% deposit by bank transfer, the rest on arrival in cash (EUR, USD or MAD) or by
-  card. FAQ "How do I book and pay?" = 2 numbered steps + "Cancellation is free up to 24 hours before
-  the tour."
+Business rules shared with day trips (price and booking note, trust lines, payment, cancellation, tips, guide wording, vehicle, meeting promises, fees and lunch principle) live once in `OWNER-PROFILE.md` section 4. This section holds only what is specific to multi-day tours.
+
+- **Key facts = exactly 6**, one line each at 1366. Default set and order: Start & end (one card, "Fes → Marrakech" or "Marrakech") · Type: Private tour · Accommodation: "Check below" (link to the stay section) · **one tour-specific fact** (e.g. "Desert night: Camp in the dunes", "Fes medina: Guided day included") · Payment: Small deposit to book · Cancellation: Free up to 24 h before. **Labels and values may be adjusted for search intent and for what sets this tour apart (owner, 2026-12-05)**, keeping six short facts and the tour-specific one. Never put a downside here.
 - **One driver-guide does the whole tour** (no separate paid guide at the sites).
 - **Camel ride ≈ 1 hour** at sunset; back by camel or 4×4; sandboarding included (desert tours).
-- **Monument entrance fees are never included** — list them only in Costs on the way.
-- **Lunches not included**, honest cost "about €10–15 each; you choose where". Tips "up to you",
-  never an amount. No soft-drinks line.
-- **No shopping stops** unless the guest asks (say it in the overview / FAQ, not as a key fact).
-- Pick-up at the hotel, or the nearest gate for medina riads; exact time confirmed on WhatsApp.
-  A **winter early start** is mentioned only in Good to know.
+- **Monument entrance fees are never included**; list them only in Costs on the way.
+- **Lunches not included**, honest cost "about €10–15 each; you choose where". No soft-drinks line.
+- **No shopping stops** unless the guest asks (say it in the overview or FAQ, not as a key fact).
+- Pick-up at the hotel, or the nearest gate for medina riads; exact time confirmed on WhatsApp. A **winter early start** is mentioned only in Good to know.
 - Good to know **starts with** "This is a suggestion: tell us your preferences".
 - Highlights **end with** `li.dt-high__more` "And much more along the way".
-- Reviews: only real ones from reviews.html; desert reviews (Lukas M., Sarah L.) on desert tours.
-- Vehicle: "Private A/C 4×4 or minivan (see our fleet → `../index.html#fleet`)".
+- Reviews: real ones only (reviews.html); desert reviews on desert tours. Review rules get their own pass later.
 
 ## 4. Writing rules learned with the owner
 
@@ -103,7 +87,7 @@ Nothing else goes under it (tried and reverted: Make It Your Own, costs, guides,
   bends", "Long drives tire you: the 3-day tour splits the drive"). Honest facts (km/hours) live in
   the itinerary meta lines and the FAQ.
 - **Short wording when the idea is clear** and there is no SEO reason ("Hotel pick-up and drop-off").
-- **Say each thing once** across key facts, highlights, itinerary, included, FAQ.
+- **Say each fact once in full** across key facts, highlights, itinerary, included, FAQ. A section may restate the one fact it needs to answer its own heading (skill: every section stands alone), but never copy a whole line.
 - **Think twice if** (owner, final rule 2026-11-16): **exactly 3 lines, each a short question + short
   answer**, about the visitor's **worries and preferences** ("is this tour right for me?") → a better-fitting
   tour **or one of our services**. Each answer names the one real difference, read from the linked page
@@ -171,9 +155,9 @@ Header mega-menu counts are NOT changed without asking (header rollout = confirm
 
 ## 8. Technical checklist
 
-- Body `site2 page-swap`; title ≤ ~60 chars with the main keyword; own meta/og/twitter description;
+- Body `site2 page-swap`; title, meta, h1, keyword spots and alt text follow the skill (Part 2B); own meta/og/twitter description;
   canonical/hreflang/og:url = the page URL; JSON-LD = TravelAgency + **TouristTrip** (itinerary,
-  no price) + **FAQPage** built from the visible FAQ (check every JSON-LD parses).
+  + `Offer` with the page's From price, EUR) + **BreadcrumbList** + **FAQPage** (optional entity markup, identical to the visible FAQ). Check every JSON-LD parses.
 - At **1366×768**: booking box ≤ ~620px tall and on screen to the last line; key facts and
   highlights one line each; gallery 3 per row; map clean; tabs all point to a section; no console errors.
 - At **768 and 375**: no sideways scroll (`scrollWidth = innerWidth`), tables fit, map labels clean,
@@ -195,27 +179,10 @@ Header mega-menu counts are NOT changed without asking (header rollout = confirm
 - Copying FAQs, reviews and gallery photos from the previous tour page.
 - Centred hero title on laptop for the homepage (phones only).
 
-## 10. Progress (update when a tour is done)
+## 10. Open items and tour-specific rules learned
 
-**Rebuilt (20 desert tours, all logged in .claude/PROGRESS.md):** 2-day Marrakech → Merzouga · 3-day Marrakech → Merzouga ·
-3-day Marrakech → Fes · 4-day Marrakech → Fes via Merzouga · 4-day Fes → Marrakech · 5-day Fes → Marrakech ·
-5-day Marrakech → Fes · 4-day Erg Chigaga · 6-day Zagora/Ouzina/Merzouga · 7-day Erg Chigaga & Merzouga ·
-4-day Fes desert loop (Fes → Merzouga → Todra → Fes) · 3-day Errachidia · 4-day Errachidia (Todra Gorge loop) · 5-day Errachidia → Marrakech · 3-day Agadir → Merzouga → Marrakech · 4-day Agadir → Merzouga → Marrakech · 5-day Agadir → Merzouga → Errachidia airport · 3-day Rabat → Merzouga → Marrakech · 3-day Rabat → Merzouga → Rabat.
-
-**Desert tours still on the old layout:**
-student/group desert tours. Then the grand, northern, coast and themed tours.
-**Grand tours started (2026-11-16, owner: student/group desert tours skipped for now — group clashes with 100% private):** 7-day Marrakech → Fes, 8-day Imperial Cities & Sahara, 10-day Marrakech → Tangier, 10-day Tangier → Marrakech, 9-day Casablanca → Marrakech, 10-day Casablanca round, 10-day Marrakech → Casablanca, 8-day Marrakech → Casablanca, 7-day Marrakech → Tangier, 7-day Tangier → Marrakech, 12-day Grand Morocco (Tangier → Marrakech), 8-day Tangier → Marrakech, 7-day Imperial Cities (Tangier → Marrakech), 13-day Tangier → Marrakech via the deep south, 14-day Tangier loop, 7-day Casablanca → Marrakech, 6-day Casablanca → Marrakech, 12-day Marrakech → Casablanca, 13-day Marrakech → Casablanca, 14-day Marrakech round trip, 15-day Marrakech → Casablanca, 10-day Casablanca → Marrakech (10-days-morocco-journey), 12-day Agadir loop, 14-day Best of Morocco (Casablanca loop), 16-day Complete Morocco, 21-day Complete Morocco, 17-day Tangier → Marrakech done — **all grand tours rebuilt**.
-**Coast tours started (2026-11-17):** 18-day Atlantic Marrakech → Dakhla, 7-day Coastal Marrakech round trip (Essaouira, Imsouane, Taghazout, Agadir), 6-day Agadir → Marrakech via Essaouira, 4-day Marrakech → Essaouira → Agadir, 3-day Marrakech & Essaouira, 6-day Marrakech & surroundings (original route kept) — **all coast tours done**.
-**Northern tours started (2026-11-17):** 3-day Fes, Chefchaouen & Volubilis, 4-day Fes → Tangier via Chefchaouen, 5-day Tangier, Chefchaouen & Fes, 5-day Tangier → Marrakech, 7-day northern (original routes kept) — **all northern tours done**.
-**Themed tours started (2026-11-17):** 6-day family tour, 9-day honeymoon tour, 9-day yoga retreat, 11-day photography tour (original routes kept) — **all themed tours done**.
-**Student/group tours done (2026-11-17):** 3-day group (stays SHARED, owner), 3-day student Merzouga, 3-day student Fes, 4-day student, 5-day student Marrakech airport, 5-day student Tangier. Student perks (owner): free place for the teacher/organiser on large groups + lower price per person for bigger groups, no numbers. **Every tour page is now rebuilt.**
-**New tours from the content roadmap (2026-11-18):** 2-day Ouarzazate → Merzouga → Ouarzazate loop (build-oz2.js, 2026-11-23), 2-day Fes → Marrakech (build-fm2.js, 2026-11-23), 3-day Fes → Marrakech (build-fm3.js), 3-day Fes → Merzouga → Fes (build-fr3.js), 2-day Fes → Merzouga → Fes (build-fr2.js), 4-day Marrakech → Merzouga → Marrakech (build-mm4.js), 2-day Merzouga → Fes (build-mf2.js), 3-day Merzouga → Marrakech (build-mk3.js), 2-day Marrakech → Zagora (build-zg2.js), 3-day Marrakech → Erg Chigaga (build-ec3.js), 4-day Casablanca → Merzouga → Marrakech (build-cm4.js, 2026-11-19). Places: Zagora camps = Zagora Desert Camp / Tinfou Desertcamp / Zagora Luxury Desert Camp. Next candidates: Priority 1 in .claude/research/content-roadmap-2026-11.md.
-**Reviews in use:** only 6 real ones exist (Sarah L., James T., Maria G., Lukas M., Chloé D., Aisha K.); vary the trio per page.
-**Next tour:** the northern, coast and themed tours.
-**Grand-tour research (owner, 2026-11-16):** "search the web and analyze the top ranking pages" — read the Google page-1 results in full (Tripadvisor listings with ratings + reviewer complaints, moroccofabuloustravel.com, 1–2 agency pages), follow the proven route structure, and answer the reviewers' complaints on the page (FAQ, Good to know). Notes go in the build script header (no research file).
-**Phone table rule (2026-11-16):** long one-word names (Chefchaouen, Echchaouen, Tombouctou) can push the accommodations table wider than a 375px phone; check `.dt-acc-wrap` scrollWidth and add &shy; soft hyphens to the culprit cells (laptop shows the full word).
-**Still to update:** the 13 tours rebuilt before 2026-11-16 have the older, longer Think twice lines (no services) — apply the final rule when the owner asks.
-Check which pages are done with: `grep -l dt-prog--days tours/*.html`.
-
-**Errachidia airport tours (rule learned 2026-11-15):** most flights land in the evening, so the first night is a
-Merzouga hotel and the camp comes on day 2; we meet every flight at any hour; ending in Fes or Marrakech is offered. One-way tours also offer going on beyond the desert (Chefchaouen, Tangier, Rabat, Casablanca) in the FAQ + Make It Your Own, and drop-off at the arrival city's airport (owner, 2026-11-16). **Tours ending at Errachidia airport:** the daily Royal Air Maroc flight to Casablanca leaves ~06:15, so for that flight the last night is in Errachidia (≈10 min from the airport), otherwise a Merzouga hotel.
+- **Every tour page is rebuilt** (the dated done-lists are archived in `.claude/research/perfect-tour-progress-archive-2026-12-05.md` and logged in `.claude/PROGRESS.md`). Find pages on the layout with `grep -l dt-prog--days tours/*.html`. New tours come from Priority 1 in `.claude/research/content-roadmap-2026-11.md`; never invent a tour.
+- **Still to update:** the 13 tours rebuilt before 2026-11-16 have the older, longer Think twice lines (no services). Apply the final rule when the owner asks.
+- **Student/group tours:** the 3-day group tour keeps stays SHARED (owner). Student perks (owner): a free place for the teacher/organiser on large groups and a lower price per person for bigger groups, no numbers.
+- **Phone table rule (2026-11-16):** long one-word names (Chefchaouen, Echchaouen, Tombouctou) can push the accommodations table wider than a 375px phone; check `.dt-acc-wrap` scrollWidth and add `&shy;` soft hyphens to the culprit cells (laptop shows the full word).
+- **Errachidia airport tours (2026-11-15):** most flights land in the evening, so the first night is a Merzouga hotel and the camp comes on day 2; we meet every flight at any hour; ending in Fes or Marrakech is offered. One-way tours also offer going on beyond the desert (Chefchaouen, Tangier, Rabat, Casablanca) in the FAQ and Make It Your Own, and drop-off at the arrival city's airport (owner, 2026-11-16). **Tours ending at Errachidia airport:** the daily Royal Air Maroc flight to Casablanca leaves ~06:15, so for that flight the last night is in Errachidia (≈10 min from the airport), otherwise a Merzouga hotel.
