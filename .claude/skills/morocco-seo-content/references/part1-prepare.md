@@ -44,6 +44,7 @@ For the primary keyword (and the top 2 secondary), search from the target countr
 
 ## 1.5 Competitor and gap analysis
 
+- **First, before writing any tour (owner rule, 2026-12-06):** open the same tour (same start, end and length, or the closest one) on **tourtomorocco.com** and **moroccofabuloustravel.com** and read both pages in full: route, stops per day, times, hotels, inclusions, price display, FAQ. Note what they do better and what is missing, in the research file. Research only, never copy wording. If one of them has no matching tour, say so in the research file.
 - Analyse 3-5 pages that rank + **Morocco Fabulous Travel** + one local desert operator (one at a time; no pooling).
 - Record per competitor: structure, hook, proof (reviews, license, guides), price display, what is thin, what is wrong or outdated, what travellers complain about in reviews.
 - Build the **gap table**: topic/question | covered by whom | our honest answer | where it goes on our page.

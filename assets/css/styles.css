@@ -2554,6 +2554,7 @@ body.page-swap { background: #fffdf9; }
 .dt-prog__meta li { display: inline-flex; align-items: center; gap: 6px; font-size: .78rem; font-weight: 500; color: var(--ink); }
 .dt-prog__meta svg { width: 16px; height: 16px; flex: none; color: var(--gold-deep); }
 .dt-prog--days .dt-prog__card p { padding-bottom: 10px; }
+.dt-prog--days .dt-prog__card p:last-child { padding-bottom: 16px; }
 @media (max-width: 640px) {
   .dt-prog__meta { padding: 0 14px 14px; gap: 6px 14px; }
 }

@@ -27,3 +27,7 @@ Earlier files (read): `tour-3day-fes-marrakech-research.md` (opposite-direction 
 
 ## Owner to confirm
 Camel ride length (chip removed, no length written); Dades and Aït Ben Haddou hotels; pick-up 07:30; From price EUR 630 vs Viator from $699 (private) and shared options; Telouet kasbah as an add-on.
+
+## Keyword variants, Mangools related keywords, worldwide, 2026-12-06 (used for heading variety)
+fes to marrakech 4,200 · marrakech to fes 3,900 · marrakech to fes desert tour 830 · fes to marrakech desert tour 630 · 3 days tour from marrakech to fes 650 · 4 day tour from marrakech to fes 570 · fes to marrakech desert tour 3 days 410 · fes to marrakech desert tour 4 days 340 · marrakech to fes desert tour 4 days 300 · tours from marrakech to fes 290 · 5 days tour from marrakech to fes 260 · fes to marrakech tour 200 · 4 days tour from fes to marrakech 190 · desert tour from marrakech to fes 120 · marrakech to fes desert trip 120 · 5 days tour from fes to marrakech 110 · 4 days desert tour from fes to marrakech 70 · 5 days desert tour from fes to marrakech 60.
+Headings set: 4-day F-M overview "4 Days Tour from Fes to Marrakech via Merzouga" (190), FAQ "Fes to Marrakech Desert Tour, 4 Days" (340), banner "Fes to Marrakech Tour" (200). 5-day M-F overview "5 Days Tour from Marrakech to Fes" (260), FAQ "Marrakech to Fes Desert Tour" (830), banner "Marrakech to Fes Desert Trip" (120). 5-day F-M overview "5 Days Tour from Fes to Marrakech" (110), FAQ "Fes to Marrakech Desert Tour" (630), banner "Fes to Marrakech Desert Trip".
