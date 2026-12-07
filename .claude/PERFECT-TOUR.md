@@ -75,7 +75,7 @@ Business rules shared with day trips (price and booking note, trust lines, payme
 - **Lunches not included**, honest cost "about €10–15 each; you choose where". No soft-drinks line.
 - **No shopping stops** unless the guest asks (say it in the overview or FAQ, not as a key fact).
 - Pick-up at the hotel, or the nearest gate for medina riads; exact time confirmed on WhatsApp. A **winter early start** is mentioned only in Good to know.
-- Good to know **starts with** "This is a suggestion: tell us your preferences".
+- Good to know: **no stock opening line** (owner, 2026-12-05: stop repeating boilerplate); every line is specific to this route.
 - Highlights **end with** `li.dt-high__more` "And much more along the way".
 - Reviews: real ones only (reviews.html); desert reviews on desert tours. Review rules get their own pass later.
 
