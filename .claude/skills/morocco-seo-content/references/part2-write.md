@@ -49,7 +49,7 @@ Start from the Part 1 brief. Read the module for the page family only. Invoke th
 | Internal links | Min 3 per page + cluster links; descriptive anchors (not "click here"); to hub, pillar tour, add-on activity, better-fit tour, related guide. Day trip → multi-day tour. Blog → pillar page + 2-3 siblings. Every new page gets at least 2 inbound links added from existing pages. |
 | External links | Pages: sparingly, only official sources (park rules, ministry). Blog: a link for each checkable claim, usually 3-8, tier-1-to-3 sources only, never a quota. `rel` as the site already does. |
 | Images | Real files from `assets/images/`; `alt` natural and descriptive (subject + place + action, keyword only if true); descriptive hyphenated file name for new files; `width`/`height`; `loading="lazy"` except hero; WebP preferred; new/replaced images: hero 200 KB or less, others 150 KB or less; hero unique across the site. New photos only with free licences and owner OK. |
-| FAQ | Questions copied from real PAA/forum phrasing; answer in 1-3 sentences, direct first; text identical to the visible FAQ in JSON-LD. |
+| FAQ | Heading always contains the word "FAQ", keyword before or after it ("Errachidia to Merzouga FAQ"), never "Your Questions" (owner, 2026-12-08). Questions copied from real PAA/forum phrasing; answer in 1-3 sentences, direct first; text identical to the visible FAQ in JSON-LD. |
 | Closing | One clear next step tied to the topic (WhatsApp, booking box, best-fit tour). On Pages the closing banner title (about 40 characters) is the closing line and may carry the keyword. |
 
 ## C. Module: PAGES (tours, day trips, activities, hubs, destinations)

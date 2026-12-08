@@ -57,7 +57,7 @@ Nothing else goes under it (tried and reverted: Make It Your Own, costs, guides,
 | 6 | **What's Included** `#included` | Included / Not included / Good to know → **Costs on the way** → **Tour Map** (`h3.dt-h3` + `figure.rmap` + one-line note) |
 | 7 | **Accommodations** `#stay` | intro line + table + "Or similar, depending on availability…" note → **Is this tour for you?** = two boxes like the day trips: **Great for** (3 lines, tour-specific) + **Think twice if** (owner, 2026-11-15) |
 | 8 | **Reviews** `#reviews` | 4.9 from 5,000+ + Read more reviews + 3 site reviews (real, from reviews.html) |
-| 9 | **FAQ** `#faq` | 6 questions (up to 8 when research shows more real ones), first open, FAQPage JSON-LD built from the visible FAQ |
+| 9 | **FAQ** `#faq` | **h2 always contains the word "FAQ"**, with the search keyword before or after it ("Errachidia to Merzouga FAQ", "FAQ: Fes to Merzouga"); never "Your Questions" or "Distance, Flights and…" (owner, 2026-12-08) · 6 questions (up to 8 when research shows more real ones), first open, FAQPage JSON-LD built from the visible FAQ |
 | 10 | **Make It Your Own** `#custom` | one line + 6 options in 2 columns (`.dt-ticks--2`), even number |
 | side | Booking box `aside.dt-aside.dt-aside--guides#book > .dt-aside__stick > .dt-book` | "Private tour" / **Book Your Dates** / **no price-breakdown note** (owner, 2026-12-06: remove the `p.dt-book__note--price` "For 2 travellers… Each: 3–4…" line on every tour rebuilt from now on) / 2 trust lines / form → WhatsApp / Ask on WhatsApp / "Local agency · 7+ years · 24/7 +212…" |
 | 11 | **Similar Tours** `section.dt-others` | "View all tours" link above (laptop), 3 `.htour` cards, gold arrow link at the end of the swipe row (phones) |
