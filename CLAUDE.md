@@ -30,6 +30,13 @@
 - If a research tool (OpenSEO, Firecrawl) is out of credits, don't retry it: use web search, and check `.claude/research/` first.
 - **Tell the owner when to start a new session.** When this session gets long (a finished page plus another task, a context summary has happened, or many big files/screenshots were read), say so plainly at the end of the reply: "This session is getting long; start a new one for the next task." Give a one-line handoff (what is done, what is next, which file to read) so the new session starts fast. Never cut a task short for it.
 
+## Token economy (owner, 2026-12-09)
+Everything that enters the session is re-read on every later turn, so keep raw material out of the main context. Quality stays the same: the facts are kept, only the raw dumps go.
+- **Web research through a subagent.** Competitor pages, forum threads and SERP scrapes (Serper `webpage_scrape`, Firecrawl, web-fetch) go to a subagent (general-purpose). It saves full notes with URLs to `.claude/research/<page>.md` and returns only a structured summary (facts, keywords, headings, gaps). Short keyword/SERP lookups (search, autocomplete, Mangools) can stay in the main session.
+- **Read only what you need.** Find the section with grep, then read that line range. Never `cat` whole files, the whole skill, or a whole tour page. Don't re-read a file already read this session unless it changed.
+- **Text checks before screenshots.** Verify with `get_page_text` / `read_page` / `javascript_tool`; one screenshot only when the layout itself is the question.
+- **One page per session.** After the keyword map is approved and the research file is saved, suggest a fresh session for the writing.
+
 ## Technical rules
 - Plain static site, **no build step, no templating**: ~190 HTML pages, one `assets/css/styles.css` (tokens in `:root`), one `assets/js/main.js`.
 - **Header and footer are copy-pasted into every page** → change them by script only, and confirm with the owner first.
