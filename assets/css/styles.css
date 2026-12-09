@@ -3043,6 +3043,7 @@ body.page-swap { background: #fffdf9; }
 .page-hero__bg img.horse-hero-img { object-position: 50% 62%; }
 .dt-gal img.horse-crop-head { object-position: 50% 20%; }
 .page-hero__bg img.para-hero-img { object-position: 50% 45%; }
+.page-hero__bg img.taroudant-hero-img { object-position: 50% 30%; }
 
 /* Three Valleys day trip: portrait photos in wide crops — keep the peaks + lake shore, and the sun, in frame */
 .page-hero__bg img.tv-hero-img { object-position: 50% 66%; }
@@ -3955,3 +3956,28 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
   .dt-prog--days .dt-prog__n { display: none; }
   .dt-prog--days li { gap: 0; }
 }
+/* Student tours hub (tours/morocco-student-tours.html): 6 cards as 3 + 3, compare table, safety list */
+@media (min-width: 1025px) { .st-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.st-intro2 { margin-top: 12px; }
+.st-compare__title { margin: 38px 0 14px; font-size: 1.05rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--navy); }
+.st-compare th small, .st-size__table th small { display: block; font-weight: 400; font-size: .78rem; opacity: .75; }
+.st-size__note { margin: 18px 0 0; font-size: .92rem; line-height: 1.7; }
+.st-safety__list { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 28px; }
+.st-safety__list li { display: flex; gap: 12px; align-items: flex-start; font-size: .93rem; line-height: 1.65; }
+.st-safety__list svg { flex: 0 0 22px; width: 22px; height: 22px; margin-top: 2px; color: var(--gold); }
+.st-safety__list b { color: var(--navy); }
+@media (max-width: 768px) { .st-safety__list { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .st-compare thead { display: none; }
+  .st-compare, .st-compare tbody, .st-compare tr, .st-compare th, .st-compare td { display: block; width: 100%; }
+  .st-compare tr { padding: 12px 14px; border-bottom: 1px solid var(--line); }
+  .st-compare tbody th, .st-compare td { padding: 2px 0; border: 0; }
+  .st-compare tbody th { margin-bottom: 4px; }
+  .st-compare td { display: flex; gap: 8px; font-size: .88rem; }
+  .st-compare td::before { content: attr(data-l); flex: 0 0 72px; font-weight: 600; color: var(--muted); }
+}
+@media (max-width: 640px) {
+  .st-compare { min-width: 0 !important; }
+  .st-groups .st-groups__grid { grid-template-columns: 1fr; }
+}
+.sdh-table.st-size__table { min-width: 0; }
