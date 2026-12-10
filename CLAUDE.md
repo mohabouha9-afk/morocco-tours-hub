@@ -6,7 +6,7 @@
 - **Day trip / experience / activity page:** `.claude/PERFECT-DAY-TRIP.md` (model page `tours/marrakech-agafay-desert-day-trip.html`) + OWNER-PROFILE section 4.
 - **Hub / destination page:** `.claude/PERFECT-HUB.md` (model page `destinations/fes.html`) + OWNER-PROFILE section 4.
 - **Any other page or design work:** `.claude/OWNER-PROFILE.md` (owner's taste, rejected ideas, brand, design system).
-- **History / a past fact** (which hotels a tour uses, saved routes, what was rejected, "owner to confirm" items): search `.claude/PROGRESS.md` with grep. Never read it whole.
+- **History / a past fact** (which hotels a tour uses, saved routes, what was rejected, "owner to confirm" items): grep `.claude/PROGRESS.md` cut to 300 chars (see Token economy). Never read it whole.
 - **Logging:** after each finished change, add ONE short "Done/Update" paragraph at the end of `.claude/PROGRESS.md` (never in this file).
 - Research notes per page: `.claude/research/`. Build scripts and map tools: `.claude/tools/` (read `tools/tour-build/README.md` first; never re-run a script on a finished page).
 
@@ -34,6 +34,9 @@
 Everything that enters the session is re-read on every later turn, so keep raw material out of the main context. Quality stays the same: the facts are kept, only the raw dumps go.
 - **Web research through a subagent.** Competitor pages, forum threads and SERP scrapes (Serper `webpage_scrape`, Firecrawl, web-fetch) go to a subagent (general-purpose). It saves full notes with URLs to `.claude/research/<page>.md` and returns only a structured summary (facts, keywords, headings, gaps). Short keyword/SERP lookups (search, autocomplete, Mangools) can stay in the main session.
 - **Read only what you need.** Find the section with grep, then read that line range. Never `cat` whole files, the whole skill, or a whole tour page. Don't re-read a file already read this session unless it changed.
+- **PROGRESS.md (700 KB, very long lines):** always `grep -n -i "<word>" .claude/PROGRESS.md | cut -c1-300 | tail -15`, then `sed -n '<line>p'` only the one entry you need. Never print whole matching lines.
+- **Research files:** each starts with a `## Summary` block (key facts, keyword map, open questions). Read the summary first (`sed -n '1,/^## /p'` or grep the heading), then only the sections you need. Skill reference files: grep the module/step heading, read that range.
+- **Browser checks in batches:** check 1366/768/375 with one `browser_batch` (resize + one `javascript_tool` that returns all values), not one call per size and property.
 - **Text checks before screenshots.** Verify with `get_page_text` / `read_page` / `javascript_tool`; one screenshot only when the layout itself is the question.
 - **One page per session.** After the keyword map is approved and the research file is saved, suggest a fresh session for the writing.
 

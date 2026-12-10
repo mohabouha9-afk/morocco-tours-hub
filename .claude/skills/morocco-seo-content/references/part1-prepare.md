@@ -2,7 +2,7 @@
 
 Goal: know what the traveller searches, what Google and AI answers already show, where the gap is, and what this page must contain. Output = one research file + a brief. If a recent research file for the page already exists in `.claude/research/`, read it first and only update what is stale.
 
-Save to `.claude/research/<page-slug>-seo-<YYYY-MM-DD>.md`. Keep it short and scannable (tables, one-line findings).
+Save to `.claude/research/<page-slug>-seo-<YYYY-MM-DD>.md`. Keep it short and scannable (tables, one-line findings). Start the file with a `## Summary` block (10-20 lines: primary/secondary keywords, intent, key facts, gaps, open owner questions) so later steps read only that.
 
 ## 1.1 Inventory the site first (5 min, always)
 
