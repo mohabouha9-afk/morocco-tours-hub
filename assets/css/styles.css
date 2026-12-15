@@ -3063,6 +3063,7 @@ body.page-swap { background: #fffdf9; }
 }
 
 /* Hero framing for owner-supplied portrait photos (2026-11-24) */
+.page-hero__bg img.hp-0 { object-position: 50% 0; }
 .page-hero__bg img.hp-45 { object-position: 50% 45%; }
 .page-hero__bg img.hp-50 { object-position: 50% 50%; }
 .page-hero__bg img.hp-60 { object-position: 50% 60%; }
