@@ -1,7 +1,7 @@
 # 13-Day Morocco Tour from Tangier to Marrakech: Part 1 (2026-12-15)
 
 ## Summary
-- Page: tours/13-day-tangier-to-marrakech-tour.html. Rewrite, same route, nights and price (From EUR 1,790). STATUS: keyword map APPROVED by the owner 2026-12-15. Part 2: blocks 1-2 written (title, meta, hero, overview, key facts, highlights, gallery); next = block 3 (itinerary, days 1-13).
+- Page: tours/13-day-tangier-to-marrakech-tour.html. Rewrite, same route, nights and price (From EUR 1,790). STATUS: keyword map APPROVED by the owner 2026-12-15. Parts 2 and 3 DONE 2026-12-15 (not committed).
 - Primary: **13-day Morocco tour from Tangier**. Intent: ready to buy. SERP (US, 2026-12-15) = tour pages from small operators, plus Klook, tourHQ, kimkim. Page type is right.
 - Secondary: 13 days Morocco itinerary, 13 days in Morocco, 13 day Morocco tour, Tangier to Marrakech tour, Merzouga to Zagora (off-road / piste), 4x4 Morocco tours.
 - No volume for the 13-day phrases: Keywords Everywhere has 0 credits (402), Mangools "Invalid API Key", Keyword Tool gives words only. On file: tangier to marrakech 480 US, morocco tour from tangier 110 (KD 21), 4x4 morocco tours 60, morocco 2 week itinerary 90 US, draa valley 320, zagora desert 210.
