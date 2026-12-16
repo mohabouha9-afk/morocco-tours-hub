@@ -14,7 +14,7 @@ This file sums up what has been learned about the owner of Morocco Tours Hub (ho
 
 ## 2. How the owner wants to work
 
-- **One section at a time, in the order the owner chooses.** Do not redesign sections that were not asked for.
+- **Design work: one section at a time, in the order the owner chooses.** Content rewrites: one brief, then the full page, one review (owner, 2026-12-16). Do not redesign sections that were not asked for.
 - **Show, then adjust.** Build it, check it in the browser at 1366, 768 and 375, give a screenshot. Expect follow-ups like "a bit smaller", "one row", "same as the other section".
 - **Iterates by small corrections**: size, spacing, colour, one-row vs grid, which photo. Apply exactly the change asked, don't reinterpret the whole section.
 - **Will try and revert** (e.g. white backgrounds → back to cream). When something is reverted, record it so it isn't proposed again.
@@ -66,8 +66,6 @@ This file sums up what has been learned about the owner of Morocco Tours Hub (ho
 **Images and SEO plumbing**
 - **Destination images show a monument or place, never a person.** Never use the same hero photo on more than one page: pick from `assets/images/` (incl. the owner's Instagram photos) and check sitewide first. New photos: free licences only (Unsplash, no attribution), ask before downloading.
 - Keep SEO plumbing intact (title, meta, canonical, hreflang, JSON-LD, sitemap, URLs). Deleted pages need 301 redirects at deploy time.
-
-**Search demand and tools:** choose FAQ questions, section names and blog posts from real demand and forums. Connected tools: KeywordTool.io, Keywords Everywhere, Mangools, OpenSEO, Serper, Google Trends, Firecrawl, Search Console; Google Keyword Planner will be added later. The `morocco-seo-content` skill decides how to use them.
 
 **What SEO may change vs what stays fixed (owner, 2026-12-05):** section names (h2) and tab labels, the h1 and script line, hero facts, the 6 key facts, closing-banner title, meta and OG, FAQ, Think twice, Make It Your Own, image alts, internal links and JSON-LD may all be optimised for search intent, with the reason reported. Layout, markup and design, the booking box structure and its fixed lines above, header and footer (by script, owner confirms), URLs, routes and nights, and prices stay as they are unless the owner asks.
 

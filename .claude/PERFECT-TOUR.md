@@ -3,49 +3,28 @@
 How to build (or rebuild) a multi-day tour page in `tours/`, the way the owner approved it on the
 3-day Marrakech → Merzouga page (2026-11-14) and the tours built after it (2-day Merzouga, 3-day and
 4-day Marrakech ⇄ Fes, 4-day and 5-day Fes → Marrakech, 5-day Marrakech → Fes, 4-day Marrakech → Erg Chigaga).
-**Build rule (owner, 2026-12-05):** read this file plus `OWNER-PROFILE.md` section 4 (business rules shared with day trips: price, payment, cancellation, tips, guide, vehicle), then build. For research, keywords and copy, run the `morocco-seo-content` skill first; its Part 1 replaces step 2 below and its editable-vs-fixed list says what SEO may change. Look up a related tour in `.claude/PROGRESS.md` (grep, never read it whole) only if a specific fact is missing.
+**Build rule:** this file = layout, blocks and tour-specific content. `OWNER-PROFILE.md` section 4 = shared business rules. The `morocco-seo-content` skill = research, keywords, writing and the final checklist.
 Day trips have their own blueprint: `.claude/PERFECT-DAY-TRIP.md`.
 
 ---
 
 **Owner rule (2026-11-17): modify the tours we have, never invent new ones.** Keep each tour's original route (days, nights, stops) and rebuild only the layout and the writing; propose route changes to the owner instead of making them.
 
-## 1. The working process (always in this order)
+## 1. Extra steps for a tour (the process itself is in the skill)
 
-1. **Pick the tour** (all existing tours are rebuilt; new ones come from the content roadmap, section 10) and read its old page once (itinerary, links).
-2. **Research first. Never copy the previous page's content** (owner, 2026-11-15). Run the skill's Part 1 (keywords and volumes with the connected tools, SERP, top pages, forums, gap table, brief) and save it to `.claude/research/<tour-slug>-seo-<date>.md`. Tour extras the skill does not spell out:
-   - Always read **moroccofabuloustravel.com** (owner's reference for tours) and the top GetYourGuide/Viator listing: rating, review count, pick-up/return times, inclusions, the complaints in reviews. For grand tours, read the Google page-1 results in full, follow the proven route structure and answer the reviewers' complaints on the page (FAQ, Good to know).
-   - Reddit: read threads through Alexandria → `scrapecreators` `reddit/post-comments` (Firecrawl can't scrape Reddit); also the TripAdvisor forum.
-   - Facts that change money/time (entrance fees, ticket rules, distances) from several sources; when sources disagree, say so and write the safe version ("small fee at the door"). Check distances with OSRM.
-3. **Find what is unique about this tour** (e.g. the 5-day Marrakech → Fes ends with a guided Fes
-   medina day). Lead with it: key fact 4, overview, one FAQ.
-4. **Ask the owner only what research can't answer** (pick-up time, who guides, camel ride length,
-   which camps/hotels, cancellation, extras). Ask in one short numbered list. Never write a guess
-   as a fact. If the owner says "you choose / you are the expert", choose from research and **tell
-   them what you chose and why**, flagged "owner to confirm".
-   Owner (2026-11-16): "search, look what others do, you are the expert" → for route, nights, end point
-   and stops, decide from research yourself (check distances with OSRM) instead of asking; ask only facts
-   only the owner knows (pick-up time, which camps they use).
-5. **Build by script** from the latest approved tour page (same markup and classes), replacing every
-   block's content. Keep a copy of the old page in the session scratchpad (`<tour>-before.html`).
-   Template scripts + helpers (`cards.js` for Similar Tours cards, shared icons) are in
-   `.claude/tools/tour-build/` (read its README: never re-run a script on a finished page).
-   After building, **update this tour's card text/title on every page that links to it**
-   (homepage, tours/index, city page, related tours) so the old route isn't described there.
-6. **Route map** (see section 6), then **link the page** (section 7).
-7. **Check it yourself** at 1366×768, 768 and 375 (section 8) before reporting. Share a screenshot
-   only when it helps; say plainly what was checked and what still needs the owner.
-8. **Log it** at the end of `.claude/PROGRESS.md` (one short "Done/Update" paragraph per change, with "Owner to confirm") and
-   update this file when the owner sets a new rule.
-9. **Commit/push only when the owner asks** ("save changes" = commit; "push" = push the current
-   branch). Use a message file for `git commit -F` (PowerShell breaks here-strings).
+1. Read the old page once and carry over its route, nights and links.
+2. Find what is unique about this tour and lead with it: the tour-specific key fact, the overview, one FAQ.
+3. Check distances with OSRM. When sources disagree on a fee or a rule, write the safe version ("small fee at the door").
+4. Ask the owner only what research can't answer (pick-up time, camps, hotels, guides), in one short list. "You choose" = decide from research, say what and why, flag it "owner to confirm".
+5. New page only: build the markup from the latest approved tour (helpers in `.claude/tools/tour-build/`, read its README, never re-run a script on a finished page). All text is new. Replace every leftover: hero chip `span.dt-hero__loc`, hero route, key fact 1, `<meta name="keywords">`.
+6. Route map (section 6), links (section 7), technical check (section 8).
 
 ## 2. Page order (final, approved)
 
 Right column on laptop = **only the booking box**, so it follows the visitor down to the last line.
 Nothing else goes under it (tried and reverted: Make It Your Own, costs, guides, a comparison table).
 
-**Section names are SEO-driven (owner, 2026-12-05).** The names in the table are the default roles, not fixed text. Each `h2` may carry the search term and the intent where it reads naturally (e.g. "Overview" → "3-Day Marrakech to Merzouga Desert Tour", "Itinerary" → "Day-by-Day Itinerary", "What's Included" → "What's Included in the Price", "Accommodations" → "Where You Sleep: Riads and Desert Camp"). The tab-bar label stays short (1-2 words) and points to the same section `id`. Sibling tours must not share identical h2 sets. Layout, markup and the order below do not change.
+**Section names** in the table are default roles. The skill says which headings carry a search term. The tab-bar label stays short (1-2 words) and keeps the same section `id`. Layout, markup and order do not change.
 
 | # | Block | Notes |
 |---|---|---|
@@ -53,7 +32,7 @@ Nothing else goes under it (tried and reverted: Make It Your Own, costs, guides,
 | 2 | Section bar `nav.dtnav` | centred on laptop, gold dots, active section in gold (scroll-spy in main.js) |
 | 3 | **Overview** `#overview` | 2 short selling paragraphs → 6 key facts → Highlights |
 | 4 | **Gallery** `#gallery` | `.dt-gal--6`: 6 photos, 3 per row (2 on phones), **max 2 photos of the camp** |
-| 5 | **Itinerary** `#itinerary` | `ol.dt-prog.dt-prog--acc.dt-prog--days`: one open/close card per day (day 1 open), ~3–4 lines, then a meta line `ul.dt-prog__meta`: **"X hours on the road" (car icon, no km) + "Night: …" (bed icon) only** (owner, 2026-12-05, corrected on the 2-day Marrakech page; 2026-12-06: hours only, no km, and the night line always uses the bed icon, never the car icon; a day with neither, e.g. a walking day or a free city day, has no meta list; show only the hours on the road and the overnight; never meals, camel time, arrival or return lines; a day with no overnight shows the hours only; day texts of one tour stay close in length; day text is 2-3 spans in `p.m-paras`, fuller, scene first, one downside always with its fix; built on the 3-day Merzouga page, other tours follow when reworked) |
+| 5 | **Itinerary** `#itinerary` | `ol.dt-prog.dt-prog--acc.dt-prog--days`: one open/close card per day (day 1 open). Day text = 2-3 spans in `p.m-paras` (more on grand tours), scene first, days close in length. Then `ul.dt-prog__meta` with **only "X hours on the road" (car icon, no km) + "Night: …" (bed icon)**. A day with neither has no list |
 | 6 | **What's Included** `#included` | Included / Not included / Good to know → **Costs on the way** → **Tour Map** (`h3.dt-h3` + `figure.rmap` + one-line note) |
 | 7 | **Accommodations** `#stay` | intro line + table + "Or similar, depending on availability…" note → **Is this tour for you?** = two boxes like the day trips: **Great for** (3 lines, tour-specific) + **Think twice if** (owner, 2026-11-15) |
 | 8 | **Reviews** `#reviews` | 4.9 from 5,000+ + Read more reviews + 3 site reviews (real, from reviews.html) |
@@ -81,13 +60,8 @@ Business rules shared with day trips (price and booking note, trust lines, payme
 
 ## 4. Writing rules learned with the owner
 
-- **The top sells.** No downsides in the hero, overview or key facts (rejected: "Longest drive:
-  Day 3, 9 to 10 hours"). The road is sold as part of the trip.
-- **A downside only next to its solution or a better tour** ("Car-sick? Sit in front on the Tichka
-  bends", "Long drives tire you: the 3-day tour splits the drive"). Honest facts (km/hours) live in
-  the itinerary meta lines and the FAQ.
-- **Short wording when the idea is clear** and there is no SEO reason ("Hotel pick-up and drop-off").
-- **Say each fact once in full** across key facts, highlights, itinerary, included, FAQ. A section may restate the one fact it needs to answer its own heading (skill: every section stands alone), but never copy a whole line.
+- Voice, short sentences, downsides and repeats: see the skill. Rejected at the top of a page: "Longest drive: Day 3, 9 to 10 hours".
+- The road is sold as part of the trip. Honest driving hours live in the day lines and the FAQ.
 - **Think twice if** (owner, final rule 2026-11-16): **exactly 3 lines, each a short question + short
   answer**, about the visitor's **worries and preferences** ("is this tour right for me?") → a better-fitting
   tour **or one of our services**. Each answer names the one real difference, read from the linked page
@@ -100,10 +74,7 @@ Business rules shared with day trips (price and booking note, trust lines, payme
 - **Make It Your Own** = **add-ons and upgrades to this tour**, incl. our services, linked where a page
   exists (quad biking in the Merzouga dunes, upgrade to a luxury camp, a medina tour or hammam in
   Marrakech, end in Fes, go on to Chefchaouen…). 6 items.
-- **Never the same item in Think twice and Make It Your Own.** Be flexible: pick what fits each tour,
-  never a fixed list.
-- FAQ = the tour's own questions from research (only the booking FAQ repeats across pages).
-  Answers ~3 lines.
+- Pick what fits each tour, never a fixed list. Only the booking FAQ repeats across pages.
 - When the tour has **no monument visits** (2-day), don't mention fees, kasbahs to visit or a
   "Free:" line — only "short stops to stretch your legs and for lunch".
 
@@ -155,7 +126,7 @@ Header mega-menu counts are NOT changed without asking (header rollout = confirm
 
 ## 8. Technical checklist
 
-- Body `site2 page-swap`; title, meta, h1, keyword spots and alt text follow the skill (Part 2B); own meta/og/twitter description;
+- Body `site2 page-swap`; title, meta, h1, keyword spots and alt text follow the skill; own meta/og/twitter description;
   canonical/hreflang/og:url = the page URL; JSON-LD = TravelAgency + **TouristTrip** (itinerary,
   + `Offer` with the page's From price, EUR) + **BreadcrumbList** + **FAQPage** (optional entity markup, identical to the visible FAQ). Check every JSON-LD parses.
 - At **1366×768**: booking box ≤ ~620px tall and on screen to the last line; key facts and
@@ -164,9 +135,6 @@ Header mega-menu counts are NOT changed without asking (header rollout = confirm
   phone bar shows and hides while the booking box is visible.
 - Shell notes (Windows): use Node scripts in the scratchpad for edits with curly quotes or long HTML;
   `[IO.File]::WriteAllText` with UTF-8 no BOM; lazy images report width 0 until scrolled into view.
-
-**Keywords check (2026-11-17):** when deriving a build script from another tour's script, replace the `<meta name="keywords">` line too (the 6-day Agadir page shipped with the 7-day page's keywords).
-**Template check (2026-11-17):** pages built from the 8-day template must also replace the hero chip (`span.dt-hero__loc`, it holds an icon) and the hero `<small>Route</small>` value — the 12-day Agadir, 14-day and 16-day pages shipped with "Casablanca → Marrakech" there. Check all three (chip, hero route, key fact 1) by script after each build.
 
 ## 9. Tried and rejected (don't bring back)
 

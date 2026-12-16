@@ -1,11 +1,11 @@
 # 17-Day Morocco Tour from Tangier to Marrakech: Part 1 (2026-12-15)
 
 ## Summary
-- Page: tours/17-day-tangier-to-marrakech-grand-tour.html. Rewrite; same route, nights and price (From EUR 2,370). STATUS: keyword map APPROVED by the owner 2026-12-15. Blocks 1 and 2 approved; blocks 3 (gallery, itinerary), 4 (included to Think twice) and 5 (FAQ to banner) written, waiting for the owner OK. Next: Part 3 (revise).
+- Page: tours/17-day-tangier-to-marrakech-grand-tour.html. Rewrite; same route, nights and price (From EUR 2,370). STATUS: keyword map APPROVED by the owner 2026-12-15. All 5 blocks approved; Part 3 (revise) done 2026-12-16. Ouzina to Zagora = 6 to 7 hours (owner, 2026-12-16).
 - Primary: **17-day Morocco tour** (+ from Tangier). Intent: ready to buy. SERP (US, 2026-12-15) = small operators' tour pages, Tripadvisor, GetYourGuide, TourRadar. Page type is right.
 - Secondary: 17 day Morocco trip, 17 days in Morocco, 17 day Morocco itinerary, Tangier to Marrakech, Todra Gorge, Ouzina, Zagora.
 - No volumes: Keywords Everywhere 0 credits, Keyword Tool words only. Mangools not retried (invalid key earlier today).
-- Angle: the slow version of the deep south. No day over about 6 hours; nights in Midelt and at the Todra Gorge split the road; 16 nights in 12 stays; two nights by the sea at the end.
+- Angle: the slow version of the deep south. Only one day over 6 hours (Ouzina to Zagora, 6 to 7); nights in Midelt and at the Todra Gorge split the road; 16 nights in 12 stays; two nights by the sea at the end.
 - No matching tour on tourtomorocco (longest from Tangier 13 days) or moroccofabuloustravel (longest 14). tourtomorocco's 17-day from Casablanca is also "From EUR 2,370"; no hotel names, 7-9 hour days.
 - Competitors, worries and facts: 17-day-tangier-marrakech-competitors-2026-12-15.md.
 
@@ -51,5 +51,5 @@
 - Do not say the Todra Gorge is empty; say quieter than midday. Never promise flamingos or water at Dayet Srij.
 
 ## Owner to confirm
-- Ouzina to Zagora: about 6 hours (this page) or 6 to 7 (13-day page)?
+- Decided 2026-12-16: Ouzina to Zagora is 6 to 7 hours on both pages.
 - Hero photo: desert-acacia-shade.webp used since 2026-12-15 (looks close to the 2-day Zagora hero). Heating in the Todra hotels from November to February.

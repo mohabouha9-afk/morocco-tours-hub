@@ -1,8 +1,8 @@
 # The Perfect Hub (destination) page: blueprint
 
 **Model page:** `destinations/fes.html` (reworked, owner-confirmed and committed 2026-11-29). Other finished hubs: Marrakech, Merzouga, Agadir, Rabat, Chefchaouen, Ouarzazate, Essaouira, Casablanca (research files `.claude/research/<city>-hub-research-*.md`).
-**Read with:** `OWNER-PROFILE.md` section 4 (shared business rules) and, for research and copy, the `morocco-seo-content` skill (Pages module). Tours-from-city pages (`tours/morocco-tours-from-<city>.html`) are a different page type: the Marrakech one is their template.
-**Owner rules:** rework existing hubs only, never invent a new destination or tour. One section at a time, show then adjust.
+**Read with:** `OWNER-PROFILE.md` section 4 (shared business rules) and, for research and copy, the `morocco-seo-content` skill. Tours-from-city pages (`tours/morocco-tours-from-<city>.html`) are a different page type: the Marrakech one is their template.
+**Owner rules:** rework existing hubs only, never invent a new destination or tour. Content rewrites: the skill's process (brief, full page, one review). Design changes: one section at a time.
 
 ## 1. Job and intent
 A hub is the **pillar** of its city cluster: it serves "want to go" searches (`<city> tours`, `things to do in <city>`, `<city> travel guide`, `how many days in <city>`, `<city> to <place>`). It answers the traveller's planning questions fast, then sends them to the best-fit tour, day trip or blog guide. It links down to every tour, day trip and activity for that city and to the best blog posts, and every one of those links back.
@@ -29,7 +29,7 @@ Names are SEO-driven: each `h2` reads like the question or the search the travel
 Tables of quick answers are allowed on hubs (unlike tours). Keep the intro to 2 lines, answers to 3 lines, phone paragraphs 2-3 lines (`.m-paras`), no mobile scrollbars.
 
 ## 3. Technical
-- Title, meta, h1, keyword spots, alts and internal links follow the skill (Part 2B). JSON-LD: `CollectionPage`/`ItemList` + `BreadcrumbList` + `FAQPage` (optional entity markup, identical to the visible FAQ) + `TravelAgency` as already present. Valid and parsed.
+- Title, meta, h1, keyword spots, alts and internal links follow the skill. JSON-LD: `CollectionPage`/`ItemList` + `BreadcrumbList` + `FAQPage` (optional entity markup, identical to the visible FAQ) + `TravelAgency` as already present. Valid and parsed.
 - Keep URL, canonical, hreflang, sitemap. Header and footer links to a hub change only by script after the owner confirms.
 - Check 1366×768, 768 and 375; no sideways scroll.
 - After finishing: log one Done paragraph in `.claude/PROGRESS.md`; list "owner to confirm" items (distances, train times, prices).

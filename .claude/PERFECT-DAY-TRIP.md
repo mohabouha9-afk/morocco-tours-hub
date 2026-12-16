@@ -49,7 +49,7 @@ Business rules shared with tours (price and booking note, trust lines, payment, 
 ## 4. Per-trip data to fill (one set per page)
 | Field | Where it shows |
 |---|---|
-| Primary keyword + 3-8 secondary + search-intent label (from the skill's Part 1 brief) | title, h1, 2+ h2 names, first 100 words, FAQ questions, image alts |
+| Main keyword + 3-5 related terms + search-intent label (from the approved brief) | title, h1, 2+ h2 names, first 100 words, FAQ questions, image alts |
 | Script line, 2 overview paragraphs | hero, overview |
 | Duration, pick-up time, back time | hero facts, key facts, programme |
 | Drive line ("Only 40 minutes from Marrakech" / "About 3 h each way over the Tizi n'Tichka pass") | key fact "Drive" (only place it is said as a fact) |
