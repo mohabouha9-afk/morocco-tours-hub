@@ -60,7 +60,7 @@ Write every word of the page new: all blocks, meta, alts and schema text. Reuse 
 
 **Keywords**
 - Main keyword once each, naturally, in: title, h1, first 100 words, meta, hero photo alt.
-- Overview, itinerary and FAQ headings each carry a real search phrase, worded differently. Other headings only need to be clear and specific. Sister pages never share the same set of headings.
+- Overview, itinerary and FAQ headings each carry a real search phrase, worded differently. **No decoration in any title (owner, 2026-12-17):** h1 script line, h2, day titles, banner. Say exactly what the section holds, short, with a keyword when it fits naturally. No mood words, no list of stops after a colon. Good: "Agadir to Marrakech Itinerary in 6 Days", "Hotels in Taghazout, Essaouira and Marrakech", "Tour Highlights". Bad: "Six Days, from First Wave to Last Souk". Sister pages never share the same keyword headings; plain ones ("Tour Highlights", "What’s Included in the Tour") may repeat.
 - The exact tour name goes only in the title and h1. Never "Your Private [tour name]". Never stuff or hide keywords.
 
 ## 3. Checklist, then the owner's review

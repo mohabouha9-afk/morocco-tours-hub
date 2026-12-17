@@ -952,3 +952,67 @@ Done (2026-12-11): PROGRESS.md split. Entries before 2026-12-01 moved to `.claud
 **Done (2026-12-17): 10-day Marrakech to Tangier rewritten in full** (`tours/10-day-morocco-tour-marrakech-to-tangier.html`), brief approved, waits for the owner full review. Main keyword "Marrakech to Tangier tour"; new h1, all copy, 10 day texts, FAQ (8), schema + BreadcrumbList; same route, nights, price. Costs completed (Al-Attarine, Chefchaouen Kasbah, Caves of Hercules 80, Cap Spartel about 50); price-breakdown line removed. Hero = Moulay Idriss town (WebP, unique; todra-gorge-bridge is the same picture as todra-gorge-walk, do not use as hero); banner tangier-hero. Similar tours: 7-day Marrakech-Tangier, 10-day Marrakech-Casablanca, 10-day from Tangier. Cards updated on 5 pages, sitemap date. Owner to confirm: Tanger Med drop-off in the price. Not committed. Next proposed: 7-day Marrakech to Tangier.
 
 **Update (2026-12-17): 14-day Marrakech round trip, 10-day Marrakech to Tangier and 21-day Morocco tour APPROVED by the owner** ("approve, commit and save all the finished pages"), no corrections. All Marrakech pages of 2026-12-17 committed, not pushed. Owner to confirm, still unanswered: Tanger Med drop-off in the price, Safi potters' hill, Kasbah Amridil fee. Next page: 7-day Marrakech to Tangier (handoff saved).
+
+**Update (2026-12-17): 7-day Marrakech to Tangier, brief ready** (`.claude/research/7-day-marrakech-tangier-seo-2026-12-17.md`). Page not changed, waits for the owner OK.
+
+**Done (2026-12-17): 7-day Marrakech to Tangier rewritten in full** (`tours/7-day-marrakech-to-tangier-tour.html`), brief approved, waits for the owner full review. Main keyword "7-day Marrakech to Tangier tour"; new h1, all copy, 7 day texts, FAQ (8), schema + BreadcrumbList; same route, nights, price. Route line now ends in Tangier; Chefchaouen Kasbah 80 MAD added to costs; price-breakdown line and km chips removed. Hero unchanged (now WebP), banner erg-chebbi-caravan-sunset. Cards updated on 7 pages, sitemap date. Owner to confirm: Tanger Med drop-off in the price; day 7 timing (leave 09:00, Tangier about 13:00). Not committed.
+
+**Update (2026-12-17): 7-day Coastal Morocco from Marrakech, brief ready** (`.claude/research/7-day-coastal-marrakech-seo-2026-12-17.md`). Picked by demand (coast tours were never rewritten). Page not changed, waits for the owner OK.
+
+**Done (2026-12-17): 7-day Coastal Morocco from Marrakech rewritten in full** (`tours/7-day-coastal-morocco-tour-from-marrakech.html`), brief approved, waits for the owner full review. Main keyword "coastal Morocco tour"; all copy, 7 day texts, FAQ (8), schema + BreadcrumbList new; same route, nights, price. Off-route gallery photos and desert banner replaced (3 new WebP), Skala 60 MAD, Souk El Had Monday note, price-breakdown line and km chips removed. Cards updated on 8 pages, sitemap date. Checked 1366/768/375. Owner to confirm: Imsouane hotels open, Oufella prices. Not committed.
+
+**Done (2026-12-17): 4-day Marrakech, Essaouira and Agadir rewritten in full** (`tours/4-day-marrakech-essaouira-agadir-tour.html`), brief approved, waits for the owner full review. Main keyword "Marrakech Essaouira Agadir tour"; all copy, 4 day texts, FAQ (8), schema + BreadcrumbList new; same route, nights, price. Route line no longer says it returns to Marrakech. Gallery now shows the route (6 photos), Sahara banner replaced by Agadir beach; hero now WebP. Skala 60 MAD, Oufella "a ticket", price-breakdown line and km chips removed. Similar Tours: 4-day Agadir desert tour replaces the 6-day (still in Think twice and FAQ). Cards updated on 5 pages, sitemap date. Checked 1366/768/375. Owner to confirm: earliest flight day 4; Oufella prices; 4-day route in reverse from Agadir. Not committed.
+
+**Update (2026-12-17): 4-day Marrakech, Essaouira and Agadir page approved by the owner.** Still to confirm: day 4 flight time, Oufella prices, reverse route from Agadir. Not committed.
+
+**Update (2026-12-17): 3-day Marrakech and Essaouira, brief ready** (`.claude/research/3-day-marrakech-essaouira-seo-2026-12-17.md`). Main keyword "Marrakech and Essaouira tour". Page not changed, waits for the owner OK (brief, new hero photo, group price line).
+
+**Done (2026-12-17): 3-day Marrakech and Essaouira rewritten in full** (`tours/3-day-marrakech-essaouira-tour.html`), brief approved, waits for the owner full review. All copy, 3 day texts, FAQ (8), schema + BreadcrumbList new; same route, nights, price. Port before 17:00 and sunset on the beach (not the Skala), Skala 60 MAD, km chips and group price line removed, El Badi, spice and Sahara photos replaced. Cards on 6 pages, sitemap date. Open: hero photo choice (2 Unsplash options in the handoff), day 3 flight time. Not committed.
+
+**Done (2026-12-17): 3-day Marrakech and Essaouira, new hero** `essaouira-sea-walls-dusk.webp` (Unsplash, rigels, Unsplash License, https://unsplash.com/photos/SQxLsGEdx5s), chosen by the owner. Also share image, schema image and this tour's cards on 8 pages. Text review and day 3 flight time still open. Not committed.
+
+**Update (2026-12-17): 3-day Marrakech and Essaouira page approved by the owner.** Still to confirm: earliest flight accepted on day 3. Not committed. Next page: 6-day Agadir, Essaouira and Marrakech (`tours/6-day-morocco-tour-agadir-essaouira-marrakech.html`).
+
+**Update (2026-12-17): 6-day Agadir to Marrakech, brief ready** (`.claude/research/6-day-agadir-marrakech-seo-2026-12-17.md`). Main keyword "Agadir to Marrakech tour". Page not changed, waits for the owner OK.
+
+**Done (2026-12-17): 6-day Agadir to Marrakech rewritten in full** (`tours/6-day-morocco-tour-agadir-essaouira-marrakech.html`), brief approved, waits for the owner full review. Main keyword "Agadir to Marrakech tour"; h1 now equals the title; all copy, 6 day texts, FAQ (8), schema + BreadcrumbList new; same route, nights, price. Gallery now shows the coast, Sahara banner replaced, Skala 60 MAD and before 17:00, route line ended at "Agadir airport" by mistake (now Marrakech airport), km chips and group price line removed. Cards on 5 pages, sitemap date. Checked 1366/768/375. Open: hero photo choice, Oufella and Majorelle prices. Not committed.
+
+**Update (2026-12-17): no decoration in titles (owner rule).** 16 titles on the 6-day Agadir to Marrakech page made plain and precise (h1 script line, h2s, day titles, banner); rule added to the morocco-seo-content skill. Older pages not changed. Not committed.
+
+**Update (2026-12-17): decorative titles replaced on the 3-day, 4-day and 7-day coast tours** (h1 script line, h2s, day titles, banner), same owner rule as the 6-day page. Body text unchanged. Not committed.
+
+**Done (2026-12-17): 6-day Agadir to Marrakech, new hero** `taghazout-blue-boats-beach.webp` (Unsplash License, https://unsplash.com/photos/YHEGboFZ3g8), chosen by the owner. Also share image, schema image and this tour's cards on 6 pages. Full review still open. Not committed.
+
+**Update (2026-12-17): 6-day Marrakech & Surroundings, brief ready** (`.claude/research/6-day-marrakech-surroundings-seo-2026-12-17.md`). Main keyword "6-day Marrakech itinerary". Page not changed, waits for the owner OK.
+
+**Done (2026-12-17): 6-day Marrakech itinerary with day trips rewritten in full** (`tours/6-day-marrakech-surroundings-tour.html`), brief approved, waits for the owner full review. New name on the page, cards, 2 blog links and the contact form option; same route, nights, price. Film studios corrected to 130 MAD, Taourirt about 50 MAD, Le Jardin Secret named for day 2 (owner to confirm). BreadcrumbList added, price-breakdown line removed, 5 new WebP copies of our photos. Not committed.
+
+**Update (2026-12-17): 6-day Marrakech itinerary with day trips approved by the owner.** Still owner to confirm: Le Jardin Secret as the day 2 garden (100 MAD, tower 40), local guide on all 3 day trips, Taourirt Kasbah open or closed. Not committed. Next tour: 18-day Atlantic, Marrakech to Dakhla (brief first).
+
+**Update (2026-12-17): 18-day Marrakech to Dakhla, brief ready** (`.claude/research/18-day-marrakech-dakhla-seo-2026-12-17.md`). Main keyword "Marrakech to Dakhla tour". Page not changed, waits for the owner OK.
+
+**Done (2026-12-17): 18-day Marrakech to Dakhla rewritten in full** (`tours/18-day-atlantic-morocco-tour-marrakech-to-dakhla.html`), brief approved, waits for the owner full review. New name on the page, cards (tours index, Marrakech page, 7-day coastal), Essaouira hub link and contact form option; same route, nights, URL, price. Route line no longer ends in Marrakech, map distance corrected to about 1,900 km, Merzouga banner replaced, BreadcrumbList added, price-breakdown line removed, 4 WebP copies of our photos. Not committed.
+
+**Update (2026-12-17): 18-day Marrakech to Dakhla approved by the owner** ("I approve the previous page"). Owner to confirm items in its handoff stay open. Not committed.
+
+**Update (2026-12-17): 10-day Fes to Marrakech with nomads, brief ready** (`.claude/research/10-day-fes-marrakech-nomad-seo-2026-12-17.md`). Main keyword "10-day Morocco tour from Fes". Page not changed, waits for the owner OK. After it, the 9-day yoga retreat is the last multi-day tour not rewritten.
+
+**Done (2026-12-17): 10-day Morocco tour from Fes with a nomad night rewritten in full** (`tours/10-day-merzouga-desert-nomad-experience.html`), brief approved, waits for the owner full review. New name on the page, cards (tours index, Fes page, 7-day, yoga) and 3 blog links; same route, nights, hotels, URL, price. Dinners corrected 6 to 5, route line ends in Marrakech, Fes to Merzouga now 8 to 9 hours like the 5-day page, price-breakdown line removed, BreadcrumbList added, new hero and 3 WebP copies of our photos. 5-day Fes page: wrong "day in Essaouira" corrected. Not committed.
+
+**Update (2026-12-17): 10-day Fes to Marrakech with a nomad night approved by the owner** ("I approve the previous page"). Owner to confirm items in its handoff stay open. Not committed.
+
+**Update (2026-12-17): 9-day Sahara yoga retreat, brief ready** (`.claude/research/9-day-yoga-retreat-seo-2026-12-17.md`). Main keyword "Sahara desert yoga retreat". Page not changed, waits for the owner OK and for who teaches the yoga. Last multi-day tour not rewritten.
+
+**Done (2026-12-17): 9-day Sahara desert yoga retreat rewritten in full** (`tours/morocco-yoga-retreat-sahara-desert.html`), brief approved, waits for the owner full review. Main keyword "Sahara desert yoga retreat". New name on the page and cards (tours index x2, Marrakech page, Marrakech desert page, honeymoon hub); same route, nights, hotels, URL. Hero replaced (it was the same picture as the Merzouga hub hero), 9 FAQs, BreadcrumbList added, km removed from day chips, day 9 now 9 to 10 hours, two Erfoud hotels linked directly. "Daily yoga and meditation" in Included became "Time and place for yoga and meditation every day" until the owner says who teaches. Open items in `.claude/handoff/9-day-yoga-retreat.md`. Not committed.
+
+**Update (2026-12-17): 2-day Toubkal trek, brief ready** (`.claude/research/toubkal-2-day-trek-seo-2026-12-17.md`). All multi-day tours are rewritten; this was the only overnight trip left. Main keyword "2-day Toubkal trek from Marrakech". Page not changed, waits for the owner OK. The yoga retreat still waits for the owner full review.
+
+**Done (2026-12-17): 2-day Toubkal trek from Marrakech rewritten in full** (`tours/toubkal-2-day-trek-from-marrakech.html`), brief approved, waits for the owner full review. Summit time corrected (about 08:30, sunrise on the way up), day 2 now 9 to 11 hours, 9 FAQs, BreadcrumbList added, new hero (Asni ridge) and banner, 5 WebP photos, 2 new links in (Marrakech hub, Marrakech tours page). URL, route, price unchanged. Open items in `.claude/handoff/2-day-toubkal-trek.md`. Not committed.
+
+**Update (2026-12-17): 2-day Toubkal trek approved by the owner** ("Approve the page"). Owner to confirm items in `.claude/handoff/2-day-toubkal-trek.md` stay open. Not committed. Every trip with a night is now rewritten; next are the day tours and activities without a content pass.
+
+**Update 2026-12-17: Marrakech medina guided tour, brief written, waits for owner approval.** `.claude/research/marrakech-medina-tour-seo-2026-12-17.md` (main keyword "Marrakech guided tour"); page not touched. Found: 15:00 start reaches Ben Youssef at closing; `mosque-sunset.jpg` is not the Koutoubia (wrong alt on 5 pages).
+
+**Update 2026-12-17: Marrakech medina guided tour, whole page rewritten from the approved brief; waits for owner full review.** New copy, title, meta, 6 route steps (09:00 to about 13:00), 15:00 order (Bahia first, Ben Youssef about 17:15, Koutoubia last), 10 FAQs, BreadcrumbList + FAQPage, true gallery and Jemaa el-Fnaa banner, price-breakdown line removed. Price €40 unchanged. Hero = `ben-youssef-madrasa-courtyard.webp` (Unsplash wZxH9XnaHMU, Mauro Lima, owner chose it 2026-12-17). Open: guide badge; female guide; card titles on linking pages after approval; `mosque-sunset.jpg` wrong Koutoubia alt on 4 other pages.
+
+**Done 2026-12-17: Marrakech medina guided tour.** Owner approved the full page. Cards on 9 linking pages now say "Marrakech Guided Tour on Foot" with the Ben Youssef photo. `mosque-sunset.jpg` alt corrected on 4 pages (not the Koutoubia; place unknown, owner to replace or confirm, it is also the home Marrakech card and the airport transfer hero). Owner to confirm: guide badge, female guide, 19:00 finish.
