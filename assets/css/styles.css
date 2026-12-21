@@ -3040,9 +3040,10 @@ body.page-swap { background: #fffdf9; }
 /* Palmeraie camel ride page: keep the camels in frame (they sit low in these photos) */
 .page-hero__bg img.palm-hero-img { object-position: 50% 72%; }
 .dt-gal img.palm-crop-low { object-position: 50% 74%; }
-.page-hero__bg img.horse-hero-img { object-position: 50% 62%; }
+.page-hero__bg img.horse-hero-img { object-position: 50% 57%; }
 .dt-gal img.horse-crop-head { object-position: 50% 20%; }
-.page-hero__bg img.para-hero-img { object-position: 50% 45%; }
+.page-hero__bg img.para-hero-img { object-position: 64% 22%; }
+.dt-gal img.para-crop-lake { object-position: 50% 82%; }
 .page-hero__bg img.taroudant-hero-img { object-position: 50% 30%; }
 
 /* Three Valleys day trip: portrait photos in wide crops — keep the peaks + lake shore, and the sun, in frame */
