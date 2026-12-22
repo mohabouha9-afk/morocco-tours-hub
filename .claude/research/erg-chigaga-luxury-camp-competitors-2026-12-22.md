@@ -1,0 +1,60 @@
+## Summary
+Researched 2026-12-22 with WebSearch + WebFetch only (Serper, Mangools, KE failing). Several sites refused (Afar timeout, Pelago 404, Expedia 429, Lonely Planet 403, Booking.com empty). No Reddit or TripAdvisor thread text could be retrieved; the worries section rests on blogs, Fodor's/Lonely Planet snippets and listings.
+
+**Brand name.** "Erg Chigaga Luxury Desert Camp" is NOT one clearly identifiable brand. It is a generic descriptor used by many listings: Enchanting Travels "Erg Chigaga Luxury Desert Camp - Main Camp" and "Private Camp" (a travel-agency product, owner not stated, Trustpilot 4.9 is site-wide not camp-specific), Afar place page of the same name, worldtraveller73 review of "Erg Chigaga Luxury Desert Tented Camp" (2022). Also on OTAs: "Erg Chegaga Desert Luxury Camp" (Expedia/Hotels.com, id "Torza Camp"), "Desert Luxury Camp Erg Chigaga" (Booking.com, El Gouera), "Chigaga Desert Luxury Camp", "Luxury Desert Camp Erg Chegaga", "Zaila Erg Chigaga Luxury Camp", "Nubia Luxury Camp", "Le Sand Luxury Camp Chegaga", "Luxury Berber Camp", "Royal Sands Camp". No official site found for any of them. Risk: our page name matches generic wording, and Enchanting Travels/Afar/OTA listings hold the exact string. Search results for the exact phrase = OTA listings + Enchanting Travels, no local-agency page. Recommend a neutral page name (e.g. "Erg Chigaga Overnight Desert Camp", "Luxury Camp Overnight in Erg Chigaga") and not presenting it as a camp brand. Owner to confirm.
+
+**SERP page types** (WebSearch, US results, not Google exact SERP):
+- "erg chigaga luxury desert camp": OTA/aggregator listings (Booking via priceline/routard/easyjet mirrors, Expedia, Hotels.com), Enchanting Travels, Afar, bookretreats, glampinghub, Sun Trails Azalai.
+- "erg chigaga desert camp": Afar, Journey Beyond blog, Lonely Planet, Expedia/Hotels.com camp listings, Enchanting Travels.
+- "luxury desert camp morocco erg chigaga": OTA listings, Enchanting, glampinghub, bookretreats.
+- "erg chigaga camp from m'hamid": Wikivoyage M'Hamid, Lonely Planet, OTA listings, Expedia overnight tours, Hiking Life.
+- No local small-agency page for a single-night private luxury camp seen in the first results. The gap: a clear private overnight page with a fixed price, timing and transfer.
+
+**Competitor offer.** tourtomorocco.com: only a 5-day Marrakech-Erg Chigaga tour (from EUR 595), no Chigaga camp page (its overnight camp page is Merzouga). moroccofabuloustravel.com: site search "chigaga" returns nothing; no Chigaga page. Marketplace overnight offers: Expedia "Erg Chigaga 4x4 from M'Hamid" USD 229 pp with night + breakfast, camel ride and dinner EUR 30 pp extra (per search summary); Pelago private 4x4 Erg Chigaga with overnight luxury camp from USD 400.25 incl. pickup, sunset camel, lunch, dinner, breakfast, free cancellation (page itself 404 on fetch, snippet only); Expedia 3-day from M'Hamid USD 497.56 pp. Camp-only snippet: Expedia AU$427 for 1 night 2 adults (listing "Erg Chegaga Desert Luxury Camp"); Booking-style snippets USD 75 to 350 for 2 adults, conflicting and undated. Luxury Berber Camp shuttle USD 60 pp round trip (Hotels.com snippet).
+Our offer, EUR 190 pp private with 4x4 both ways, camel, tent with bathroom, dinner, breakfast, sits between the cheap USD 229 shared and USD 400 private. Gap to fill: say what is included (transfer, camel, dinner, breakfast, water), a fixed private price, the exact timing.
+
+## 1. Real camps (facts found)
+- **Enchanting Travels Main Camp** (https://www.enchantingtravels.com/hotels/erg-chegaga/erg-chigaga-luxury-desert-camp-main-camp/): luxury tents with rugs, spring mattresses, down bedding; ensuite baths but also "hot or cold bucket wash" (own wording conflicts); common lounge, hammocks, dinner under stars or open Berber tent; "Private Camp" 15 min from main camp. Price, transfer, heating, wifi, alcohol, children, season, cancellation: not given.
+- **Azalai Camp** (https://www.sun-trails.com/?p=3203): 6 medium tents + 2 VIP (8 total), canopy beds, mosquito nets, chemical toilets and pump showers with hot water, heavy blankets "necessary in winter" (no heater), candlelight dinner by fire pit, no alcohol sold (bring your own), drive from M'Hamid (east) or Foum Zguid (west), ask for camel ride before dunes to arrive at sunset, best September to May. No price.
+- **Erg Chigaga Luxury Desert Tented Camp** (https://worldtraveller73.com/2022/04/24/review-erg-chigaga-luxury-tented-camp-part-i-mhamid-morocco/): "more camp than luxury"; portable toilet + bucket shower; generators for power, dim; free-flow wine; windstorm on arrival ~20 min; camel ride 45 min; sandboarding, campfire; beef tagine dinner; breakfast yogurt, muesli, fruit.
+- **Desert Luxury Camp Erg Chigaga** (Booking.com, El Gouera): page returned empty. Snippets: rating 9.7 from only 24 reviews (thin), ~45 km from M'Hamid by one listing, ~100 km by another (conflict), private bathroom with shower, "need to book a transfer from M'Hamid, normal car cannot reach" (https://h.priceline.com/hotel/ma/desert-luxury-camp-erg-chigaga.en-gb.html). One review: jeep ride from M'Hamid ~1h40; desert storm during transfer.
+- **Luxury Berber Camp**: shuttle USD 60 pp round trip (https://ie.hotels.com/ho3231288608/luxury-berber-camp-m-hamid-el-ghizlane-morocco), snippet only.
+- Heating: one listing lists heating/AC, no guest evidence. Others use blankets. Wifi: none/solar power typical (whereintheworldisnina). Not verified: children, cancellation, closing dates per camp.
+- Lonely Planet (snippet, old): 4WD Dh1000-1300 per day with insurance + Dh350-500 camp. Dated.
+- Camp counts: Erg Chigaga "just over 20 camps" vs Erg Chebbi 200+ (https://www.journeybeyondtravel.com/blog/erg-chigaga.html).
+- Homestay-style: Brahim in M'Hamid, camp ~12 people, cold limited-water shower, solar power, payment on meeting, 10% tip comment (https://whereintheworldisnina.com/morocco-desert-tour/). Pushy tour sellers in town, especially at night.
+
+## 2. Facts, sources, conflicts
+- **M'Hamid to Chigaga distance**: 45 km (BookRetreats), ~50 (dangerousroads, Wikivoyage, Hiking Life), 55 (camp listing), 56 (Lonely Planet), 57 (horizonguides), 60+ (Nina blog, operators), up to 90-100 depending on camp (one comparison, one listing). Best summary: 50-60 km by track.
+- **4x4 time**: 2-3 h "at least" (https://www.dangerousroads.org/africa/morocco/12209-how-to-get-to-erg-chigaga-dunes-in-morocco.html); ~2 h (Nina; Fodor's 2h and 3h in two pages); 1h40 (one Booking review); 45-60 km off-road (touringinmorocco). Our 2 h is the middle; say "about 2 hours, up to 3 in sand or after rain".
+- **Foum Zguid to camp**: Lonely Planet "3 hours' drive"; ~90 km off-road (LP Iriqui); M'Hamid-Foum Zguid piste 145 km (forum). Single-source.
+- **Terrain**: hamada, chotts (dry lakes), deep fech-fech sand, unmarked, a sandstorm can erase track (dangerousroads). High-clearance 4x4 only; normal cars cannot reach camps (listings). M'Hamid itself reachable by any car on asphalt (Wikivoyage).
+- **Dune height**: Chigaga "some over 50 m" (Komoot); ~60 m (Wikipedia mirror); no source for 300 m; Chebbi up to 150 m (Malika in Morocco https://www.malika-in-morocco.com/post/erg-chebbi-vs-erg-chigaga-which-moroccan-sahara-destination-should-you-visit). Our 50-60 m / ~150 m claims hold.
+- **Erg size**: Wikipedia mirror ~40 km long x 15 km wide (my rough 600 km2 is unsourced). No km2 source.
+- **Marrakech to M'Hamid**: 446 km, 7h51 (Rome2rio); 7-8 h (earlier notes); 8-9 h via N9 (touringinmorocco p=10370); Malika table 445 km 7+ h but text says ~9 h. Use "about 8 hours".
+- **Bus**: CTM Marrakech to M'Hamid 160-190 Dh, ~10 h, 1 per day (Busbud); Wikivoyage 2017 timetable dated and CTM link marked dead; Supratours and Voyages Farah also serve. Alternative Marrakech-Zagora bus + taxi.
+- **Airport**: Zagora (OZG) and Ouarzazate (OZZ). Royal Air Maroc ATR flights Casablanca-Zagora; 2 to 4 per week, conflicting, ~1h45 (flightsfrom/flightconnections/Skyscanner, none official). Verify on royalairmaroc.com.
+- **Temps (Zagora table, touringinmorocco, one source)**: Jan 19/5, Feb 23/8, Mar 27/12, Apr 31/16, Oct 31/18, Nov 24/11, Dec 20/6, Jul 43/28 (high/low C). Other guide: Dec 22/7, Jan 21/6. Operators/Wikivoyage: winter nights very cold, bring layers. Desert camp nights likely colder than Zagora table (not verified).
+- **Summer**: Journey Beyond: June-Aug over 50 C and "nearly all camps closed", reopen mid-September. Another guide: luxury camps close July-August. Touringinmorocco: June-Sept 38-45 C. Azalai: best Sept-May. October to April is the consistent window. Per-camp closing dates not verified.
+- **Wind/sand**: strongest mid-March to mid-July, April windiest (touringinmorocco, Journey Beyond).
+- **Iriqui National Park**: Chigaga dunes lie inside the park (Komoot says no permit for visitors); International Parks lists ~USD 3 fee, Travel.com says no gate or fee; camping within needs arranged permits (travel.com). Conflict; no official source. Do not state a fee.
+- **Camel trek M'Hamid to Chigaga**: 57 km, 3-4 days with 3-6 h walking/day (horizonguides.com); one operator "2 day one-way". Our "2-3 days" is within; say 2-4.
+- **Where to park in M'Hamid**: not found.
+- **Stargazing**: only promotional (Milky Way visible, "zero light pollution", Journey Beyond "billions of stars"); no Bortle class or measurement found. Moon phase matters (half moon spoiled one view). Say "very dark skies", no numbers.
+- **Chigaga vs Merzouga**: Chigaga more remote, rougher access, more expensive for similar service because of 4x4 logistics (French guide via search), fewer camps, quieter nights, lower dunes (Malika, Conversant Traveller, Fodor's thread 2007 dated). Border dispute kept it closed to many until recently (Malika).
+
+## 3. Worries (recent forum text not retrieved; from blogs/listings)
+- Bumpy ride: "bumpy yet entertaining" (Nina); earlier TA notes in tour-4day-erg-chigaga-research.md (some rocky stretches, Foum Zguid piste harsh).
+- Sandstorms: a 2019 commenter and the 2022 review mention wind on arrival; a Booking review mentions storm during transfer.
+- Remoteness, power: solar/generator, charge devices; no mobile/wifi at most camps (not verified for the luxury camps).
+- Toilets/showers: chemical or portable toilets and bucket/pump showers at several "luxury" camps; one has cold limited water. A tent with its own bathroom and HOT shower is a real differentiator; confirm what ours is exactly (owner to confirm: flush or chemical toilet?).
+- Cold nights: blankets rather than heaters at several camps; November-February needs a plan (owner to confirm heating).
+- One night enough? Not answered by a source. Reasoning: 2 h in + 2 h out makes one night tight; two nights or a 3-day tour gives more. Owner to confirm advice.
+- Fake guides/tour sellers in M'Hamid: pushy sellers at night (Nina); general Morocco fake-guide warnings (Journal of Nomads). Cheap Marrakech street tours cost more later (podcast). Booking direct with a verifiable agency and written inclusions = our selling point.
+- Not found: dedicated TripAdvisor/Reddit threads on any of the above (search returned none).
+
+## 4. Not verified
+Official site/owner/rating of any "Erg Chigaga Luxury Desert Camp"; real per-night camp prices and transfer cost; alcohol, children, cancellation, heating, wifi per camp; camp closing dates; Iriqui fee; M'Hamid parking; stargazing evidence; current CTM times; Zagora flight schedule; recent TA/Reddit text.
+
+## URLs
+enchantingtravels.com main-camp and private-camp pages; sun-trails.com/?p=3203; worldtraveller73.com 2022 review; journeybeyondtravel.com/blog/erg-chigaga.html; dangerousroads.org 12209; malika-in-morocco.com chebbi vs chigaga; whereintheworldisnina.com/morocco-desert-tour/; touringinmorocco.com/?p=10370; en.wikivoyage.org/wiki/M'Hamid; rome2rio Marrakesh-Mhamid; busbud Marrakesh-Mhamid; horizonguides.com erg-chigaga-trek; flightsfrom.com OZG; tourtomorocco.com/tours/5-day-desert-tour-marrakech-to-erg-chigaga.html; Expedia a719554 (snippet).
