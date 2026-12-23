@@ -15,5 +15,5 @@
 - Casablanca: El Jadida cistern; 7 h layover; airport transfer price; Rabat on a cruise day.
 - Fes: station pick-up price; porter; two claims in the Fes blog.
 - Marrakech: transfers from Essaouira and Agadir; team base; Majorelle 150 or 170 MAD; `faq.html` cancellation.
-**Uncommitted:** all seven hubs, Erg Chigaga camp, new photos, links on other pages, styles.css, sitemap, log.
+**Committed and pushed 2026-12-23** (6047133): all seven hubs, the Erg Chigaga camp page, photos, links, sitemap, log.
 **Clean-up:** `tours/marrakech-agafay-desert-day-trip.html.bak` is tracked in git; remove before deploy, with the owner's OK.
