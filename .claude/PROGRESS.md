@@ -1162,3 +1162,33 @@ Done (2026-12-11): PROGRESS.md split. Entries before 2026-12-01 moved to `.claud
 **Done (2026-12-23): Agafay hub rewritten in full, WAITING FOR THE OWNER REVIEW** (`destinations/agafay.html`). Brief approved. Main keyword "things to do in Agafay desert"; new title, meta, h1, all copy, 7 FAQs (Ramadan question held until the owner answers), new season table, BreadcrumbList + CollectionPage + FAQPage. Light card photos, banner now agafay-view-banner.webp (no person), `.ag-time` grid in styles.css, hub linked from the 5 Agafay activity pages. Checked 1366/768/375. Owner to confirm: camps in Ramadan; rain or wind promise; airport pick-up straight to Agafay. Not committed.
 
 **Done 2026-12-23: Agafay hub, full page APPROVED by the owner.** Owner to confirm items stay open (see the entry above). Not committed. Next: Chefchaouen hub brief (`.claude/handoff/chefchaouen-hub.md`).
+
+**Update 2026-12-23: Chefchaouen hub, brief approved, whole page rewritten; WAITS FOR THE OWNER'S FULL REVIEW.** Main keyword "visit Chefchaouen". URL, layout, section order, tours and hero photo unchanged (hero now WebP). 10 FAQs, BreadcrumbList and CollectionPage added, Marrakech travellers answered, Tangier card has its own photo, banner shows the town (`.cc-cta`), 5 new card WebP files. Checked at 1366, 768, 375. Left out: eclipse 2027, heated riads. Owner to confirm: Akchour from Tangier, riad near a gate for guests who cannot do steps, hero photo shared with the Tangier day trip. Not committed.
+
+**Done 2026-12-23: Chefchaouen hub, full page APPROVED by the owner.** Owner to confirm items stay open (see the entry above). Not committed. Next: Essaouira hub brief (`.claude/handoff/essaouira-hub.md`).
+
+**Update (2026-12-23): Essaouira hub, brief ready** (`.claude/research/essaouira-hub-seo-2026-12-23.md`). Main keyword "visit Essaouira". Page not changed, waits for the owner OK.
+
+**Done (2026-12-23): Essaouira hub rewritten in full** (`destinations/essaouira.html`), brief approved, waits for the owner full review. Main keyword "visit Essaouira". All copy, meta, FAQ (8), schema (FAQPage, BreadcrumbList, CollectionPage) new; layout, tours, hero photo same. Third card is now "Two Nights" (was "Down the Coast"); Odyssey and Othello lines and the "continue to Agadir" question left out. 180 km used (day trip page still says 190). 5 `-card.webp` photos used. Checked at 1366, 768, 375; map tiles not checked (no connection to OpenStreetMap). Owner to confirm: airport pick-up; 180 or 190 km. Not committed.
+
+**Done 2026-12-23: Essaouira hub, full page APPROVED by the owner.** Still to confirm: airport pick-up, 180 or 190 km, Bayt Dakira on Saturday. Not committed. Next: Ouarzazate hub brief (`.claude/handoff/ouarzazate-hub.md`).
+
+**Update 2026-12-23: Ouarzazate hub, full page written to the approved brief, waiting for the owner's review** (`destinations/ouarzazate.html`; URL, layout, tours, prices, hero photo unchanged). Title "Visit Ouarzazate, Morocco: Aït Ben Haddou, Kasbahs & Tours". All copy, FAQ (10) and schema new; CollectionPage + BreadcrumbList added; photos to WebP. Studios 80 -> 130 MAD, also on the 11-day photography and 5-day Fes to Marrakech tours. To confirm: Taourirt and Telouet open; Fint add-on; same hero picture on the 6-day Marrakech surroundings tour. Script `tools/tour-build/ouarzazate-hub-copy.py`. Not committed.
+
+**Done 2026-12-23: Ouarzazate hub, full page APPROVED by the owner.** Still to confirm: Taourirt and Telouet open, Fint add-on, bus time and temperatures, same hero picture on the 6-day Marrakech surroundings tour. Not committed. Next: Rabat hub brief (`.claude/handoff/rabat-hub.md`).
+
+**Update 2026-12-23: Rabat hub, brief written, waits for owner approval** (`.claude/research/rabat-hub-seo-2026-12-23.md`, facts in `rabat-hub-competitors-2026-12-23.md`). Page not touched yet.
+
+**Update 2026-12-23: Rabat hub, full page written to the approved brief, waits for the owner review** (`destinations/rabat.html`; URL, layout, tours, prices, hero photo unchanged). New sections: tours with a night in Rabat (8, 10, 13 days) and Where to Stay (areas). 11 FAQs, CollectionPage + ItemList added, photos to WebP, banner camel photo -> Udayas ocean view, map note Fes 2 h 30. To confirm: Meknes and Volubilis day trip, airport and station pick-up, luggage stop, sleeping areas. Not committed.
+
+**Done 2026-12-23: Rabat hub, full page APPROVED by the owner.** All destination hubs are done. Still to confirm: Meknes and Volubilis day trip, airport pick-up, luggage stop, sleeping areas. Not committed. Next: the six tours-from-city pages (`.claude/handoff/tours-from-city-pages.md`).
+
+**Update 2026-12-23: tours from Marrakech page, brief written, waits for owner approval** (`.claude/research/tours-from-marrakech-seo-2026-12-23.md`, facts in `tours-from-marrakech-competitors-2026-12-23.md`). Page not touched yet.
+
+**Update 2026-12-23: tours from Marrakech page, full page written to the approved brief, waits for the owner review** (`tours/morocco-tours-from-marrakech.html`; URL, layout, prices, hero photo unchanged). Desert section: 8, 10 and 12-day cards out (still in 7 to 15 days), 2-day and 4-day Merzouga and 4-day Fes in. New section "How Many Days for a Tour from Marrakech?" (links the 13-day and 6-day surroundings tours). 9 FAQs; CollectionPage, ItemList and BreadcrumbList added; day trip hours corrected (Atlas 8.5, Essaouira 11, Ait Ben Haddou 12); card photos to WebP; banner now a High Atlas valley. To confirm: bags from riad to car, snow day cost, shopping stops. Not committed.
+
+**Done 2026-12-23: tours from Marrakech page, full page APPROVED by the owner.** Still to confirm: bags from riad to car, snow day cost, shopping stops. Not committed. Next: Casablanca tours page (`.claude/handoff/tours-from-city-pages.md`).
+
+**Update 2026-12-23: Tours from Casablanca page rewritten in full, WAITING FOR THE OWNER'S REVIEW** (`tours/morocco-tours-from-casablanca.html`; brief approved, research `tours-from-casablanca-seo-2026-12-23.md` + competitors file). New section "End in Marrakech or Return to Casablanca?", 11-day card moved before the 14-day, card photos lighter, wrong "minivan" alt fixed, CollectionPage/ItemList + BreadcrumbList added, sitemap date. Line "no shopping stops" removed until the owner confirms it. Not committed.
+
+**Done 2026-12-23: Tours from Casablanca page APPROVED by the owner**, no corrections. Not committed. Owner to confirm, still unanswered: airport pick-up at any hour at no extra cost; no shopping stops on every tour (line removed); Chefchaouen added to the 4, 6 and 8-day tours with one extra day (the FAQ says yes).

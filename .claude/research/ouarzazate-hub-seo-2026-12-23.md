@@ -1,0 +1,14 @@
+## Summary
+- Page: `destinations/ouarzazate.html`. URL, layout, tours, prices, hero photo stay. Status: brief and full page APPROVED by the owner 2026-12-23.
+- Main keyword: **visit Ouarzazate**. Related: is Ouarzazate worth it, how to visit Aït Ben Haddou, Ouarzazate and Aït Ben Haddou, where to stay in Ouarzazate, how far is Ouarzazate from Marrakech, movies filmed in Ouarzazate. Phrases from Keyword Tool; no fresh volumes. On file (Ubersuggest, all languages): ouarzazate 110,000, ait ben haddou 49,500.
+- Overlap: day trip page owns "Aït Ben Haddou day trip from Marrakech"; blog owns "things to do in Ouarzazate"; 2-day tour owns "Ouarzazate to Merzouga / desert tour from Ouarzazate".
+- Title: Visit Ouarzazate, Morocco: Aït Ben Haddou, Kasbahs & Tours
+- Meta: Visit Ouarzazate and Aït Ben Haddou on a private day trip, for a night, or on the way to the desert. Drive times, kasbahs, costs and tours compared.
+- h1: Visit Ouarzazate / script: Aït Ben Haddou, kasbahs and desert tours
+- h2: Is Ouarzazate Worth It? | Day Trip, Overnight or Desert Tour Stop | Ouarzazate Tours and Day Trips | Tours with a Night in Ouarzazate or Aït Ben Haddou | How to Visit Aït Ben Haddou | Kasbahs and Film Studios near Ouarzazate | Reaching Ouarzazate by Road, Bus or Plane | Ouarzazate and Aït Ben Haddou FAQ | Add Ouarzazate to Your Desert Tour | Get a Plan for Your Ouarzazate Trip
+- FAQ: day trip too long?; sleep at the ksar or in town; entrance fee and fake tickets; is Taourirt open, Studios or Taourirt; steps and children; films; Tichka road, car-sickness, snow; best time (temperatures); start a desert tour here; book and pay.
+- Facts: Marrakech to the ksar about 190 km, 3.5 h with stops, then 30 min; ksar no official ticket; Atlas Studios 130 MAD, under 5 free; Taourirt only partly open (secondary); Telouet reports conflict; Tichka cut by snow Dec 2025 and Jan 2026; Orly flights announced only to 31 Oct 2026, winter not confirmed; bus about 4h15-4h45 (secondary).
+- Faults: studios 80 MAD (also on the 11-day photography tour); Orly flight stated as fact; meta too long; hero 393 KB, day trip card 629 KB, other heavy photos; no BreadcrumbList; Dades/Rose Valley sights listed without a word of explanation.
+- Do not re-propose: "Why Visit With Us", tours table.
+- Owner to confirm: Taourirt and Telouet open; Fint and Telouet add-ons; airport pick-up.
+- Competitors, worries, sources: `ouarzazate-hub-competitors-2026-12-23.md`.
