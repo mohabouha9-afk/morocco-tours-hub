@@ -3520,6 +3520,8 @@ body.page-swap { background: #fffdf9; }
 
 @media (min-width: 761px) { .happart.mz-combos.oz-ksar .happart__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1025px) { .happart.mz-combos.oz-ksar .happart__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 761px) { .happart.mz-combos.ag-time .happart__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1025px) { .happart.mz-combos.ag-time .happart__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 /* Ouarzazate hub: same soft gold-cream tint on the "Visiting Aït Ben Haddou" cards */
 .oz-ksar .happart-card { background: var(--cream-2); border-color: rgba(192, 145, 59, .38); }
 .happart.oz-ksar .happart-card p { color: var(--ink); }
