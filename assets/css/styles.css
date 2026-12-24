@@ -3987,3 +3987,20 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
   .st-groups .st-groups__grid { grid-template-columns: 1fr; }
 }
 .sdh-table.st-size__table { min-width: 0; }
+
+/* Tours from Errachidia: 3, 4 and 5-day comparison, days across, facts down; fits a phone (reuses .mz-months) */
+#which-tour .dt-acc-wrap { margin-top: 20px; }
+.er-cmp { table-layout: fixed; }
+.er-cmp thead { background: var(--navy); }
+.er-cmp thead td { width: 18%; border-top: 0; background: var(--navy); }
+.er-cmp thead a { color: #fff; }
+.er-cmp thead a:hover { color: var(--gold-light); }
+@media (max-width: 600px) { .er-cmp thead td { width: 21%; } .sdh-table.er-cmp th, .sdh-table.er-cmp td { padding: 10px 6px; font-size: .76rem; } }
+
+/* Blog post "Best things to do in Merzouga": in-text photos and the four-column activity table */
+.article__fig { margin: 4px 0 26px; }
+.article__fig img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; }
+.article .dt-acc-wrap { margin: 0 0 20px; }
+.article .dt-acc__note { margin: -10px 0 18px; font-size: .84rem; line-height: 1.5; color: var(--muted); }
+.article__fig + .article__h3 { margin-top: 0; }
+@media (max-width: 600px) { .sdh-table.mz-todo th, .sdh-table.mz-todo td { padding: 9px 6px; font-size: .74rem; } .sdh-table.mz-todo thead th:first-child { width: 31%; } }

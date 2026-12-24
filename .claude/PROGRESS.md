@@ -1192,3 +1192,58 @@ Done (2026-12-11): PROGRESS.md split. Entries before 2026-12-01 moved to `.claud
 **Update 2026-12-23: Tours from Casablanca page rewritten in full, WAITING FOR THE OWNER'S REVIEW** (`tours/morocco-tours-from-casablanca.html`; brief approved, research `tours-from-casablanca-seo-2026-12-23.md` + competitors file). New section "End in Marrakech or Return to Casablanca?", 11-day card moved before the 14-day, card photos lighter, wrong "minivan" alt fixed, CollectionPage/ItemList + BreadcrumbList added, sitemap date. Line "no shopping stops" removed until the owner confirms it. Not committed.
 
 **Done 2026-12-23: Tours from Casablanca page APPROVED by the owner**, no corrections. Not committed. Owner to confirm, still unanswered: airport pick-up at any hour at no extra cost; no shopping stops on every tour (line removed); Chefchaouen added to the 4, 6 and 8-day tours with one extra day (the FAQ says yes).
+
+**Update 2026-12-23: open questions settled (owner: "figure them out").** Hassan II Mosque visit times corrected on 7 tour pages from the official site (winter 14:00 last visit, 15:00 mid-March to mid-September; 12:00 gone). `faq.html` cancellation now matches terms (free up to 24 h before). Marrakech and Casablanca tours pages: any-hour pick-up, porter, snow night, no shopping stops. Marrakech-Essaouira 180 km on the day trip page. Fes blog and blog card: "9,000 lanes / largest" removed. Facts: `research/open-questions-facts-2026-12-23.md`. Fes tours page brief written, waits for approval. Not committed.
+
+**Update 2026-12-23: Tours from Fes page rewritten in full to the approved brief, WAITING FOR THE OWNER'S REVIEW** (`tours/morocco-tours-from-fes.html`). Day trips split into their own section; choosing section sorted by where the trip ends; 9 FAQs; CollectionPage, ItemList, BreadcrumbList; lighter photos (hero 196 KB); Tangier and transfer cards got new photos (old ones did not match their alt); sitemap date. Best-time FAQ removed (the hub covers it). URL, tours, prices unchanged. Not committed.
+
+**Update 2026-12-23: Tours from Tangier page, brief ready** (`.claude/research/tours-from-tangier-seo-2026-12-23.md` + competitors file). Page not changed, waits for the owner OK. Faults found: 17-day tour wrongly said to return to Tangier, 10-day tour wrongly said to start with a night in Tangier. Tours from Fes page: owner moved on without corrections, taken as approved.
+
+**Update 2026-12-23: Tours from Tangier page rewritten in full to the approved brief, WAITING FOR THE OWNER'S REVIEW** (`tours/morocco-tours-from-tangier.html`). Two Why sections replaced by "Where Your Tour from Tangier Can End" and "Tanger Ville or Tanger Med: Where We Meet You"; 9 FAQs; wrong 17-day ending and 10-day first night corrected; shorter titles on two cards; lighter card photos (same subjects), alts corrected; CollectionPage, ItemList, BreadcrumbList; sitemap date. URL, tours, prices unchanged. Not committed.
+
+**Done 2026-12-23: Tours from Tangier page APPROVED by the owner**, no corrections. Not committed. Next: Agadir tours page (`.claude/handoff/tours-from-city-pages.md`).
+
+**Update 2026-12-24: Tours from Agadir page, brief ready** (`.claude/research/tours-from-agadir-seo-2026-12-24.md` + competitors file). Page not changed, waits for the owner OK.
+
+**Update 2026-12-24: Tours from Agadir page rewritten in full to the approved brief, WAITING FOR THE OWNER'S REVIEW** (`tours/morocco-tours-from-agadir.html`). Two Why sections replaced by "How to Get Back to Agadir After a Desert Tour" (#return) and "Sahara Day Trips from Agadir: What You Really See" (#day-trip); 9 FAQs; drive hours stated; return to Agadir after the 3 and 4-day tours corrected; existing lighter card photos, alts corrected; CollectionPage, ItemList, BreadcrumbList; sitemap date. Hero photo kept. URL, tours, prices unchanged. Not committed.
+
+**Done 2026-12-24: Tours from Agadir page APPROVED by the owner**, no corrections. Not committed. Next: Errachidia tours page (`.claude/handoff/tours-from-city-pages.md`).
+
+**Update 2026-12-24: Tours from Errachidia page rewritten in full to the approved brief, WAITING FOR THE OWNER'S REVIEW** (`tours/morocco-tours-from-errachidia.html`). Two Why sections replaced by "Flights to Errachidia and Your First Night" (#flights) and "Flying Home from Errachidia, or Ending in Marrakech" (#flying-home); 9 FAQs; flight list and the wrong "4 days adds a second night by the dunes" corrected; lighter card photos; CollectionPage, ItemList, BreadcrumbList; sitemap date. URL, tours, prices, hero photo unchanged. Owner to confirm: 2-day tour on request; last night in Errachidia included or extra. Not committed.
+
+**Done 2026-12-24: Tours from Errachidia page APPROVED by the owner**, no corrections. All six tours-from-city pages are done. Not committed. City-pages handoff closed, its open points moved to `.claude/handoff/blog-pass.md`.
+
+**Update 2026-12-24 (owner: "make the tours comparison in one table"): Tours from Errachidia, #which-tour.** The four compare paragraphs are now one table (days across, 6 facts down), reusing `.dt-acc.sdh-table.mz-months` + small `.er-cmp` rules in styles.css; fits 375 without sideways scroll. Not committed.
+
+**Update 2026-12-24: Best things to do in Merzouga post rewritten in full to the approved brief, WAITING FOR THE OWNER REVIEW** (`blog/best-things-to-do-in-merzouga.html`). Main keyword "things to do in Merzouga"; 15 ideas, cost table, 1/2/3-day plans, sun table (GMT), 5 FAQs, BlogPosting + BreadcrumbList + FAQPage, 7 photos. Merzouga hub gave up that keyword (owner approved): title "Merzouga Desert, Morocco: Camps, Activities & Tours", new meta, h2 "Merzouga Activities and Desert Camps", link to the post. Blog card, sitemap dates, small `.article__fig` / `.mz-todo` CSS. Open: menu label on all pages still says "Things to Do in Merzouga" for the hub; do we arrange summer sand baths. Not committed.
+
+**Done 2026-12-24: Best things to do in Merzouga post APPROVED by the owner**, no corrections. Not committed. Not answered yet: menu label, my visit-time estimates, summer sand baths (see `.claude/handoff/blog-pass.md`).
+
+**Update 2026-12-24: Merzouga luxury desert camp, brief written, waits for owner approval.** `.claude/research/merzouga-luxury-camp-seo-2026-12-24.md` (main keyword "Merzouga luxury desert camp"). Page not changed. Open: Desert Heart camp, heaters, A/C cost, camel/4x4 in the price, camp location.
+
+**Update 2026-12-24: Merzouga luxury desert camp, whole page rewritten from the approved brief, WAITS FOR OWNER FULL REVIEW** (`tours/merzouga-luxury-desert-camp.html`). Title "Merzouga Luxury Desert Camp: Private Tent and Camel Ride" (56), meta 145, 12 FAQs, BreadcrumbList added, sitemap date. Desert Heart Luxury Camp removed (claims not confirmed); only Desert Luxury Camp named. Stray hero fact "A second night at the camp" removed; the same one is still on the Erg Chigaga luxury camp page. Gallery: luxury-camp-lantern-path.jpg (strip of a screenshot on its left edge, still on 6 other pages) and desert-camp-lanterns.jpg (a person) replaced. Owner to confirm: heater in every luxury tent, A/C cost, camel or 4x4 both ways in the price, camp location and sending it before the deposit, bathtub photo. Not committed.
+
+**Done 2026-12-24: Merzouga luxury desert camp.** Owner approved the full page. The cards on the 7 linking pages still match (same name, hero and facts), no change. Owner to confirm, still open: heater in every luxury tent, A/C cost, camel or 4x4 both ways in the EUR 150, camp location and sending it before the deposit, bathtub photo. Not committed. Next: `tours/merzouga-desert-camp-camel-ride.html` (handoff `.claude/handoff/merzouga-desert-camp-camel-ride.md`).
+
+**Update 2026-12-24: Merzouga desert camp & camel ride, brief written, waits for owner approval.** `.claude/research/merzouga-camp-camel-ride-seo-2026-12-24.md` (main keyword "overnight camel trek Merzouga"). Page not changed. Open: what EUR 70 buys, return by camel or 4x4, arrival after sunset, solo price, heating, camp location.
+
+**Update 2026-12-24: Merzouga desert camp & camel ride, whole page rewritten from the approved brief, WAITS FOR OWNER FULL REVIEW.** h1 now "Overnight Camel Trek in Merzouga", 11 FAQs, BreadcrumbList added, new gallery, unconfirmed "deep in the dunes" removed, price note replaced by the standard line. EUR 70, URL, layout unchanged. Checked at 1366/768/375. Cards on linking pages still show the old name. Open: return by camel or 4x4, 4x4 price after sunset, solo price, heaters, camp locations.
+
+**Done 2026-12-24: Overnight Camel Trek in Merzouga** (`tours/merzouga-desert-camp-camel-ride.html`). Owner approved the full page, no corrections. New name on the cards of 8 linking pages and in the hub ItemList. Owner to confirm items and next page: `.claude/handoff/merzouga-sunset-camel-ride.md`. Not committed.
+
+**Done 2026-12-24: Merzouga Sunset Camel Ride** (`tours/merzouga-sunset-camel-ride.html`). Whole page rewritten from the approved brief; page APPROVED by the owner 2026-12-24, no corrections. New title, meta, h2s, 9 FAQ, BreadcrumbList; return time corrected from 30 min to about 1 hour after sunset; 2 gallery photos changed; wrong alts fixed. Price, URL, layout unchanged. Checked 1366/768/375. Not committed. Owner to confirm items: `.claude/handoff/merzouga-quad-biking.md`.
+
+**Update 2026-12-24: 2-Night Camel Trek in Merzouga** (`tours/merzouga-camel-trek-2-nights.html`), whole page rewritten from the approved brief; page APPROVED by the owner 2026-12-24, no corrections. New title, meta, h2s, 11 FAQ, BreadcrumbList, 3 new gallery photos (wrong "lanterns after dark" photo removed). Unproven "far from any road" and "no lights for miles" removed; card label "Remote nomad camp" -> "Nomad camp night" on the hub, quad, buggy and medfouna pages. EUR 160, route, URL, layout unchanged. Checked 1366/768/375. Open: ride times, nomad lunch on every trek, 4x4 price between camps, which camp levels EUR 160 covers, youngest age and weight limit. Not committed.
+
+**Update 2026-12-24: Merzouga quad biking, brief written, waits for owner approval.** `.claude/research/merzouga-quad-biking-seo-2026-12-24.md`. Page not touched.
+
+**Update 2026-12-24: Merzouga quad biking** (`tours/merzouga-quad-biking.html`), whole page rewritten from the approved brief; page APPROVED by the owner 2026-12-24, no corrections. New title, meta, h1, h2s, 10 FAQ, BreadcrumbList; impossible late quad + sunset camel plan removed; dune-ridge-solo photo replaced by erg-chebbi-dunes-wide; wrong alts fixed; card name changed on 5 pages. EUR 45, URL, layout, 6 steps unchanged. Checked 1366/768/375. Not committed. Open questions: `.claude/handoff/merzouga-activities.md`.
+
+
+**Update 2026-12-24: Merzouga buggy tour, brief written, waits for owner approval.** `.claude/research/merzouga-buggy-seo-2026-12-24.md` (+ competitors file). Page not touched.
+
+
+**Update 2026-12-24: Merzouga buggy tour** (`tours/merzouga-buggy-tour.html`), whole page rewritten from the approved brief; page APPROVED by the owner 2026-12-24, no corrections. New title, meta, script line, h2s, 10 FAQ, BreadcrumbList; impossible sunset buggy + camel plan removed; two wrong gallery photos replaced (double rainbow, Dayet Srij). EUR 80, URL, layout, 6 steps unchanged. Checked 1366/768/375. Cards elsewhere keep the same name. Not committed. Open: 6 owner questions in the brief.
+
+
+**Done 2026-12-24: committed and pushed to GitHub (owner asked):** the six tours-from-city pages, the Merzouga post and hub, and six Merzouga activity pages (luxury camp, overnight trek, sunset ride, 2-night trek, quad, buggy).
