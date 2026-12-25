@@ -53,7 +53,7 @@ Google says its AI results need no special files, markup or writing style. The w
 - The six named reviews on the site are placeholders. Never quote them.
 
 ## Links
-Up to the pillar (tour or hub), sideways to 2-3 sibling posts, and down from the pillar to the best posts. Before linking to a post, check that it is not on the merge list.
+Up to the pillar (tour or hub), sideways to 2-3 sibling posts, and down from the pillar to the best posts. Before linking to a post, check that it is not on the merge list. Links in the text are terracotta without underline (owner, 2026-12-25): `styles.css` does it for every post, so add no link class.
 
 **Schema:** `BlogPosting` + `BreadcrumbList`, plus `FAQPage` when the FAQ is visible (valid, but no longer earns a Google display).
 

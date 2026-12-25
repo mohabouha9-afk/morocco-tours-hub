@@ -1,0 +1,15 @@
+## Summary
+- STATUS: brief APPROVED 2026-12-25; page APPROVED by the owner 2026-12-25. SPANA 150 kg could NOT be opened (404), left out. Banner is merzouga-caravan-sunset.jpg (silhouettes photo too small).
+- File: `blog/camel-trekking-in-merzouga.html`. Main keyword: camel trekking in Merzouga. No volumes (Keyword Tool gives phrases only).
+- Related (Keyword Tool): camel ride in Merzouga; camel trekking Morocco; is camel riding ethical in Morocco; what to wear on a camel ride in Morocco; is camel riding safe.
+- Page one (WebSearch, not a true Google page one): short phrase = booking listings; "guide / what to expect" = operator blogs; ethics = PETA, World Nomads, Responsible Travel. So the post targets the guide search and links to the three rides for booking.
+- Angle: choose the ride by hours in the saddle; when it starts to hurt; load limit in kg and ABTA rules with sources; both sides of the ethics question; what to check on the camel before you get on.
+- Title (58): Camel Trekking in Merzouga: Which Ride, Comfort and Safety
+- Meta: Camel trekking in Merzouga, explained by a local agency: which ride to choose, how it feels, what to wear, who should skip it and how to check the camels.
+- h1: Camel Trekking in Merzouga: Rides, Comfort and Safety
+- h2: Which Merzouga Camel Ride Should You Choose? (table) | Is a Camel Ride Uncomfortable? | Is Camel Riding Safe? | Who Should Not Ride a Camel? | Is Camel Riding in Morocco Ethical? | What to Wear on a Camel Ride | Merzouga Camel Trekking FAQ
+- FAQ: Do I need riding experience? | Camel or dromedary? | Can we take photos while riding? | Does travel insurance cover camel riding? | Can we go to the camp without riding?
+- Photos: hero camel-ride-full-moon.jpg stays (hero only here; gallery on 4 tours). Body: camel-caravan-dune-slope.jpg (empty saddles). Banner: camel-silhouettes-sunrise.jpg. merzouga-camel-ride-dunes and -group are near-identical photos and are heroes on two tours (site issue).
+- Sources: ABTA (one rider per camel, none under 4 years old, 1 h rest, no hottest hours) READ; SPANA max load 150 kg SNIPPET, live copy https://spana.org/wp-content/uploads/2019/01/Spana_Holiday_Hooves_Guide.pdf, open before quoting. Rest: camel-trekking-in-merzouga-competitors-2026-12-25.md.
+- CONFLICT: our site says small children ride with a parent (sunset ride, family tour, Agafay, Palmeraie). ABTA says one person per camel.
+- Owner to confirm: riders per camel with a child; nose pegs or halters; largest weight per camel; camels per line; rest and summer hours; age of the camels.

@@ -1,20 +1,20 @@
 # Blog audit (2026-12-25)
 ## Summary
-Kit and rules approved by the owner 2026-12-25; the owner did not object to this list. Merges are ON HOLD until Search Console clicks are seen. 63 posts: 2 done, 16 first wave, 23 second wave, 2 leave as they are, 20 merge + 301.
+Kit and rules approved by the owner 2026-12-25; the owner did not object to this list. Merges are ON HOLD until Search Console clicks are seen. 63 posts: 10 done, 8 first wave, 23 second wave, 2 leave as they are, 20 merge + 301.
 Basis: reading samples, word counts, 4-word overlap between posts, overlap with hub/tour pages, Keyword Tool phrase counts. NO Search Console data (Mangools 401), so check clicks per URL before any merge. Never delete a post without a 301.
-Start: post 1 of the first wave, step 1 (brief), with the `morocco-seo-content` skill and its `references/blog.md`.
+Start: ultimate-7-day-morocco-itinerary (post 9 of the first wave), step 1 (brief), with the `morocco-seo-content` skill and its `references/blog.md`.
 ## Done
 - best-things-to-do-in-merzouga
+- marrakech-to-merzouga-route-guide (approved 2026-12-25)
+- merzouga-or-zagora (approved 2026-12-25)
+- 3-days-vs-4-days-marrakech-to-merzouga (approved 2026-12-25)
+- morocco-desert-tours-complete-guide (approved 2026-12-25)
+- best-time-to-visit-sahara-desert (approved 2026-12-25)
 - sahara-desert-with-kids
+- luxury-vs-standard-desert-camp (approved 2026-12-25)
+- sleeping-in-a-sahara-desert-camp (approved 2026-12-25)
+- camel-trekking-in-merzouga (approved 2026-12-25)
 ## First wave (in order)
-1. marrakech-to-merzouga-route-guide
-2. merzouga-or-zagora
-3. 3-days-vs-4-days-marrakech-to-merzouga
-4. morocco-desert-tours-complete-guide
-5. best-time-to-visit-sahara-desert
-6. luxury-vs-standard-desert-camp
-7. sleeping-in-a-sahara-desert-camp
-8. camel-trekking-in-merzouga
 9. ultimate-7-day-morocco-itinerary
 10. ultimate-10-day-morocco-itinerary
 11. ultimate-14-day-morocco-itinerary
