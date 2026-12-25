@@ -49,12 +49,12 @@ This file sums up what has been learned about the owner of Morocco Tours Hub (ho
 ## 4. Content rules (shared by every page type; the blueprints do not repeat them)
 
 **Facts and money**
-- Facts only from the site, the owner or verified sources. Never invent prices, awards, stats or reviews. New factual copy (programme times, inclusions) is flagged "owner to confirm". Review texts are copied verbatim from `reviews.html`; review rules get their own pass later.
+- Facts only from the site, the owner or verified sources. Never invent prices, awards, stats or reviews. New factual copy (programme times, inclusions) is flagged "owner to confirm". **The six reviews (Sarah L., James T., Maria G., Lukas M., Chloé D., Aisha K.) are not real (owner, 2026-12-24):** do not add them to any other page. The owner replaces them later with real ones; 4.9, 98% and 5,000+ have no source on file.
 - **Price:** the booking box and phone bar show the researched "From €X per person" already on the page, and the JSON-LD carries an `Offer` in EUR. Never invent or change a price. Booking note: "The price depends on your date/dates, your accommodation and the number of travellers." No "On request", no "we reply within 24 hours". **Owner, 2026-12-06:** no group/solo price-breakdown line under the price in the booking box (`p.dt-book__note--price`); remove it when a page is rebuilt.
 - **Trust lines** in the booking box: **Transparent pricing** – What we agree on is what you pay · **Free cancellation** – Up to 24 hours before the tour/trip.
 - **Payment (owner confirmed):** 20-30% deposit by bank transfer, the rest on arrival or on the day in cash (EUR, USD or MAD) or by card. FAQ "How do I book and pay?" = 2 numbered steps + "Cancellation is free up to 24 hours before."
 - **Cancellation:** free up to 24 hours before.
-- **No tipping amounts** anywhere: "tips are up to you".
+- **No tipping amounts** anywhere: "tips are up to you". One exception (owner, 2026-12-25): `blog/tipping-in-morocco.html` may give normal local amounts (cafés, porters), never for our own guides and drivers.
 - **Entrance fees** are never included and are paid on site; **lunches** are not included, with an honest approximate cost (the blueprints give the values).
 - **Owner facts for stats:** +7 years experience, 100% private, 100% local agency, 24/7 support in English.
 

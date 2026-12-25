@@ -1264,3 +1264,99 @@ Done (2026-12-11): PROGRESS.md split. Entries before 2026-12-01 moved to `.claud
 **Update 2026-12-24: `desert-tours-from-fes.html` rewritten in full; brief approved by the owner 2026-12-24, full page APPROVED by the owner 2026-12-24, no corrections.** Main keyword "desert tours from fes" (twin "fes desert tour"). New title, meta, h1 line, h2s, card texts, FAQ 6 to 10, ItemList in page order. Card names of the 4, 5 and 10-day tours now match their pages. Days cards show the hours for every day, round trip and to Marrakech. Corrected: 3-day longest drive 8-9 h, 10-day tour does not reach the dunes on day 1, hero alt. 10-day card photo = its tour page hero (nomad-tent-erg-chebbi.webp). Macaque and lunch questions moved into the route and included blocks. Layout, 8 tours, order, prices, reviews unchanged. Checked 1366/768/375. Script `sdf-copy.py`, never re-run. Uncommitted. Owner to confirm: hero shows two posed guests; eight photos over 150 KB.
 
 **Update 2026-12-24: homepage (index.html), full rewrite, approved by the owner, no corrections.** Brief approved. New title, meta, section titles, intros, card texts (short, none cut after two lines), booking steps, promises, agency text (Said and the Marrakech team), 8-question FAQ with matching schema, closing banner. Kept: layout, h1, review quotes, header and footer. Main photos now use lighter WebP versions (total 11.4 MB to 4.4 MB). Casablanca card links to destinations/casablanca.html. Script `tools/tour-build/home-copy.py`, never re-run. Open: TripAdvisor listing "Tour to Morocco" on 219 pages, deposit refund and card/PayPal, licence number.
+
+**Update 2026-12-24: About page (`about.html`), brief ready, waits for the owner OK.** `.claude/research/about-seo-2026-12-24.md`. Main keyword "local Morocco tour company". Page not changed. Found: tourtomorocco.com links the same TripAdvisor listing (d23113025) as our 219 pages; owner to confirm whose it is.
+
+**Update 2026-12-24: About page (`about.html`) rewritten in full from the approved brief; page APPROVED by the owner 2026-12-24, no corrections.** New title, meta, h1, all sections, Our Values replaced by "What We Agree Before You Pay", new 5-question FAQ, FAQPage + BreadcrumbList. Mission and Vision were missing from the brief: kept, text rewritten. The FAQ on outside reviews was left out until the TripAdvisor listing is confirmed. "Licensed driver-guide" removed. Tent and banner photos now WebP. `styles.css`: `.team-card h4` to `h3`, link style in `.astory`. Checked 1366/768/375. Script `about-copy.py`, never re-run (small edits after it). Not committed.
+
+**Owner confirmed 2026-12-24: the TripAdvisor listing d23113025 "Tour to Morocco" (Casablanca) is OURS.** The link stays on all pages. About page FAQ now has 6 questions (reviews question added). Do not ask again.
+
+**Update 2026-12-24: Day trips page (`day-trips.html`), brief ready, waits for the owner OK.** `.claude/research/day-trips-seo-2026-12-24.md`. Main keyword "day trips from Marrakech". Page not changed. Found: card hours and the Essaouira argan stop do not match the trip pages. Other pages with 84-100% old text: honeymoon-in-morocco, tours/index, destinations/index, reviews, contact, faq, blog.html.
+
+**Update 2026-12-24: Day trips page (`day-trips.html`) rewritten in full from the approved brief; waits for the owner review.** All copy, 21 cards, 11 FAQs, schema (ItemList of 21, FAQPage, new BreadcrumbList). Compare table has a new column "Drive each way" (phone rule in `styles.css`, page-only). Banner photo: Asni ridge instead of Erg Chebbi. Wrong card facts corrected on 11 other pages: Essaouira 11 h, no argan stop; Ait Ben Haddou 12 h; Imlil 8.5 h, no "mountain passes"; Ourika 8.5 h. Checked 1366/768/375. Script `day-trips-copy.py`, never re-run (small edits after it). Not committed.
+
+**Done 2026-12-24: Day trips page (`day-trips.html`) APPROVED by the owner**, no corrections. Owner to confirm, still open: Casablanca day trip on request, Imlil road after the October floods, Agafay "8 hours or more", Ouzoud "highest falls" claim on its page and cards. Not committed. Next page proposed: `tours/index.html`.
+
+**Update 2026-12-24: all-tours page (`tours/index.html`), brief ready, waits for the owner OK.** `.claude/research/tours-index-seo-2026-12-24.md`. Main keyword "Morocco tour packages". Page not changed.
+
+**Update 2026-12-24: all-tours page (`tours/index.html`) rewritten in full from the approved brief; waits for the owner review.** All copy, 81 tour cards + 6 day-trip cards, 11 FAQs, schema (new CollectionPage/ItemList of 81, BreadcrumbList), hero `atlas-village-snow-peaks-hero.webp`. Added the Toubkal trek and the Merzouga camel trek. Shared Merzouga tour now labelled "Shared tour" (also on the 3-day student tour page). Card title order, layout, URL, header/footer unchanged. Not committed. Yoga retreat page has no "From" price.
+
+**Done 2026-12-24: all-tours page (`tours/index.html`) APPROVED by the owner**, no corrections. Still open: yoga retreat "From" price. Not committed. Next page proposed: `honeymoon-in-morocco.html`.
+
+**Update 2026-12-24: experience page (`honeymoon-in-morocco.html`), brief ready, waits for the owner OK.** `.claude/research/experience-page-seo-2026-12-24.md`. Main keyword "tailor-made Morocco tours". Page not changed. Found: 3 of the 6 Jewish heritage cards mention no mellah or synagogue; swaps proposed.
+
+**Update 2026-12-24: experience page (`honeymoon-in-morocco.html`) rewritten in full from the approved brief; waits for the owner review.** All copy, 36 card texts, alts, title/meta/h1, new 10-question FAQ, schema (CollectionPage/ItemList of 35, FAQPage, BreadcrumbList). Jewish heritage cards swapped (in: 14-day Casablanca, 17-day Tangier to Marrakech, 4-day Fes to Tangier). Hero kept: no unused better photo. Layout, URL, form fields, header/footer unchanged. Not committed. Owner to confirm: New Year's Eve dinner and supplement; kosher food and synagogue visits.
+
+**Update 2026-12-24: 4-day Marrakech to Merzouga tour, brief ready, waits for the owner OK.** `.claude/research/4-day-marrakech-merzouga-seo-2026-12-24.md`. Main keyword "4 day desert tour from Marrakech". Page not changed. Found: "No Road Driven Twice" is untrue (Tichka both ways); day 3 hours differ from the student tour.
+
+**Update 2026-12-24: 4-day Marrakech to Merzouga tour rewritten in full from the approved brief; waits for the owner review** (`tours/4-day-marrakech-to-merzouga-desert-tour.html`). All copy, title/meta/h1, 8 FAQs, schema, gallery alts and sizes; "No Road Driven Twice" and price-breakdown line removed. Route, nights, hotels, price, hero, URL unchanged. Card text fixed on 2 pages. Not committed. Owner to confirm: Telouet open; arrival hour; hours on the road.
+
+**Done 2026-12-24: 4-day Marrakech to Merzouga tour APPROVED by the owner**, no corrections. Not committed. Still open: Telouet open now, arrival hour, winter Tichka wording, mixed camel and 4x4 group. Next tour proposed: 4-day Marrakech to Fes via Merzouga (`.claude/handoff/4-day-marrakech-merzouga-tour.md`).
+
+**Update 2026-12-24: Destinations page (`destinations/index.html`), brief ready, waits for the owner OK.** `.claude/research/destinations-index-seo-2026-12-24.md`. Main keyword "places to visit in Morocco". Page not changed.
+
+**Update 2026-12-24: Destinations page (`destinations/index.html`) written in full from the approved brief, waits for the owner review.** Main keyword "places to visit in Morocco"; new title, meta, h1, headings, card texts with nights to stay, 9 FAQs, BreadcrumbList + CollectionPage; new hero photo (place unknown, owner to confirm); Marrakech to Merzouga now 9 to 10 hours, as on the hub. Layout, map, tours and form same.
+
+**Done 2026-12-24: Destinations page.** Owner approved the full page, no corrections. Not committed. Owner to confirm: city of the hero minaret (same photo on the homepage Marrakech card).
+
+**Update 2026-12-24: Reviews page (`reviews.html`), brief ready, waits for the owner OK.** `.claude/research/reviews-seo-2026-12-24.md`. Main keyword "Morocco Tours Hub reviews". Blocking: origin of the six reviews (no source on file), current TripAdvisor rating and count. Page not changed.
+
+**Update 2026-12-24: Reviews page (`reviews.html`), content and SEO written, waits for the owner review.** New title, meta, h1, "How to Check a Morocco Tour Company" (4 cards), 6-question FAQ, BreadcrumbList + FAQPage, banner without the 5,000+ claim. Owner said the six reviews are NOT real and will be handled later: cards, stats and badge untouched, OWNER-PROFILE section 4 updated. Replace them before the site goes online (134 pages).
+
+**Done 2026-12-24: Reviews page (`reviews.html`), content and SEO.** Owner approved, no corrections. Not committed. Still open: replace the six reviews that are not real before the site goes online. Next page: contact.html.
+
+**Update 2026-12-24: Contact page (`contact.html`), brief ready, waits for the owner OK.** `.claude/research/contact-seo-2026-12-24.md`. Main keyword "contact Morocco Tours Hub", second "Morocco travel agency in Marrakech". Page not changed.
+
+**Update 2026-12-24: Contact page (`contact.html`) written in full, brief approved, waits for the owner review.** New title, meta, h1, copy, grouped tour list, 6-question FAQ, ContactPage + BreadcrumbList + FAQPage. "We never share them" corrected to match the privacy policy. Owner to confirm: `.claude/handoff/contact.md`. Not committed.
+
+**Done 2026-12-24: Contact page (`contact.html`) APPROVED by the owner**, no corrections. Owner to confirm, still open: street address, 1-hour reply at night, languages, booking 2 to 3 months ahead. Not committed. Next page: faq.html (`.claude/handoff/contact.md`).
+
+**Update 2026-12-24: FAQ page (`faq.html`), brief ready, waits for the owner OK.** `.claude/research/faq-seo-2026-12-24.md`. Main keyword "Morocco tours FAQ". Page not changed.
+
+**Update 2026-12-24: FAQ page (`faq.html`) written in full, brief approved, waits for the owner review.** New title, meta, h1, headings, 27 questions (was 24), links to tours and guides, FAQPage schema. Owner to confirm: `.claude/handoff/faq.md`. Not committed.
+
+**Done 2026-12-24: FAQ page (`faq.html`) APPROVED by the owner**, no corrections. Owner to confirm, still open: deposit by bank transfer only, 4x4 instead of the camel on every desert tour, hero photo with a person. Not committed. Next page: blog.html (`.claude/handoff/faq.md`).
+
+**Update 2026-12-24: content audit of all pages against git (sentences unchanged since 2026-12-04).** Not touched: `blog.html` (99% old) and 62 of 63 blog posts (only best-things-to-do-in-merzouga is done). Only partly rewritten: Ouzoud day trip 81%, 4-day Marrakech to Fes via Merzouga 76%, 4-day Fes desert tour 65%, 3-day Marrakech to Fes 64%. All other tours, hubs and main pages: 59% or less. Order for the owner to choose.
+
+**Update 2026-12-24: 4-day Marrakech to Fes via Merzouga, new brief ready, waits for the owner OK.** `.claude/research/4-day-marrakech-fes-seo-2026-12-24.md`. Page not changed.
+
+**Update 2026-12-24: 4-day Marrakech to Fes via Merzouga written in full, brief approved, waits for the owner review.** All copy new, title and h1 kept, 8 FAQs, new gallery, price-breakdown line removed. Owner to confirm: `.claude/handoff/4-day-marrakech-fes-tour.md`. Not committed.
+
+**Update 2026-12-24: 4-day Marrakech to Fes via Merzouga re-checked, still waits for the owner review.** Text, schema, links and 1366/768/375 pass, no fix needed. Brief for the next page, `tours/4-day-fes-desert-tour.html`, written and waits for the owner OK: `.claude/research/4-day-fes-desert-tour-seo-2026-12-24.md`. Page not changed.
+
+**Update 2026-12-24: 4-day Fes desert tour written in full, brief approved, waits for the owner review.** All copy new, title and h1 kept, 8 FAQs, new gallery, hero = Todra Gorge (no people), card photo updated on 10 pages. Driving hours corrected (day 1 8 to 9 h, day 3 4 to 5 h, day 4 about 9 h). Owner to confirm: `.claude/handoff/4-day-fes-desert-tour.md`. Not committed.
+
+**Done 2026-12-24: 4-day Fes desert tour APPROVED by the owner**, no corrections. Not committed. Still open: second camp night at the same price, snow plan, pick-up 07:30 and return about 19:00, Aït Hani road add-on. Next tour: 3-day Marrakech to Fes (`.claude/handoff/3-day-marrakech-fes-tour.md`).
+
+**Done 2026-12-24: 4-day Marrakech to Fes via Merzouga APPROVED by the owner**, no corrections. Not committed. Still open: day 3 = full 4x4 day or 3-4 h plus free time, snow plan near Midelt, arrival in Fes about 19:00.
+
+**Update 2026-12-24: 3-day Marrakech to Fes desert tour, new brief ready, waits for the owner OK.** `.claude/research/3-day-marrakech-fes-seo-2026-12-24.md`. Page not changed.
+
+**Update 2026-12-24: 3-day Marrakech to Fes desert tour written in full, brief approved, waits for the owner review.** All copy new, title and h1 kept, hero kept, 8 FAQs (were 10), gallery: 2 photos changed, key fact "Driving" replaced by "Vehicle", Taourirt add-on and price-breakdown line removed. Hours corrected (day 2 5 to 6 h, day 3 8 to 9 h of driving). Owner to confirm: `.claude/handoff/3-day-marrakech-fes-tour.md`. Not committed.
+
+**Done 2026-12-24: 3-day Marrakech to Fes desert tour APPROVED by the owner**, no corrections. Not committed. Still open: snow plan between Midelt and Azrou, arrival in Fes about 19:00, heating in the Dades hotels, Dades Gorge walk as an add-on. Next page: Ouzoud day trip (`.claude/handoff/ouzoud-day-trip.md`).
+
+**Update 2026-12-24: Ouzoud day trip, whole page rewritten from the approved brief; waits for the owner's full review.** Brief `.claude/research/ouzoud-waterfalls-seo-2026-12-24.md`, script `tour-build/ouzoud-copy.py`. New title, meta, h2s, overview, key facts (Walk and Best time -> At the falls, Cancellation), 6 steps, costs, 10 FAQs, schema. Swimming removed (drownings May-June 2026, bans in some zones), "highest in Morocco" and the exact step count removed, boat 25 -> 30-50 MAD, price breakdown in the booking box replaced by the standard note, banner desert photo -> Ouzoud. 4 new WebP files made from our own photos. EUR 95, route, times and map unchanged. Checked 1366/768/375. Owner to confirm: boat price, parking paid by us, renovation works, boats stopping after heavy rain. Elsewhere, not changed: Three Valleys FAQ still says "Morocco's highest falls"; 6-day Marrakech tour still says boat 25 MAD. Not committed.
+
+**Done 2026-12-24: Ouzoud day trip APPROVED by the owner**, no corrections. Also corrected: Three Valleys FAQ and schema ("Morocco's highest falls" -> "falls of about 110 metres"), 6-day Marrakech tour boat price (25 -> 30-50 MAD), Ouzoud card on `destinations/marrakech.html` (no "highest falls"). Still open: boat price, parking paid by us, renovation works at the falls, boats after heavy rain. Not committed. Next page: `blog.html` (`.claude/handoff/blog-index.md`).
+
+**Update 2026-12-24: 3-day Marrakech to Merzouga desert tour rewritten in full from the approved brief; waits for the owner's full review** (`tours/3-days-desert-tour-marrakech-to-merzouga.html`). Brief `.claude/research/3-day-marrakech-merzouga-seo-2026-12-24.md`, script `tour-build/mm3-copy.py`. All copy, meta, alts and schema new, 8 FAQs (was 10), drive hours out of overview and key facts, Taourirt and "300 m" removed, price-breakdown line removed, 4-day Merzouga card replaces 4-day Fes in Similar Tours. Route, nights, hotels, EUR 340, map, hero, reviews unchanged. Checked 1366/768/375. Owner to confirm: back between 19:00 and 20:00; no flight that evening. Not committed.
+
+**Done 2026-12-24: 3-day Marrakech to Merzouga desert tour APPROVED by the owner**, no corrections. Not committed. Still open: back in Marrakech 19:00-20:00, no flight that evening, hero shows a guest (kept). Next page: 2-day Marrakech to Merzouga (`.claude/handoff/2-day-marrakech-merzouga-tour.md`).
+
+**Update 2026-12-25: 2-day Marrakech to Merzouga desert tour rewritten in full from the approved brief; waits for the owner's full review.** Brief `.claude/research/2-day-marrakech-merzouga-seo-2026-12-25.md`, script `tour-build/mz2-copy.py` (never re-run, page edited after). All copy, meta, alts and schema new, 8 FAQs (was 10). Owner confirmed: start 05:00 November to February (06:00 otherwise), sunrise camel ride if arrival is after sunset, back in Marrakech 20:00-21:00. Drive corrected to about 10 h and 10 to 11 h (OSRM). Price-breakdown line removed, Dades Gorge photo replaced by a Dades Valley photo, 2-day Zagora card replaces 4-day Erg Chigaga. Route, camps, EUR 235, map and hero unchanged. Not committed.
+
+**Done 2026-12-25: 2-day Marrakech to Merzouga desert tour APPROVED by the owner**, no corrections. Not committed. Still open (asked, not answered): 05:00 start from mid-October (sunset about 17:45 at the end of October), buggy ride on the second morning, 08:30 departure from Merzouga on day 2. Next page proposed: 2-day Marrakech to Zagora (`.claude/handoff/2-day-marrakech-zagora-tour.md`).
+
+**Update 2026-12-25: 2-day Marrakech to Zagora desert tour rewritten in full from the approved brief; waits for the owner's full review.** Brief `.claude/research/2-day-marrakech-zagora-seo-2026-12-25.md`, script `tour-build/zg2-copy.py` (never re-run, page edited after). All copy, meta, alts and schema text new; title, h1, route, night, camps, EUR 235, URL, hero photo and layout kept. FAQ 9 to 8. Map label 720 km corrected to 700 km (OSRM 703). Third Similar Tour and Think twice link: 3-day Erg Chigaga instead of the 4-day. Photos replaced: tinghir-oasis, desert-mesa (place not known), desert-camp-lanterns (posed person) and the Erg Chebbi banner. Owner to confirm: winter start 06:30, back 17:00 to 18:00, camel ride length, camel ride moved to sunrise if late. Not committed.
+
+**Done 2026-12-25: 2-day Marrakech to Zagora desert tour APPROVED by the owner**, no corrections. Not committed. Still open (asked, not answered): winter pick-up 06:30, back 17:00 to 18:00, camel ride length, camel ride moved to sunrise if late. Next: `.claude/handoff/2-day-fes-marrakech-tour.md`.
+
+**Update 2026-12-25 (owner: "figure that out"): 2-day Zagora times fixed on the page.** Pick-up 07:30, 06:30 from November to February; back 17:00 to 18:00; camel ride 45 min to 1 h; camel ride at sunrise if we arrive after dark. Basis: OSRM 7 h each way plus about 2.5 h of stops, sunset 17:29 on 24 December, rivals and our sister tours. Chosen by Claude, owner to confirm. Found: tours from Fes start at 07:30 and miss the December sunset (OSRM 8.3 h without stops); fix noted in the Fes to Marrakech handoff. Not committed.
+
+**Update 2026-12-25: blog audit (63 posts), proposal waiting for the owner.** List and merge targets in `.claude/research/blog-audit-2026-12-25.md`. No page changed. Search Console clicks to check before any merge.
+
+**Update 2026-12-25 (owner approved): blog kit fixed.** `references/blog.md` rewritten (model = Merzouga post, quality minimum, guide voice, GEO, tipping exception), SKILL.md and OWNER-PROFILE aligned, `show.py` now reads blog articles. The `blog-*`/`seo-*` plugins are not used. Next: brief for `blog/marrakech-to-merzouga-route-guide.html`. Merges on hold until Search Console clicks.
+
+**Update 2026-12-25: finished pages committed and pushed (owner asked).** Left out: `honeymoon-in-morocco.html` (waits for the owner review) and `om.json` (stray weather data).

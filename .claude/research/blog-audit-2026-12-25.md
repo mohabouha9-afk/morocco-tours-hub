@@ -1,0 +1,73 @@
+# Blog audit (2026-12-25)
+## Summary
+Kit and rules approved by the owner 2026-12-25; the owner did not object to this list. Merges are ON HOLD until Search Console clicks are seen. 63 posts: 2 done, 16 first wave, 23 second wave, 2 leave as they are, 20 merge + 301.
+Basis: reading samples, word counts, 4-word overlap between posts, overlap with hub/tour pages, Keyword Tool phrase counts. NO Search Console data (Mangools 401), so check clicks per URL before any merge. Never delete a post without a 301.
+Start: post 1 of the first wave, step 1 (brief), with the `morocco-seo-content` skill and its `references/blog.md`.
+## Done
+- best-things-to-do-in-merzouga
+- sahara-desert-with-kids
+## First wave (in order)
+1. marrakech-to-merzouga-route-guide
+2. merzouga-or-zagora
+3. 3-days-vs-4-days-marrakech-to-merzouga
+4. morocco-desert-tours-complete-guide
+5. best-time-to-visit-sahara-desert
+6. luxury-vs-standard-desert-camp
+7. sleeping-in-a-sahara-desert-camp
+8. camel-trekking-in-merzouga
+9. ultimate-7-day-morocco-itinerary
+10. ultimate-10-day-morocco-itinerary
+11. ultimate-14-day-morocco-itinerary
+12. morocco-5-day-itinerary
+13. best-morocco-itinerary-first-time-visitors
+14. best-time-to-visit-morocco
+15. morocco-travel-budget
+16. private-vs-group-tour-morocco
+## Second wave
+- best-things-to-do-in-marrakech
+- best-things-to-do-in-fes
+- best-things-to-do-in-chefchaouen
+- best-things-to-do-in-essaouira
+- best-things-to-do-in-casablanca
+- best-things-to-do-in-rabat
+- best-things-to-do-in-tangier
+- best-things-to-do-in-ouarzazate
+- best-things-to-do-in-todra-gorge
+- morocco-8-day-itinerary
+- is-morocco-safe-for-tourists
+- what-to-wear-in-morocco
+- what-to-pack-for-morocco
+- how-to-get-around-morocco
+- morocco-travel-tips-first-time-visitors
+- tipping-in-morocco
+- things-to-do-sahara-desert-morocco
+- morocco-travel-guide-families
+- morocco-in-october
+- morocco-in-april
+- morocco-in-december
+- christmas-in-morocco
+- chefchaouen-why-the-city-is-blue
+## Leave as they are
+- moroccan-food-dishes-to-try
+- morocco-travel-guide-solo-travelers
+## Merge, then 301
+- morocco-12-day-itinerary -> blog/ultimate-14-day-morocco-itinerary.html
+- morocco-16-day-itinerary -> blog/ultimate-14-day-morocco-itinerary.html
+- how-to-plan-2-week-morocco-trip -> blog/ultimate-14-day-morocco-itinerary.html
+- morocco-north-to-south-guide -> blog/ultimate-14-day-morocco-itinerary.html
+- morocco-itinerary-from-casablanca -> tours/morocco-tours-from-casablanca.html
+- morocco-itinerary-from-tangier -> tours/morocco-tours-from-tangier.html
+- morocco-itinerary-marrakech-to-fes -> tours/morocco-tours-from-marrakech.html
+- best-time-to-visit-marrakech -> destinations/marrakech.html
+- best-time-to-visit-fes -> destinations/fes.html
+- best-time-to-visit-chefchaouen -> blog/best-things-to-do-in-chefchaouen.html
+- morocco-in-january -> blog/best-time-to-visit-morocco.html
+- morocco-in-february -> blog/best-time-to-visit-morocco.html
+- morocco-in-march -> blog/best-time-to-visit-morocco.html
+- morocco-in-november -> blog/best-time-to-visit-morocco.html
+- can-you-drink-tap-water-in-morocco -> blog/morocco-travel-tips-first-time-visitors.html
+- currency-used-in-morocco -> blog/morocco-travel-tips-first-time-visitors.html
+- new-year-in-morocco -> blog/christmas-in-morocco.html
+- morocco-travel-guide-couples -> honeymoon-in-morocco.html
+- morocco-travel-guide-students-erasmus -> tours/3-day-marrakech-merzouga-student-tour.html
+- best-things-to-do-in-dades-valley -> blog/best-things-to-do-in-todra-gorge.html

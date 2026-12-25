@@ -755,8 +755,8 @@ p { margin: 0 0 1em; }
 .faqp__group + .faqp__group { margin-top: 44px; }
 .faqp__title { margin: 0 0 16px; font-size: clamp(1.35rem, 2.4vw, 1.7rem); color: var(--ink); }
 .faqp__title::after { content: ""; display: block; width: 44px; height: 2px; margin-top: 10px; background: var(--gold); border-radius: 2px; }
-.hfaq-item__a a { color: var(--gold-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
-.hfaq-item__a a:hover { color: var(--navy); }
+.hfaq-item__a a, .cform__lead a, .cform__note a, .cmap__text p a { color: var(--gold-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.hfaq-item__a a:hover, .cform__lead a:hover, .cform__note a:hover, .cmap__text p a:hover { color: var(--navy); }
 .faqp__cta { margin-top: 52px; padding: 32px 28px; border-radius: 16px; background: #fff; border: 1px solid var(--line); text-align: center; }
 .faqp__cta h2 { margin: 0 0 8px; font-size: clamp(1.4rem, 2.6vw, 1.8rem); }
 .faqp__cta p { margin: 0 auto 20px; max-width: 480px; color: var(--muted); }
@@ -953,7 +953,7 @@ p { margin: 0 0 1em; }
 .team-ava { display: inline-flex; align-items: center; justify-content: center; width: 110px; height: 110px; border-radius: 50%; overflow: hidden; margin: 0 auto 16px; box-shadow: 0 6px 20px rgba(14,42,65,.12); }
 .team-ava img { width: 100%; height: 100%; object-fit: cover; }
 .team-ava--initials { background: linear-gradient(135deg, var(--gold-deep), var(--gold-light, #d9b464)); color: #fff; font-family: var(--serif, "Playfair Display", serif); font-size: 2rem; font-weight: 600; letter-spacing: 1px; }
-.team-card h4 { margin: 0 0 2px; font-size: 1.12rem; color: var(--ink, #0e2a41); }
+.team-card h3 { margin: 0 0 2px; font-size: 1.12rem; color: var(--ink, #0e2a41); }
 .team-role { margin: 0 0 10px; font-size: .82rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--gold-deep); }
 .team-bio { margin: 0; font-size: .9rem; color: var(--muted); line-height: 1.55; }
 @media (max-width: 900px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -1617,9 +1617,10 @@ body:is(.home, .site2) { --serif: "Oswald", "Arial Narrow", sans-serif; }
 .dtl-pick__table tbody th a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 .dtl-pick__table td:last-child { white-space: nowrap; font-weight: 600; color: var(--gold-deep); }
 @media (max-width: 640px) {
-  .dtl-pick__table thead th { padding: 10px 12px; }
-  .dtl-pick__table td, .dtl-pick__table tbody th { padding: 11px 12px; font-size: .84rem; }
-  .dtl-pick__table tbody th { width: 40%; font-size: .9rem; }
+  .dtl-pick__table thead th { padding: 10px 7px; font-size: .68rem; letter-spacing: .03em; }
+  .dtl-pick__table td, .dtl-pick__table tbody th { padding: 10px 7px; font-size: .8rem; }
+  .dtl-pick__table td:last-child { white-space: normal; }
+  .dtl-pick__table tbody th { width: 30%; font-size: .88rem; }
 }
 /* Day Trips page, day-trips section: left title + one-line intro, and 4 cards over 3 wider ones on laptops */
 #day-trips .head-row, #experiences .head-row { align-items: flex-start; text-align: left; }
@@ -1719,6 +1720,9 @@ body:is(.home, .site2) { --serif: "Oswald", "Arial Narrow", sans-serif; }
 .aorigin__sign { margin: 22px 0 0; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gold-deep); }
 .aorigin__sign b { display: block; font-family: var(--serif); font-size: 1.2rem; letter-spacing: .02em; text-transform: none; color: var(--ink); }
 @media (max-width: 640px) { .aorigin__in > p:not(.aorigin__lead):not(.aorigin__sign) { font-size: .9rem; line-height: 1.7; } }
+.astory .habout__body > p a { color: var(--gold-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.astory .habout__body > p a:hover { color: var(--navy); }
+.astory .habout__body > p a:active { opacity: .7; }
 .astory .habout__media img { height: 400px; object-position: 50% 64%; }
 @media (max-width: 1100px) { .astory .habout__media img { height: 360px; } }
 @media (max-width: 640px) { .astory .habout__media img { height: 280px; } }
@@ -1783,7 +1787,7 @@ body:is(.home, .site2) { --serif: "Oswald", "Arial Narrow", sans-serif; }
   .team .team-grid::-webkit-scrollbar { display: none; }
   .team .team-card { scroll-snap-align: start; padding: 22px 16px 20px; }
   .team .team-ava { width: 84px; height: 84px; margin-bottom: 12px; }
-  .team .team-card h4 { font-size: 1rem; }
+  .team .team-card h3 { font-size: 1rem; }
   .team .team-bio { font-size: .82rem; }
 }
 
@@ -4004,3 +4008,7 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .article .dt-acc__note { margin: -10px 0 18px; font-size: .84rem; line-height: 1.5; color: var(--muted); }
 .article__fig + .article__h3 { margin-top: 0; }
 @media (max-width: 600px) { .sdh-table.mz-todo th, .sdh-table.mz-todo td { padding: 9px 6px; font-size: .74rem; } .sdh-table.mz-todo thead th:first-child { width: 31%; } }
+/* all-tours page: links inside the section intros */
+.page-tours .m-paras a { color: var(--gold-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.page-tours .m-paras a:hover, .page-tours .m-paras a:focus-visible { color: var(--navy); }
+.page-tours .m-paras a:active { opacity: .75; }

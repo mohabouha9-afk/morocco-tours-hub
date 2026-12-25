@@ -8,7 +8,8 @@
   python .claude/tools/show.py FILE faq --html    real markup, icons shortened (to check structure)
   --max N   characters printed in total (default 8000; the cut is announced)
 
-HTML blocks: section id, or h2 id / words of the h2. Markdown: words of the heading.
+HTML blocks: section id, or h2 id / words of the h2. Blog posts: intro, each h2, faq
+(older posts: article, faq). Markdown: words of the heading.
 Text output is simplified: copy exact strings for an edit from --html or the file itself.
 """
 import html, re, sys
@@ -34,7 +35,28 @@ def html_blocks(lines):
                         out.append((start, n, key, title))
             else:
                 stack.append((n, m[3]))
-    return sorted(out)
+    return sorted(out + article_blocks(lines))
+
+
+def article_blocks(lines):
+    """Blog posts: the intro and each h2 inside <article class="... article">, then the FAQ card."""
+    start = next((n for n, l in enumerate(lines, 1) if re.search(r'<article\b[^>]*\barticle"', l)), None)
+    if not start:
+        return []
+    end = next((n for n in range(start, len(lines) + 1) if "</article>" in lines[n - 1]), len(lines))
+    marks = [(start, "intro", "Intro")]
+    for n in range(start, end + 1):
+        line = lines[n - 1]
+        if re.search(r'class="card faq"', line):
+            marks.append((n, "faq", "FAQ"))
+        elif marks[-1][1] != "faq":
+            for m in re.finditer(r"<h2\b([^>]*)>(.*?)</h2>", line):
+                sid = re.search(r'(?<![\w-])id="([^"]+)"', m[1])
+                marks.append((n, sid[1] if sid else "h2", clean(m[2])))
+    if len({m[0] for m in marks}) < len(marks):  # older posts: the whole article sits on one line
+        marks = [(start, "article", "Whole article")] + [m for m in marks if m[1] == "faq"]
+    ends = [max(n, m[0] - 1) for n, m in zip([x[0] for x in marks], marks[1:])] + [end]
+    return [(n, e, k, t) for (n, k, t), e in zip(marks, ends)]
 
 
 def md_blocks(lines):

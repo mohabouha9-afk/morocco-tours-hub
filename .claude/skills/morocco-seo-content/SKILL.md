@@ -82,7 +82,7 @@ Read the copy once as the traveller, then go through the list. Fix, then show. N
 **Facts**
 
 11. Every time, fee, distance and stop is traced to the site, the owner or dated research. The rest is listed "owner to confirm".
-12. Price unchanged and equal to the schema `Offer`. No tipping amounts, no invented reviews, stats or awards.
+12. Price unchanged and equal to the schema `Offer`. No tipping amounts (one exception: the tipping post, see `references/blog.md`), no invented reviews, stats or awards.
 13. Route, nights and stops are the original ones.
 
 **Search**
@@ -112,12 +112,13 @@ After the owner's fixes:
 
 ## Once for the whole site, not per page
 
-Seasons, AI-answer visibility, Google Business Profile, directories, backlinks, full speed audit. Propose them to the owner as separate jobs.
+Seasons, AI-answer tracking (GEO writing rules for posts are in `references/blog.md`), Google Business Profile, directories, backlinks, full speed audit. Propose them to the owner as separate jobs.
 
 ## Tools
 
-- **Serper:** search, autocomplete, page text. The default.
+- **WebSearch:** the default for results and facts while Serper fails (error 400 on 2026-12-25). Keyword Tool gives phrases, few volumes.
+- **Serper:** search, autocomplete, page text. Preferred again once it works.
 - **Search Console** (through Mangools): the truth about our own pages, once it is connected and the pages are online.
 - **Volumes:** Mangools, Keywords Everywhere or the owner's Keyword Planner. Estimates only. Ask for Planner data in one message: 10-30 named keywords, country, language, and the columns wanted.
 - If a tool is out of credits or refuses the key, do not retry it in that session.
-- Other `seo-*` and `blog-*` skills are optional helpers. Ignore their word-count targets, AI images and markdown output. This file wins.
+- Do not run the other `seo-*` and `blog-*` skills (owner, 2026-12-25). This file wins.
