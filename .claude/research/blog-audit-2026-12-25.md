@@ -18,11 +18,11 @@ Start: ultimate-7-day-morocco-itinerary (post 9 of the first wave), step 1 (brie
 9. ultimate-7-day-morocco-itinerary
 10. ultimate-10-day-morocco-itinerary
 11. ultimate-14-day-morocco-itinerary
-12. morocco-5-day-itinerary
-13. best-morocco-itinerary-first-time-visitors
-14. best-time-to-visit-morocco
-15. morocco-travel-budget
-16. private-vs-group-tour-morocco
+12. morocco-5-day-itinerary (approved 2026-12-26)
+13. best-morocco-itinerary-first-time-visitors (approved 2026-12-26)
+14. best-time-to-visit-morocco (approved 2026-12-26)
+15. morocco-travel-budget (approved 2026-12-26)
+16. private-vs-group-tour-morocco (approved 2026-12-26). FIRST WAVE FINISHED.
 ## Second wave
 - best-things-to-do-in-marrakech
 - best-things-to-do-in-fes

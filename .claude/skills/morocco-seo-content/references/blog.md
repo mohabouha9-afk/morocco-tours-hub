@@ -22,7 +22,7 @@ No word-count target. The post ends when the question is answered.
 
 ## Structure (adapt to the question)
 1. h1 with the keyword or the question. Published and updated dates, "Morocco Tours Hub team" as author unless the owner gives a real person.
-2. Intro: the answer first, then who we are to say it in one line. 40-100 words.
+2. Intro: the answer first, then one line that shows why we know it: a detail from our own work on this subject, different in every post. Not "We are a local agency and we..." (already in 8 of 13 posts, 2026-12-26). 40-100 words.
 3. Table of contents on long posts only.
 4. h2s from real questions or search phrases. The first lines under each h2 answer it. Paragraphs of 2-3 sentences.
 5. A table where the reader compares or chooses (options, months, costs). A photo where it shows something the text describes.

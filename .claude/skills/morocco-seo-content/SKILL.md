@@ -9,7 +9,7 @@ Shortened 2026-12-16 at the owner's request. Two owner approvals per page: the b
 
 | Step | What happens | Owner |
 |---|---|---|
-| 1. Brief | Research, then one short page | **approves** |
+| 1. Brief | Research, a few questions to the owner, then one short page | answers, then **approves** |
 | 2. Write | The whole page, checked against the checklist below | - |
 | 3. Review | The owner reads the full page once, all fixes done together | **approves** |
 | 4. Final check | Technical check, log, report | - |
@@ -25,19 +25,23 @@ Shortened 2026-12-16 at the owner's request. Two owner approvals per page: the b
 
 Reuse `.claude/research/` first. Web reading goes to a Sonnet subagent that saves notes to a file.
 
-1. **Overlap.** Which of our pages already target this search? One page per search intent. If two compete, give each its own angle.
-2. **Keywords.** Autocomplete, People Also Ask and related searches (Serper). Pick 1 main keyword, 3-5 related terms and the real questions. Volumes: use Search Console or numbers on file. Try one volume tool once; if it fails, write "no volumes" and move on. Ask the owner for Keyword Planner data only when the numbers would change the main keyword. Never invent a volume.
-3. **Google page one.** Which page type ranks, and what do the top results cover or miss? If the page type does not match ours, change the target.
-4. **Competitors.** The same tour (or the closest) on tourtomorocco.com and moroccofabuloustravel.com, read in full, plus 1-2 pages that rank. Route, times, hotels, inclusions, FAQ, gaps. Never copy wording.
+1. **Baseline (existing pages).** Before changing anything, note what the page earns now: its searches, position, clicks (Search Console, last 16 months) and links from other sites. Keep the parts that answer searches it already gets. No access: write "no baseline" in the brief and go on.
+2. **Overlap.** Which of our pages already target this search? One page per search intent. If two compete, give each its own angle.
+3. **Keywords.** Autocomplete, People Also Ask and related searches (Serper). Pick 1 main keyword, 3-5 related terms and the real questions. Volumes: use Search Console or numbers on file. Try one volume tool once; if it fails, write "no volumes" and move on. Ask the owner for Keyword Planner data only when the numbers would change the main keyword. Never invent a volume. Note who searches: main countries, how close to booking, and which tour or hub fits.
+4. **Google page one.** Which page type ranks, and what do the top results cover or miss? If the page type does not match ours, change the target.
+5. **Can we win?** Look at who holds the top 10: big publishers or small local agencies, the strength of each site and the links to each page (Mangools), and how well each page answers. Give one verdict: *winnable* = target it; *too strong* = take a narrower search that passes this check; *too strong but useful to our guests* = write it to support a tour, and say that little Google traffic is expected. Without Mangools, judge from the names and pages, and mark the verdict "rough".
+6. **Competitors.** The same tour (or the closest) on tourtomorocco.com and moroccofabuloustravel.com, read in full, plus 1-2 pages that rank. Route, times, hotels, inclusions, FAQ, gaps. Never copy wording.
    **Sister tours** (same start city or mostly the same route): reuse the group's research file. Read only what is new for this page: the same-length tour on those two sites, page one, and changed facts.
-5. **Traveller worries.** Recent TripAdvisor and Reddit threads, reviewers' complaints.
-6. **Facts.** Check fees, hours and drive times that the page will state, with the date.
+7. **Traveller worries.** Recent TripAdvisor and Reddit threads, reviewers' complaints.
+8. **Ask the owner, before the brief.** One message with up to 8 short questions that only the owner can answer: real cases, guests' mistakes, what we do when something goes wrong, prices seen on the spot, what we advise and why. Check first that the answer is not on the site or in the notes. The answers shape the angle. Not answered: leave it out of the page and list it under "Owner to confirm".
+9. **Facts.** Check fees, hours and drive times that the page will state, with the date.
 
 Save `.claude/research/<page>-seo-<date>.md`, starting with `## Summary`. Show the owner this, on one page:
 
 ```
-Page and goal | Main keyword | 3-5 related terms | What page one shows
-What makes this page different (from rivals and from our sister pages)
+Page and goal | Main keyword | 3-5 related terms | Who searches | What page one shows
+What the page earns now (or "no baseline") | Can we win: verdict and why
+What makes this page different (from rivals and from our sister pages), including what the owner told us
 Title, meta, h1, and the headings that carry a search term
 Worries to answer, each with its solution or a better-fit tour
 FAQ questions
@@ -65,14 +69,14 @@ Write every word of the page new: all blocks, meta, alts and schema text. Reuse 
 
 ## 3. Checklist, then the owner's review
 
-Read the copy once as the traveller, then go through the list. Fix, then show. Name any point you could not meet.
+**Cold read first.** Read only the finished text, top to bottom, as a traveller who has never seen our notes. Cut any fact already given above (FAQ included). After each number, ask "so what do I do?" and add the advice if it is missing. Then go through the list. Fix, then show. Name any point you could not meet.
 
 **Copy**
 1. The first screen says what the trip is and why to want it.
 2. No downside in the hero, overview or key facts. Elsewhere, each downside sits next to its solution or a better-fit tour.
 3. Each section answers its heading in its first lines.
 4. Each fact is said once in full. Think twice and Make It Your Own share no item.
-5. At least 3 things only we can say (route, real day, honest choice).
+5. At least 3 things only we can say (route, real day, honest choice). Name them in the review message, each with its source (owner, tour page). Weather data, exchange rates and public dates do not count. Fewer than 3: tell the owner, never pad.
 6. Sentences short, no banned words, reads unlike the sister pages.
 7. Phone paragraphs 2-3 lines (overview 3-4). Laptop: one paragraph unless the text is long. FAQ answers about 3 lines.
 8. Exactly 6 short key facts. Highlights end with "And much more along the way" (tours).
@@ -108,7 +112,7 @@ After the owner's fixes:
 
 ## 5. Measure
 
-4-6 weeks after the page is online, read Search Console. Good position but few clicks: new title and meta. Position 8-20: strengthen the section that answers the query and add links to it. Searches the page does not answer: add the answer. Pages that work stay as they are.
+4-6 weeks after the page is online, read Search Console and compare with the baseline. Good position but few clicks: new title and meta. Position 8-20: strengthen the section that answers the query and add links to it. Searches the page does not answer: add the answer. Pages that work stay as they are.
 
 ## Once for the whole site, not per page
 

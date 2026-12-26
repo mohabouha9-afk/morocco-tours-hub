@@ -4016,3 +4016,7 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .page-tours .m-paras a:active { opacity: .75; }
 /* one-week post: wider route column on phones */
 @media (max-width: 640px) { .sdh-table.wk-table th, .sdh-table.wk-table td { padding: 9px 6px; font-size: .76rem; } .sdh-table.wk-table thead th:first-child { width: 30%; } }
+@media (max-width: 640px) { .sdh-table.wk-nights { table-layout: auto; } .sdh-table.wk-nights thead th { padding: 9px 4px; font-size: .68rem; letter-spacing: 0; text-transform: none; overflow-wrap: normal; word-break: normal; } }
+/* two-week post: day-by-day table with a narrow day column */
+.sdh-table.wk-table.wk-days thead th:first-child { width: 12%; }
+@media (max-width: 640px) { .sdh-table.wk-table.wk-days th, .sdh-table.wk-table.wk-days td { padding: 8px 4px 8px 6px; font-size: .74rem; } .sdh-table.wk-table.wk-days thead th { font-size: .68rem; letter-spacing: 0; text-transform: none; } .sdh-table.wk-table.wk-days thead th:first-child { width: 10%; } }
