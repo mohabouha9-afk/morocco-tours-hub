@@ -1,0 +1,16 @@
+# Handoff: blog/ultimate-10-day-morocco-itinerary.html (2026-12-26)
+**State:** not started. Published 2025-12-02 (keep). Post 10 of the first wave (`.claude/research/blog-audit-2026-12-25.md`).
+**Next step:** `morocco-seo-content` skill + `references/blog.md`: brief, owner OK, full page, one review.
+**Just finished:** blog/ultimate-7-day-morocco-itinerary.html ("One Week in Morocco: Which Itinerary to Choose"), approved 2026-12-26.
+**Overlap, solve in the brief:** `tours/10-days-morocco-journey.html` already has "10-Day Morocco Itinerary from Casablanca". Five more 10-day tours, all From EUR 1355: Marrakech to Casablanca, Marrakech to Tangier, Casablanca round trip, from Tangier, from Fes (nomad). Compare, link, do not repeat. Find an angle that differs from the 7-day post, not only the same tables.
+**Research on file:** the summaries of `10-day-*-seo-*.md`, and `one-week-morocco-post-seo-2026-12-26.md` for the method.
+**Photos:** banner erg-chebbi-caravan-sunset.jpg must change (tour hero). Check hero ait-ben-haddou-dawn-river.jpg. Used in the 7-day post: tinghir-town, dades-gorge-hairpins-fig, chefchaouen-sunset-panorama-card, ait-ben-haddou-terrace.webp.
+**Build:** copy the pattern of `.claude/tools/tour-build/one-week-morocco-copy.py` (never re-run). Tables on phones: class `wk-table`, short words in cells. FAQ about 45 words or less. Update blog.html card, sitemap date, link texts in other posts.
+**Phrases used, do not reuse:** "one half of the country"; "Look at the longest day before the total"; "Seven days off work are not seven days on the road"; "One stop too many can spoil a good week"; "you need more days, not a faster car".
+**7-day post, approved as written, still open:** price of an extra hotel night; best week for families; tours as usual in Ramadan.
+**Git:** the 7-day work of 2026-12-26 is committed, not pushed. om.json is stray weather data, never commit. honeymoon-in-morocco.html still needs the owner review.
+**Camel post, owner to confirm (approved, still open):** children sharing a saddle (ABTA: one rider per camel); nose pegs or halters (page says a halter is kinder); weight limit; camels per line; rest hours; camel ages.
+**Site issue:** merzouga-camel-ride-dunes.jpg and merzouga-camel-ride-group.jpg are near-identical and are heroes on two tours (2-day Fes to Merzouga, Merzouga to Marrakech).
+**Older open questions (still to answer):** when drums stop; sleeping outside allowed; path lights; tent near the team for a solo woman; stargazing FAQ 13 C against 15/17 C in April/October; poison centre 0801 000 180 (call before deploy); Erg Chebbi Sahara Camp heater, hot water, night power; 70 EUR = standard tent?; deluxe and upgrade prices; Zagora deluxe/luxury bathrooms; camps open in August; strong-wind policy; licence number (Law 11-16); deposit account name, card; shared tour EUR 305; kids guide hours for the 4-day tour (6 / 4-5) against the tour page (6-7 / 5); route guide: direct Supratours bus, self-drive tips, stage times, Dades bends. More: `.claude/handoff/blog-index.md`.
+**Owner decisions:** links terracotta, automatic. No merges before Search Console clicks. No h1 mood words.
+**Tools:** Serper 400, Keywords Everywhere no credits. WebSearch + Keyword Tool. WebFetch only through the web-fetch agent.
