@@ -24,17 +24,17 @@ Start: ultimate-7-day-morocco-itinerary (post 9 of the first wave), step 1 (brie
 15. morocco-travel-budget (approved 2026-12-26)
 16. private-vs-group-tour-morocco (approved 2026-12-26). FIRST WAVE FINISHED.
 ## Second wave
-- best-things-to-do-in-marrakech
-- best-things-to-do-in-fes
+- best-things-to-do-in-marrakech (approved 2026-12-26)
+- best-things-to-do-in-fes (approved 2026-12-26)
 - best-things-to-do-in-chefchaouen
-- best-things-to-do-in-essaouira
-- best-things-to-do-in-casablanca
-- best-things-to-do-in-rabat
+- best-things-to-do-in-essaouira (approved 2026-12-26)
+- best-things-to-do-in-casablanca (approved 2026-12-26)
+- best-things-to-do-in-rabat (approved 2026-12-26)
 - best-things-to-do-in-tangier
 - best-things-to-do-in-ouarzazate
 - best-things-to-do-in-todra-gorge
 - morocco-8-day-itinerary
-- is-morocco-safe-for-tourists
+- is-morocco-safe-for-tourists (approved 2026-12-26)
 - what-to-wear-in-morocco
 - what-to-pack-for-morocco
 - how-to-get-around-morocco
@@ -46,7 +46,7 @@ Start: ultimate-7-day-morocco-itinerary (post 9 of the first wave), step 1 (brie
 - morocco-in-april
 - morocco-in-december
 - christmas-in-morocco
-- chefchaouen-why-the-city-is-blue
+- chefchaouen-why-the-city-is-blue (approved 2026-12-26)
 ## Leave as they are
 - moroccan-food-dishes-to-try
 - morocco-travel-guide-solo-travelers

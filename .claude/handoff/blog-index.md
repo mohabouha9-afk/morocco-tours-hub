@@ -25,3 +25,5 @@
 **Travel budget post, owner to confirm (approved, still open):** train fares Marrakech-Fes 200-320 and Tangier-Casablanca 150-300 MAD; henna 20-50 MAD; cash machines in Merzouga; high-end dinner 400-900 MAD; one real guest story.
 
 **Private vs group post, owner to confirm (approved, still open):** shared seat 305 EUR against 95-215 elsewhere; all other multi-day tours private; group-size prices the same on the Marrakech round trip; seats in the shared minibus; can a guest change driver.
+
+**Tipping post, owner to confirm (approved, still open):** local amounts in the table; about 50 MAD a day in small money; all-inclusive 10-20 MAD; one tip box at our camps and whether it covers the camel handler; paid wage and never asking for tips (left out); one real guest story.

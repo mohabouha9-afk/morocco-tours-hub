@@ -1420,3 +1420,49 @@ Done (2026-12-11): PROGRESS.md split. Entries before 2026-12-01 moved to `.claud
 **Update 2026-12-26 (post 16, private-vs-group-tour-morocco.html):** full page written from the approved brief; WAITS for the owner's review. Price per person by group size (from the 3-day Marrakech to Fes page) next to the shared seat of 305 EUR. New hero dades-red-valley-kasbahs-hero.webp, banner desert-camp-dunes.webp. Card on blog.html and index.html, sitemap and link texts in 5 posts updated. Owner to confirm: 305 EUR shared price (other companies 95 to 215). Not committed.
 
 **Done 2026-12-26 (post 16, private-vs-group-tour-morocco.html):** approved by the owner with no changes. First wave of the blog finished. Next: second wave, the owner chooses (`.claude/handoff/blog-second-wave.md`). Not committed.
+
+**Update 2026-12-26 (post 17, tipping-in-morocco.html):** brief written, waits for owner approval (`.claude/research/tipping-in-morocco-seo-2026-12-26.md`). Owner questions answered with the fallbacks at the owner's request. Page not changed. Not committed.
+
+**Update 2026-12-26 (post 17, tipping-in-morocco.html):** brief approved, full page written; WAITS for the owner's review. Table of usual tips in MAD, table tip / price / nothing owed, all-inclusive section, Labour Code art. 376. No figure for our guides, drivers and camp team. New images taghazout-beach-cafes-hero.webp (hero, 750 px wide), goats-argan-tree-wide.webp; banner jemaa-el-fna-dusk-stalls.webp. blog.html card, sitemap and 2 posts updated. Checked at 375/768/1366. Owner to confirm: local amounts, 50 MAD a day, camp tip box, all-inclusive 10-20 MAD (weak sources). Not committed.
+
+**Done 2026-12-26 (post 17, tipping-in-morocco.html):** approved by the owner with no changes. Next: the owner chooses the next second-wave post (`.claude/handoff/blog-second-wave.md`). Not committed.
+
+**Update 2026-12-26 (safety post):** blog/is-morocco-safe-for-tourists.html fully rewritten (brief approved by the owner, page waiting for review). Dated advice from 4 governments, risk table, scams, women alone, night, roads (NARSA 2025), Sahara and the 20 km Canadian border zone, emergency numbers, 5 FAQ. Hero kept; new crop dades-gorge-road-bends-wide.webp; blog.html card and sitemap date updated. Brief: research/is-morocco-safe-seo-2026-12-26.md. Script safety-copy.py (never re-run). Owner to confirm: camp, Ouzina and Taouz distance to the border.
+
+**Update 2026-12-26 (Marrakech post):** blog/best-things-to-do-in-marrakech.html fully rewritten (brief approved by the owner, page waiting for review). Price and hours table, 12 things to do, free, night, 1/2/3 days, what to skip, day trips, 5 FAQ. Same hero photo as a lighter file (marrakech-spice-shop-hero.webp); blog.html card and sitemap date updated. Not committed. Owner to confirm: Majorelle 170 MAD with or without the Berber Museum, 100 MAD for Bahia, El Badi and the Saadian Tombs, El Badi works.
+
+**Done 2026-12-26 (Marrakech post):** approved by the owner with no changes; the three price and works questions stay open. Not committed.
+
+**Done 2026-12-26 (safety post):** blog/is-morocco-safe-for-tourists.html approved by the owner with no changes. Not committed. Still open: Australian advice date (page 12 Dec, search 29 Jul 2026), US page to be opened by the owner, camp distances to the Algerian border, Canadian 20 km sentence for the 6-day Ouzina and 13-day Tangier FAQs.
+
+**Update 2026-12-26 (Fes post):** blog/best-things-to-do-in-fes.html fully rewritten (brief approved by the owner, page waiting for review). Fee, hours and closing-day table, 11 things in downhill order, free, Friday, night, 1/2 days, what to skip, day trips, 5 FAQ. Hero kept; two new crops of our own photos (fes-blue-gate-fig.webp, fes-bou-inania-minaret-fig.webp); blog.html card and sitemap date updated. Al Batha checked on fnm.ma (60 MAD, closed Tuesday). Not committed. Owner to confirm: madrasa and Nejjarine fees (post 20 MAD, medina tour page 20-30), Nejjarine closing day, Jnan Sbil Monday, Ibn Danan Saturday.
+
+**Done 2026-12-26 (Fes post):** approved by the owner with no changes; the fee and closing-day questions stay open. Not committed.
+
+**Update 2026-12-26 (Chefchaouen post):** blog/best-things-to-do-in-chefchaouen.html fully rewritten (brief approved, owner chose the fallbacks; page waiting for review). Day trip / one night / two nights table, 9 things (brief said 10: no tenth with good facts), free, night, rain, buy and eat, skip, 5 FAQ. Hero kept; three new crops of our own photos (chefchaouen-steps-lane-fig, chefchaouen-decorated-courtyard-fig, akchour-gorge-fig .webp); blog.html card and sitemap date updated. Not committed. Owner to confirm: Kasbah closing day; Akchour low water July to October (hub and both day trip pages still say May to October).
+
+**Done 2026-12-26 (Chefchaouen post):** approved by the owner with no changes; Kasbah closing day and the Akchour season on the hub and both day trip pages stay open. Not committed.
+
+**Update 2026-12-26 (blue city post):** `blog/chefchaouen-why-the-city-is-blue.html` rewritten in full from the approved brief (owner chose the fallbacks); WAITS FOR THE OWNER'S FULL REVIEW. Now "Why Is Chefchaouen Blue?": clues by year, verdict per theory, spring repainting (Awachers), what is not blue, photos, 5 FAQs. Sights, seasons and tips cut (in the things-to-do post). New hero crop `chefchaouen-blue-walls-hero.webp` without the man, new figure `chefchaouen-blue-white-houses-fig.webp`. Blog card, food post link and sitemap date updated. Script `blue-city-copy.py`, never re-run. Not committed.
+
+**Done 2026-12-26 (blue city post):** approved by the owner with no changes. Owner to confirm: usual price for a photo at a decorated doorway (this post "a few dirhams", things-to-do post 5 to 20 MAD). Not committed.
+
+**Update 2026-12-26: Best things to do in Essaouira post, brief ready, waits for the owner OK** (`.claude/research/best-things-essaouira-seo-2026-12-26.md`). Page not changed. Found: the Essaouira day trip page offers quads on the beach, which Law 81-12 seems to ban (owner to decide).
+
+**Done 2026-12-26: Best things to do in Essaouira post rewritten in full from the approved brief** (`blog/best-things-to-do-in-essaouira.html`), waits for the owner review. New copy, title, meta, 9 things with hour, time and cost, wind and rain plan, FAQ (5), schema, blog card, sitemap date. New hero photo to choose. Not committed.
+
+**Update 2026-12-26: Essaouira things-to-do post, new hero** `essaouira-ramparts-hero.webp` + card (Dimitri Ana, Unsplash License, https://unsplash.com/photos/GyIcdvrlY3U), chosen by the owner. Text review still open. Not committed.
+
+**Done 2026-12-26: Best things to do in Essaouira post, full page APPROVED by the owner.** Still to confirm: port grills and price, ride prices, Skala du Port and Bayt Dakira hours, beach quads on the day trip page. Not committed. Next: Casablanca post.
+
+**Update 2026-12-26: Casablanca things-to-do post, brief written, waits for owner approval** (`.claude/research/best-things-casablanca-seo-2026-12-26.md`). Page not touched. Found: the official mosque site gives three different timetables (only 09:00 and 10:00 agree); the mosque tour page says other sites are free, but Sacre-Coeur costs 50 MAD inside.
+
+**Update 2026-12-26: Casablanca things-to-do post rewritten in full from the approved brief, waits for the owner's full review.** New title, meta, 7 h2, 10 places with hours and prices, open-days table, 5 FAQs with matching schema; blog card and sitemap date updated. Hero is a light copy of the dusk photo (135 KB, was 800 KB). Not committed.
+
+**Done 2026-12-26: Best things to do in Casablanca post, full page APPROVED by the owner**, no corrections. Still to confirm: afternoon mosque visit time, Sacre-Coeur stop inside or outside, Marche Central Friday hours. Not committed.
+
+**Update 2026-12-26: Rabat things-to-do post, brief written, waits for owner approval** (`.claude/research/best-things-rabat-seo-2026-12-26.md`, facts in `best-things-rabat-research-2026-12-26.md`). Page not touched yet.
+
+**Update 2026-12-26: Rabat things-to-do post, full page written from the approved brief, waits for owner review** (`blog/best-things-to-do-in-rabat.html`). 10 sights (5 free), day costs, Monday and Tuesday closures, walking times, what to skip. New crops: theatre hero, Chellah, kasbah gate, two towers. blog.html card and sitemap date updated. Not committed.
+
+**Done 2026-12-26: Rabat things-to-do post, APPROVED by the owner, no corrections.** Still to confirm: boat 5 MAD, meal prices, surf schools in winter, Sale madrasa. Not committed. Next suggested: Tangier post.
