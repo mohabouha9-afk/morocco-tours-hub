@@ -1,7 +1,8 @@
 # Handoff: blog, after the main page (updated 2026-12-28)
 **State:** `blog.html` finished and APPROVED 2026-12-28. Both blog waves are finished too. Built with `tour-build/blog-index-copy.py`, never re-run it.
 **Committed 2026-12-28:** second-wave posts, `blog.html`, honeymoon page, photos, notes. Keep `om.json` and `__pycache__` out of commits.
-**Next step:** the owner chooses the next page; never start one unasked. Proposed: `tours/2-day-fes-to-marrakech-desert-tour.html` (`.claude/handoff/2-day-fes-marrakech-tour.md`). `honeymoon-in-morocco.html` APPROVED 2026-12-28 (short intros of 1.5 lines with keywords, nomad card photo fixed).
+**Next step (2026-12-28):** `blog/morocco-in-may.html` is APPROVED, finished and committed 2026-12-28. Next: the owner picks a topic from `.claude/research/blog-topics.md` (Driving in Morocco or Riad or hotel, both 7/10), then stage 3 of `.claude/skills/morocco-seo-content/references/blog.md`. Never re-run `may-copy.py`. blog.html now says 64 guides. Do not rewrite the 63 older posts. Do not propose the older tours.
+**Owner to confirm, May post (fallbacks used):** tours on the Eid days; what guests see at Eid; changes on very hot days; which camps have air conditioning in May; rose festival visits. Recheck in April 2027: rose festival and Eid dates.
 **Experience page, owner to confirm:** New Year's Eve dinner in camp and supplement; kosher food and synagogue visits (both left off); better hero photo of a place. Refresh each year: Easter 28 March 2027, Ramadan ends about 9-10 March 2027. Optional: links to the December and family posts.
 **On hold:** 20 posts to merge, until Search Console clicks are seen (`.claude/research/blog-audit-2026-12-25.md`). They keep their cards on blog.html; when a merge happens, update the counters, the ItemList and the "63 guides" line there.
 **Owner to confirm, blog.html:** guides signed "the Morocco Tours Hub team, in Morocco"; how far ahead guests should plan (left out).

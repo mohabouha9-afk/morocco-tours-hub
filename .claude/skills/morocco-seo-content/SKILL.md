@@ -1,9 +1,11 @@
 ---
 name: morocco-seo-content
-description: SEO and content-writing process for Morocco Tours Hub pages. Use whenever the owner asks to research, write, rewrite, optimise or check a tour, day trip, activity, hub/destination page or blog post for search (keywords, intent, competitors, meta, headings, FAQ, schema, internal links). Short process - brief, write the whole page, one owner review, final check. Not for pure design/layout work (see the PERFECT-*.md blueprints).
+description: SEO and content-writing process for Morocco Tours Hub pages. Use whenever the owner asks to research, write, rewrite, optimise or check a tour, day trip, activity, hub/destination page or blog post for search (keywords, intent, competitors, meta, headings, FAQ, schema, internal links). Also use it to find and choose topics for new blog posts. Short process - brief, write the whole page, one owner review, final check. Not for pure design/layout work (see the PERFECT-*.md blueprints).
 ---
 
 # Morocco Tours Hub: SEO and content
+
+**Blog post or blog topic? Read `references/blog.md` now and follow it from start to end.** It covers topic, keywords, competitors, worries, brief, writing, build and checks. From this file, blog posts use only "Never bent without the owner", Voice, Keywords and Tools.
 
 Shortened 2026-12-16 at the owner's request. Two owner approvals per page: the brief, then the full page.
 
@@ -15,7 +17,7 @@ Shortened 2026-12-16 at the owner's request. Two owner approvals per page: the b
 | 4. Final check | Technical check, log, report | - |
 | 5. Measure | 4-6 weeks after the page is online | chooses what to improve |
 
-**Who owns what.** This file: research, keywords, writing, checks. The blueprint: layout and blocks (`PERFECT-TOUR.md`, `PERFECT-DAY-TRIP.md`, `PERFECT-HUB.md`). `OWNER-PROFILE.md` section 4: prices, payment, cancellation, guide, vehicle. Blog posts: also `references/blog.md`.
+**Who owns what.** This file: research, keywords, writing, checks. The blueprint: layout and blocks (`PERFECT-TOUR.md`, `PERFECT-DAY-TRIP.md`, `PERFECT-HUB.md`). `OWNER-PROFILE.md` section 4: prices, payment, cancellation, guide, vehicle. Blog posts: `references/blog.md`.
 
 **Judgment.** These rules are strong defaults. Leave one when you can say in one sentence what the traveller or search gains, and tell the owner. "Optimise" can mean "nothing to change": say so and why. A small edit to an existing page needs no brief: make the change, check it, report it.
 
@@ -86,7 +88,7 @@ Write every word of the page new: all blocks, meta, alts and schema text. Reuse 
 **Facts**
 
 11. Every time, fee, distance and stop is traced to the site, the owner or dated research. The rest is listed "owner to confirm".
-12. Price unchanged and equal to the schema `Offer`. No tipping amounts (one exception: the tipping post, see `references/blog.md`), no invented reviews, stats or awards.
+12. Price unchanged and equal to the schema `Offer`. No tipping amounts (one exception: the tipping post), no invented reviews, stats or awards.
 13. Route, nights and stops are the original ones.
 
 **Search**

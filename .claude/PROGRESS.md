@@ -1514,3 +1514,11 @@ Done (2026-12-11): PROGRESS.md split. Entries before 2026-12-01 moved to `.claud
 **Update 2026-12-28: main blog page (`blog.html`) APPROVED by the owner, no corrections.** Not committed.
 
 **Update 2026-12-28: experience page (`honeymoon-in-morocco.html`), six section intros.** Owner asked for keywords in them: new opening sentence in each, plus a link to the 9-day honeymoon tour. Then cut to about one line and a half on desktop (owner). **Full page APPROVED by the owner 2026-12-28.** Nomad tour card photo changed to the page hero (`nomad-tent-erg-chebbi.webp`). Proposed, not done: links to the December and family posts. Not committed.
+
+**Update 2026-12-28 (owner): blog process rewritten for new posts.** `references/blog.md` now goes from topic to finished page in 10 stages (topics, choice, research, owner questions, brief, writing, build, review, finish, measure), built from the owner's PDFs, the archived `seo-notes/` and the lessons of the two waves. New read-only checker `.claude/tools/check-post.py`; first topic list `.claude/research/blog-topics.md`. SKILL.md and CLAUDE.md point to them. The 63 posts are finished; the older tours are set aside. Not committed.
+
+**Update 2026-12-28 (blog topics):** stage 2 finished. Seven new post topics scored in `.claude/research/blog-topics.md`; "Morocco in May" recommended (9/10). "Merzouga or Agafay" rejected: the Agafay hub answers it. Waiting for the owner to pick.
+
+**Update 2026-12-28: NEW post Morocco in May built, WAITING FOR THE OWNER REVIEW** (`blog/morocco-in-may.html`). Heat table by ten-day period, week table with Eid and moon, rose festival, 5 FAQs. New hero and rose photo of Kelaat M'Gouna. Card, ItemList, counters (64) and sitemap updated; links in from the April post, both best-time posts and the 3-day Merzouga tour FAQ. Fallbacks used for the 5 owner questions.
+
+**Done 2026-12-28: Morocco in May APPROVED by the owner.** Checker OK, no page change. Topic list, research status and handoff updated. The 5 owner questions stay open (fallback wording on the page). Committed 2026-12-28.

@@ -2,6 +2,7 @@
 
 ## Read the right file for the job (only that one)
 - **SEO / content / keyword / blog work:** invoke the `morocco-seo-content` skill (short version since 2026-12-16): brief, owner approves, write the whole page, owner reviews once, final check. It outranks every other `seo-*` / `blog-*` skill. Its rules are strong defaults, not a cage.
+- **New blog post or blog topic:** same skill, file `references/blog.md` (whole process, topic to finished page). Topic list: `.claude/research/blog-topics.md`. The 63 existing posts are finished: do not rewrite them.
 - **Multi-day tour page:** `.claude/PERFECT-TOUR.md` + `.claude/OWNER-PROFILE.md` section 4 (shared business rules). Layout and build = the blueprint; research, keywords and copy = the skill.
 - **Day trip / experience / activity page:** `.claude/PERFECT-DAY-TRIP.md` (model page `tours/marrakech-agafay-desert-day-trip.html`) + OWNER-PROFILE section 4.
 - **Hub / destination page:** `.claude/PERFECT-HUB.md` (model page `destinations/fes.html`) + OWNER-PROFILE section 4.
@@ -17,12 +18,13 @@
 
 ## Current phase (2026-12-16)
 - [x] Homepage + global design · [x] day-trip, tour and hub blueprints · [x] all existing tours and day trips rebuilt
+- [→] **New blog posts** (owner, 2026-12-28), one per session. The tours with text from before 10 December are set aside: do not propose them.
 - [→] **Content & SEO phase** with the `morocco-seo-content` skill (one page at a time); missing pages (new tours, activities, hubs) are added on the existing layouts.
 - [ ] Layout/design polish on chosen pages · [ ] Reviews rules pass · Keyword Planner data: the owner pastes it on request (cannot be connected) · [ ] [ ] Deploy (301 redirects for the 5 deleted experience pages).
 
 ## How to work (owner rules)
 - Act as an expert in tourism, travel marketing and SEO. Copy follows the traveller's real worries and situation; every downside comes with its solution or a better-fit tour.
-- **Two approvals per page (owner, 2026-12-16):** the brief, then the full page. Not block by block.
+- **Two approvals per page (owner, 2026-12-16):** the brief, then the full page. Not block by block. New blog posts: the owner first picks the topic from a scored list.
 - **Don't change for the sake of changing.** If something already works, say so and argue why. "Optimize" can mean "nothing to change".
 - **No guessing.** Facts come from the site or research; when the owner says "you choose", decide from research and flag it "owner to confirm". Ask only what only the owner knows.
 - Similar pages (e.g. 3-day vs 4-day desert tour) use the same layout but must read differently: show the real difference so the visitor can pick.
