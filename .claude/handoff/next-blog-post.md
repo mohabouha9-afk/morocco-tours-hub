@@ -1,0 +1,16 @@
+# Handoff: next blog post (2026-12-28)
+- Last post DONE and approved: `blog/morocco-solar-eclipse-2027.html`. Committed on main 2026-12-28.
+- Next step: the owner picks from `.claude/research/blog-topics.md`. Recommended: "Is the Sahara desert worth it" (7), then "Marrakech to Fes, train or desert" (7, needs a decision on the old merge-list post). Screening notes: `blog-topic-screening-routes-2026-12-28.md`. No new topic search needed.
+- WhatsApp questions from guests: asked several times, not answered. Best source if the owner gives them.
+- After the pick: stages 3-5, questions (with fallbacks) and brief in one message. It worked five times.
+- Shell for the next page: copy `.claude/tools/tour-build/fes-guide-copy.py` (Travel Tips) or `june-copy.py` (Best Time). Counters on blog.html: 70 in total, When to Go 17, Planning & Practical 13. Paragraphs and FAQ answers 5 phone lines or less (about 190 characters, FAQ 150), tables 4 columns or less. The owner asked for two more photos: plan 3 in the text from the start. Save long scripts as a file, long shell commands fail.
+- Owner rule: a topic comes from real questions, is badly covered by others, and supports a service.
+- Photos: look on the site first. Show an Unsplash page to the owner and wait for the OK before the download.
+- Tools on 2026-12-28: Serper fails (400). Volume tools down. WebSearch, WebFetch and Keyword Tool work. TripAdvisor returns 403: only search summaries. A weather script must run in small pieces.
+- Owner to confirm, June: camp AC included or extra and hours; standard camp open in June; what changes in a heatwave; list of who should avoid the desert.
+- Owner to confirm, private driver: transport sign or plate on our cars; day rate; driver's room and food; one-way fee; unhappy guest.
+- Owner to confirm, hotel or camp: moving guests in bad weather and who pays; hotel shower after the camp; standard camp open in July and August.
+- Owner to confirm, seniors post: camp steps, bed height, walk from the 4x4, night power, a Midelt night, where ill guests are taken, Erfoud hospital open or not.
+- Owner to confirm, Fes guide: badge on our guides and its look; price of a guide alone; how shop stops are prevented; guests' usual mistake.
+- Owner to confirm, eclipse: four tour start dates with cars and rooms; Spanish Mosque view at 08:45; bay side of Tangier; hotel prices that week.
+- All six posts of 2026-12-28 are committed on main. Always leave out `om.json` and `__pycache__`.

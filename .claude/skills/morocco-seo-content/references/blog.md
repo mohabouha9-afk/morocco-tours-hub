@@ -38,6 +38,7 @@ Useful shapes: X or Y, is it worth it, how far, how long, can I, what happens if
 
 **Screen.** Drop a topic when one answer is no:
 - Does no page of ours already answer it? Search titles, h2s and FAQs: `grep -il "<words>" blog/*.html destinations/*.html tours/*.html *.html`, then read the block with `show.py`. If a page half answers it, say which. If the match is on the merge list, tell the owner: that is a decision about the old post, not a new topic.
+- Do real people ask it (forum threads, guests)? Name the threads. Do others answer it badly? Read the best rivals and say what they miss. Does it support a service we sell? (owner, 2026-12-28)
 - Do guides rank for it, not tour listings, shops or news?
 - Can we say at least 3 things only a local agency knows?
 - Does it lead naturally to one of our tours, day trips or hubs?
