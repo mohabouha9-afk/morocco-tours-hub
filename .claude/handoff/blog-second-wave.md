@@ -1,18 +1,30 @@
-# Handoff: blog second wave (2026-12-26)
-**State:** first wave (16 posts) committed. Second wave: tipping, safety, Marrakech, Fes, Chefchaouen, blue city, Essaouira, Casablanca and Rabat posts are finished and APPROVED (2026-12-26), all nine committed and pushed 2026-12-26. Their build scripts (tipping-, safety-, marrakech-things-, fes-things-, chefchaouen-things-, blue-city-, essaouira-things-copy.py) are never re-run.
-**Rabat post** (`blog/best-things-to-do-in-rabat.html`): finished and APPROVED 2026-12-26, committed. Notes: `.claude/research/best-things-rabat-seo-2026-12-26.md`. Script rabat-things-copy.py is never re-run. Photos used: rabat-royal-theatre-hero, rabat-chellah-minaret-fig, rabat-oudaya-gate-arch-fig, rabat-two-towers-fig, rabat-udayas-ocean (banner). **Next step:** the owner picks the next post from "Second wave" in `.claude/research/blog-audit-2026-12-25.md`. Suggested: best-things-to-do-in-tangier (brief first). Re-measure walking times yourself: the research helper had two wrong. **Rabat, owner to confirm:** boat 5 MAD; meals 40-80 MAD on Rue Souika and 150-350 MAD by the river; surf schools open in winter; Salé madrasa open (left out).
-**Casablanca post** (`blog/best-things-to-do-in-casablanca.html`): finished and APPROVED 2026-12-26, committed. Notes: `.claude/research/best-things-casablanca-seo-2026-12-26.md`. Script casablanca-things-copy.py is never re-run (small text fixes were made after). **Casablanca, owner to confirm:** afternoon mosque visit time (official pages disagree); Sacre-Coeur stop inside or outside (50 MAD; tour page says other sites are free); Marche Central Friday hours; remove Rick's 1-5 January closure after 5 Jan 2027 and the Art Deco exhibition after 18 Feb 2027. Photos used: casablanca-hassan-ii-mosque-evening-hero, casablanca-minaret-detail-fig, casablanca-hassan-ii-sunset-1600 (banner).
-**Process that worked:** Sonnet subagent for research, up to 5 easy questions to the owner each with a fallback, brief on one page, full page, one review.
-**Tools 2026-12-26:** Serper 400, Mangools and Search Console key invalid, Keywords Everywhere 0 credits. Use WebSearch and Keyword Tool (phrases only). Official museum hours and fees: fnm.ma/museums/<id> opens with curl.
-**Build:** city posts: copy the pattern of `.claude/tools/tour-build/essaouira-things-copy.py` (takes the Chefchaouen post, swaps article, head, schema, sidebar, banner; also blog.html card and sitemap date). Figures 900x600 WebP. Hero 200 KB or less, nobody else's og:image, a place and not a person. At 375, measure the `m-paras` spans, not the `p`: 5 lines or less, FAQ answers too.
-**Photos just used:** fes-chouara-tannery (hero), fes-blue-gate-fig, fes-bou-inania-minaret-fig, grand-fes-coppersmith-fig, fes-royal-palace-gates (banner), marrakech-spice-shop-hero, marrakech-koutoubia-rooftops-banner, dades-gorge-road-bends-wide, fes-medina-narrow-alley-fig, casablanca-hassan-ii-sunset-1600 (banner), taghazout-beach-cafes-hero, goats-argan-tree-wide, chefchaouen-sunset-panorama (hero), chefchaouen-steps-lane-fig, chefchaouen-decorated-courtyard-fig, akchour-gorge-fig, chefchaouen-city (banner), chefchaouen-blue-walls-hero, chefchaouen-blue-white-houses-fig, grand-chefchaouen-blue (banner), essaouira-ramparts-hero, essaouira-beach-wet-sand-fig, essaouira-skala-port-card, essaouira-sea-walls-dusk (banner).
-**Facts reusable:** guides need a state permit, law 05-12 (private-vs-group research). Ramadan 2027 about 8 Feb to 9 Mar. Permanent GMT since 20 Sep 2026.
-**Merges on hold** until Search Console clicks: do not link merge-list posts.
-**Owner to confirm:**
-- Safety: Australian advice date (page 12 Dec, search 29 Jul 2026); US page (search result only); distance from our Merzouga camps, Ouzina and Taouz to the Algerian border. Then add the Canadian 20 km advice to the 6-day Ouzina and 13-day Tangier FAQs.
-- Marrakech: Majorelle 170 with or without the Berber Museum, 100 MAD palaces, El Badi works.
-- Chefchaouen: price of a doorway photo (blue post "a few dirhams", things-to-do 5-20 MAD); Kasbah closing day; Akchour big fall thin July to October (hub and both day trips say May to October).
-- Fes: madrasa and Nejjarine fees (post 20 MAD, medina tour page 20-30), Nejjarine closing day, Jnan Sbil Monday, Ibn Danan Saturday.
-- Essaouira: port grills open and their price; camel and horse prices; Skala du Port and Bayt Dakira hours; quads on the beach on the day trip page (Law 81-12 seems to ban them).
-**Git:** om.json is stray, never commit.
-**Also waiting:** honeymoon-in-morocco.html owner review. All open items: `.claude/handoff/blog-index.md`.
+# Handoff: blog second wave (updated 2026-12-28)
+**Status:** second wave finished. All posts approved, the last two on 2026-12-28: `blog/morocco-in-december.html` and `blog/christmas-in-morocco.html` (written and checked 2026-12-28, built with `tour-build/december-christmas-copy.py`, never re-run it). **Next step:** commit the 14 posts when the owner says so (leave out `om.json` and `__pycache__`).
+- Owner to confirm (fallbacks used): camp evening on 24 December and extra cost; Tichka closed plan; booking dates; Merzouga for couples and Marrakech for families; packing mistake.
+- Heroes: azrou-cedar-snow-hero, marrakech-covered-souk-lamps-hero. Mass times are the 2026 list: update in December 2027.
+
+**Process that works:** Sonnet subagent for research, up to 5 easy questions to the owner, each with a fallback, brief on one page, whole page, one review.
+
+**Finished and approved, NOT committed (14):** December, Christmas, April, October, Morocco with kids, Tangier, Ouarzazate, Todra Gorge, 8-day itinerary, what to wear, what to pack, get around, travel tips, Sahara things to do. Offer the commit; do it only when the owner says so. `om.json` is stray, never commit it.
+**Committed 2026-12-26:** tipping, safety, Marrakech, Fes, Chefchaouen, blue city, Essaouira, Casablanca, Rabat.
+
+**Build:** copy the pattern of `.claude/tools/tour-build/sahara-things-copy.py` (it takes a finished post as shell and swaps article, head, schema, sidebar, hero, banner, blog.html card, sitemap date). Never re-run a script on a finished page.
+- Check the breadcrumb and the category label by hand after the build: they keep the shell's words.
+- Figures 900x600 WebP, 150 KB or less. Hero 1500x1000, 200 KB or less, a place and not a person, nobody else's og:image.
+- At 375: every paragraph, list item and FAQ answer 5 lines or less (measure the `m-paras` spans). FAQ answers of about 25 words fit.
+- On blog.html, never match `<p` with a loose regex: it also matches `<path`.
+- Before using a local photo as hero, grep every page for its whole name family (`-wide`, `-hero`, `-1600`): minaret sunset and luxury-camp-aerial are already heroes. Few unused local landscapes are left.
+- Photos: search unsplash.com in the built-in browser. Open the photo page to check the place and the free licence.
+
+**Tools 2026-12-28:** Serper 400, Mangools and Search Console key invalid, Keywords Everywhere 0 credits. Use WebSearch and Keyword Tool (phrases only). No baseline and no volumes.
+
+**Facts reusable:** Ramadan 2027 about 8 Feb to 9 Mar. Permanent GMT since 20 Sep 2026. Guides need a state permit (law 05-12).
+**Merges on hold** until Search Console clicks: do not link merge-list posts (`.claude/research/blog-audit-2026-12-25.md`).
+
+**Read only if needed**
+- Photos already used, owner-to-confirm items and details per post: `.claude/research/blog-second-wave-history-2026-12-28.md` (long, grep it), and each post's `.claude/research/*-seo-*.md`.
+- October, owner to confirm (five questions): `.claude/research/morocco-in-october-seo-2026-12-28.md`.
+- April, owner to confirm (best week, wind at camel time, snow at Imlil, roses stop, booking weeks): `.claude/research/morocco-in-april-seo-2026-12-28.md`.
+- Sahara post, owner to confirm: `.claude/research/things-to-do-sahara-seo-2026-12-28.md`.
+- Morocco with kids, owner-to-confirm items: `.claude/research/morocco-with-kids-seo-2026-12-28.md`. The 6-day family tour page has one uncommitted line change (car sickness).
+- All open items: `.claude/handoff/blog-index.md`. Also waiting: Dubai number plate in `merzouga-transfer-4x4-dunes.jpg` (replace after owner OK).

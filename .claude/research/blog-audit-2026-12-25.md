@@ -30,20 +30,20 @@ Start: ultimate-7-day-morocco-itinerary (post 9 of the first wave), step 1 (brie
 - best-things-to-do-in-essaouira (approved 2026-12-26)
 - best-things-to-do-in-casablanca (approved 2026-12-26)
 - best-things-to-do-in-rabat (approved 2026-12-26)
-- best-things-to-do-in-tangier
-- best-things-to-do-in-ouarzazate
-- best-things-to-do-in-todra-gorge
-- morocco-8-day-itinerary
+- best-things-to-do-in-tangier (approved 2026-12-27)
+- best-things-to-do-in-ouarzazate (approved 2026-12-27)
+- best-things-to-do-in-todra-gorge (approved 2026-12-27)
+- morocco-8-day-itinerary (approved 2026-12-27)
 - is-morocco-safe-for-tourists (approved 2026-12-26)
-- what-to-wear-in-morocco
-- what-to-pack-for-morocco
-- how-to-get-around-morocco
-- morocco-travel-tips-first-time-visitors
+- what-to-wear-in-morocco (approved 2026-12-27)
+- what-to-pack-for-morocco (approved 2026-12-27)
+- how-to-get-around-morocco (approved 2026-12-28)
+- morocco-travel-tips-first-time-visitors (approved 2026-12-28)
 - tipping-in-morocco
-- things-to-do-sahara-desert-morocco
+- things-to-do-sahara-desert-morocco (approved 2026-12-28)
 - morocco-travel-guide-families
-- morocco-in-october
-- morocco-in-april
+- morocco-in-october (approved 2026-12-28)
+- morocco-in-april (approved 2026-12-28)
 - morocco-in-december
 - christmas-in-morocco
 - chefchaouen-why-the-city-is-blue (approved 2026-12-26)

@@ -1,0 +1,18 @@
+## Summary
+- Page: blog/morocco-8-day-itinerary.html (rewrite, same URL). STATUS 2026-12-27: brief approved, page written and approved by the owner. Owner chose the 5 fallbacks.
+- Main keyword: **morocco 8 day itinerary**. Related: 8 days in Morocco; Morocco in 8 days; 8 days in morocco itinerary (590 a month, global, Keyword Tool); best 8 day Morocco itinerary; is 8 days enough for Morocco.
+- Angle: ONE plan where both flights fit inside the 8 days (7 nights): Casablanca, Rabat, Fes x2, desert camp, Dades, Ait Ben Haddou, Marrakech = our 8-day imperial tour, EUR 1,065, 25 h driving (1.5 / 4 / 0 / 8 / 5 / 3 / 3.5 / 0). Then swaps.
+- Fallback answers used: friend's route = Casablanca to Marrakech; afternoon landing = sleep in Rabat, skip the mosque; Chefchaouen only if another stop goes; two dune nights = drop Rabat; no guest story.
+- Title: Morocco 8-Day Itinerary: Cities and Sahara in 7 Nights
+- Meta: An 8-day Morocco itinerary from Casablanca to Marrakech, with Fes and a night in the Sahara. See the hours per day, the costs and what to swap.
+- h1: Morocco 8-Day Itinerary: Casablanca to Marrakech with the Sahara
+- h2s: Our 8 Days in Morocco, Day by Day (table) / When to Land and When to Fly Home / How to Add Chefchaouen or a Second Desert Night / Is 8 Days Enough for Morocco? / 8 Days in Morocco If You Land in Marrakech or Tangier / What 8 Days in Morocco Cost / 8 Days in Morocco FAQ
+- Swap A Chefchaouen: Rabat, Chefchaouen, Fes x2, camp, Dades, Marrakech; loses only the Ait Ben Haddou night (Meknes stays); about 29.5 h.
+- Swap B second dune night: Fes x2, camp, Merzouga hotel, Dades, Ait Ben Haddou, Marrakech; loses the Rabat night, Meknes and Volubilis; Casablanca to Fes 4 h (4-day Casablanca tour); 23.5 h.
+- Both swaps are changes to the tour, price on request.
+- Other starts: Marrakech to Casablanca 32.75 h, day 1 leaves 08:00 (land the day before); Tangier to Marrakech 26.5 h, two dune nights and Chefchaouen.
+- Costs: tour 1,065 + 8 lunches 80-120 + tickets about 430-440 MAD (EUR 40) = about EUR 1,185-1,225, before flights, last dinner and tips.
+- Weekday: start Sunday (Fes Tuesday, Rissani market Thursday); avoid Wednesday (Fes on Friday).
+- Hassan II Mosque afternoon time: official pages disagree, already open. The post gives morning visits only.
+- Verdict: winnable (rough, no Mangools or Serper). No baseline.
+- Do not link merge-list posts. Links in needed from the 7-day, 10-day and first-time posts.

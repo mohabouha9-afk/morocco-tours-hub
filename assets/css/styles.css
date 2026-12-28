@@ -4020,3 +4020,32 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 /* two-week post: day-by-day table with a narrow day column */
 .sdh-table.wk-table.wk-days thead th:first-child { width: 12%; }
 @media (max-width: 640px) { .sdh-table.wk-table.wk-days th, .sdh-table.wk-table.wk-days td { padding: 8px 4px 8px 6px; font-size: .74rem; } .sdh-table.wk-table.wk-days thead th { font-size: .68rem; letter-spacing: 0; text-transform: none; } .sdh-table.wk-table.wk-days thead th:first-child { width: 10%; } }
+
+/* ===== Blog page: "Where to start", five planning questions in order (text list, no cards) ===== */
+.bstart { background: var(--cream); }
+.site2 main > .page-hero + .bstart { padding: 48px 0 40px; }
+.bstart .hrev__head { text-align: left; }
+.bstart .hrev__head h2::after { margin-left: 0; }
+.bstart__lead { margin: 18px 0 0; max-width: 78ch; font-size: .95rem; line-height: 1.8; color: var(--ink); }
+.bstart__lead a { color: var(--gold-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.bstart__lead a:hover { color: var(--navy); }
+.bstart__list { list-style: none; counter-reset: bstart; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0 28px; }
+.bstart__list li { counter-increment: bstart; position: relative; padding-top: 14px; border-top: 1px solid var(--line); }
+.bstart__list h3 { margin: 0; font-family: var(--sans); font-size: .98rem; font-weight: 600; line-height: 1.4; }
+.bstart__list h3::before { content: counter(bstart) ". "; color: var(--gold-deep); }
+.bstart__list h3 a { color: var(--navy); }
+.bstart__list h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 6px; }
+.bstart__list h3 a:hover { color: var(--gold-deep); text-decoration: underline; text-underline-offset: 3px; }
+.bstart__list h3 a:focus-visible { outline: none; }
+.bstart__list h3 a:focus-visible::after { outline: 2px solid var(--gold); outline-offset: 2px; }
+.bstart__list h3 a:active { color: var(--navy-deep); }
+.bstart__list p { margin: 6px 0 0; font-size: .88rem; line-height: 1.65; color: var(--muted); }
+@media (max-width: 1024px) {
+  .bstart__list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 28px; }
+}
+@media (max-width: 640px) {
+  .site2 main > .page-hero + .bstart { padding: 36px 0 28px; }
+  .bstart__lead { font-size: .9rem; }
+  .bstart__list { grid-template-columns: 1fr; gap: 14px; }
+  .bstart__list li { padding-top: 12px; }
+}
