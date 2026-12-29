@@ -1,12 +1,13 @@
-# Handoff: next blog post (2026-12-28)
-- Last post DONE and approved: `blog/morocco-solar-eclipse-2027.html`. Committed on main 2026-12-28.
-- Next step: the owner picks from `.claude/research/blog-topics.md`. Recommended: "Is the Sahara desert worth it" (7), then "Marrakech to Fes, train or desert" (7, needs a decision on the old merge-list post). Screening notes: `blog-topic-screening-routes-2026-12-28.md`. No new topic search needed.
+# Handoff: next blog post (2026-12-29)
+- Last post DONE and approved: `blog/is-the-sahara-desert-worth-it.html` (2026-12-29). Committed on main 2026-12-29.
+- Next step: "Marrakech to Fes, train or desert" (7). Before the brief, the owner decides what happens to `blog/morocco-itinerary-marrakech-to-fes.html` (merge list). All other topics score 6 or less: `.claude/research/blog-topics.md`. Screening notes: `blog-topic-screening-routes-2026-12-28.md`.
 - WhatsApp questions from guests: asked several times, not answered. Best source if the owner gives them.
 - After the pick: stages 3-5, questions (with fallbacks) and brief in one message. It worked five times.
-- Shell for the next page: copy `.claude/tools/tour-build/fes-guide-copy.py` (Travel Tips) or `june-copy.py` (Best Time). Counters on blog.html: 70 in total, When to Go 17, Planning & Practical 13. Paragraphs and FAQ answers 5 phone lines or less (about 190 characters, FAQ 150), tables 4 columns or less. The owner asked for two more photos: plan 3 in the text from the start. Save long scripts as a file, long shell commands fail.
+- Shell for the next page: copy `.claude/tools/tour-build/sahara-worth-it-copy.py` (Desert) or `fes-guide-copy.py` (Travel Tips) or `june-copy.py` (Best Time). Counters on blog.html: 71 in total, Sahara 12, When to Go 17, Planning & Practical 13. Paragraphs and FAQ answers 5 phone lines or less (about 190 characters, FAQ 150), tables 4 columns or less. The owner asked for two more photos: plan 3 in the text from the start. Save long scripts as a file, long shell commands fail.
 - Owner rule: a topic comes from real questions, is badly covered by others, and supports a service.
 - Photos: look on the site first. Show an Unsplash page to the owner and wait for the OK before the download.
 - Tools on 2026-12-28: Serper fails (400). Volume tools down. WebSearch, WebFetch and Keyword Tool work. TripAdvisor returns 403: only search summaries. A weather script must run in small pieces.
+- Owner to confirm, Sahara worth it: when we advise against the desert; usual arrival time in Merzouga on the 3-day tour; what we offer if wind or rain stops the camel ride; Ryanair Marrakech-Errachidia days.
 - Owner to confirm, June: camp AC included or extra and hours; standard camp open in June; what changes in a heatwave; list of who should avoid the desert.
 - Owner to confirm, private driver: transport sign or plate on our cars; day rate; driver's room and food; one-way fee; unhappy guest.
 - Owner to confirm, hotel or camp: moving guests in bad weather and who pays; hotel shower after the camp; standard camp open in July and August.

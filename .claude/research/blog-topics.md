@@ -8,7 +8,7 @@ Ask the owner which questions guests send most on WhatsApp (not answered yet).
 ## Scored topics (0-2 each: demand, win, close to booking, our knowledge, season)
 | Search phrase | Why people ask | D/W/B/K/S | Total | Helps | Nearest page of ours |
 |---|---|---|---|---|---|
-| Is the Sahara desert worth it (by days you have) | long road in a short holiday, fear of regret | 2/1/1/2/1 | 7 | 2, 3 and 4-day desert tours, Agafay, Zagora | FAQ in morocco-desert-tours-complete-guide.html |
+| (DONE, approved 2026-12-29) Is the Sahara desert worth it (by days you have) | long road in a short holiday, fear of regret | 2/1/1/2/1 | 7 | 2, 3 and 4-day desert tours, Agafay, Zagora | FAQ in morocco-desert-tours-complete-guide.html |
 | Marrakech to Fes: train or desert route | 7 hours by train, or 3-4 days through the Sahara | 2/1/2/1/1 | 7 | Marrakech to Fes desert tours, 3, 4 and 5 days | morocco-itinerary-marrakech-to-fes.html (merge list) |
 | Getting sick in Morocco, on a desert tour | is it common, what happens if I am ill on the road | 2/1/0/2/1 | 6 | all private tours | tap water post, short lines in first-time and families posts |
 | Essaouira or Agadir | medina and wind, or a calm beach | 2/1/1/1/1 | 6 | 7-day coastal, 4-day Essaouira and Agadir | FAQs on both hub pages and the coastal tour |
