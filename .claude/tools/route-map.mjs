@@ -19,6 +19,30 @@ const ROUTES = path.join(DIR, 'routes');
 const M = [-8.0089, 31.6295];
 const PICKUP = { at: M, icon: 'hotel', name: 'Marrakech', note: 'Pick-up at your hotel', start: true, side: 'right' };
 const TRIPS = {
+  'chef-sahara': {
+    title: 'Route map: one week from Tangier to Chefchaouen, Fes, the Merzouga dunes and Marrakech',
+    legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'About 26.5 h by car in 7 days', textM: '26.5 h' }, pad: [80, 60, 80, 60], padM: [50, 50, 50, 50],
+    legs: [{ kind: 'car', road: 'tangier-chaouen' }, { kind: 'car', road: 'chefchaouen-day' }, { kind: 'car', road: 'fm4-d1' }, { kind: 'car', road: 'fm4-d2' }, { kind: 'car', road: 'fm4-d3' }],
+    stops: [
+      { at: [-5.813, 35.7855], icon: 'port', name: 'Tangier', note: 'Day 1', start: true, side: 'left', sideM: 'left' },
+      { at: [-5.2684, 35.1688], icon: 'view', name: 'Chefchaouen', note: '1 night', side: 'right', sideM: 'left' },
+      { at: [-5.0003, 34.0331], icon: 'arch', name: 'Fes', note: '2 nights', side: 'right', sideM: 'left' },
+      { at: [-4.01269, 31.07816], icon: 'camel', name: 'Merzouga', note: '2 nights', side: 'bottom', sideM: 'bottom' },
+      { at: [-8.0089, 31.6295], icon: 'minaret', name: 'Marrakech', note: 'Day 7', start: true, side: 'bottom', sideM: 'top' },
+    ],
+  },
+  'fly-in': {
+    title: 'Route map: land in Casablanca, travel by Rabat, Fes and the Merzouga desert, and fly home from Marrakech. The dashed line is the extra road back to Casablanca',
+    legend: [['car', 'One-way trip'], ['air', 'Extra road back']], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'About 3 h back', textM: '3 h' }, pad: [90, 60, 80, 50], padM: [55, 50, 45, 45],
+    legs: [{ kind: 'back', road: 'casa-mk' }, { kind: 'car', road: 'casa-rabat' }, { kind: 'car', road: 'rabat-meknes-fes' }, { kind: 'car', road: 'fm4-d1' }, { kind: 'car', road: 'fm4-d2' }, { kind: 'car', road: 'fm4-d3' }],
+    stops: [
+      { at: [-7.61988, 33.60724], icon: 'plane', name: 'Casablanca', note: 'Land here', start: true, side: 'left', sideM: 'bottom' },
+      { at: [-6.83604, 34.01689], icon: 'ruins', name: 'Rabat', side: 'top', sideM: 'left' },
+      { at: [-5.0003, 34.0331], icon: 'arch', name: 'Fes', side: 'right', sideM: 'right' },
+      { at: [-4.01269, 31.07816], icon: 'camel', name: 'Merzouga', note: 'Sahara dunes', side: 'bottom', sideM: 'bottom' },
+      { at: [-7.98898, 31.62903], icon: 'plane', name: 'Marrakech', note: 'Fly home from here', start: true, side: 'bottom', sideM: 'top' },
+    ],
+  },
   'marrakech-hub': {
     title: 'Route map: arriving in Marrakech by plane, from Casablanca, from Fes through the Merzouga desert, or from Essaouira and Agadir on the coast',
     legend: [], tall: true, compassM: 'topright', chip: { at: 0.5, text: 'About 3 h from Casablanca', textM: '3 h' }, pad: [90, 60, 110, 40], padM: [55, 45, 45, 45],

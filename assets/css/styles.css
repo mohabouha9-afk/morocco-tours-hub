@@ -1324,6 +1324,7 @@ p { margin: 0 0 1em; }
 .note-callout svg { width: 24px; height: 24px; color: var(--gold-deep); flex: none; margin-top: 2px; }
 .note-callout b { display: block; color: var(--navy); margin-bottom: 4px; }
 .note-callout p { margin: 0; font-size: .92rem; color: var(--ink); line-height: 1.65; }
+.article .note-callout + .article__fig { margin-top: 24px; }
 
 /* three info cards */
 .info-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -4007,6 +4008,7 @@ html body main .section.mk-tours { scroll-margin-top: 140px; }
 .article__fig { margin: 4px 0 26px; }
 .article__fig img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; }
 .article .dt-acc-wrap { margin: 0 0 20px; }
+.article .rmap { margin: 6px 0 24px; }
 .article .dt-acc__note { margin: -10px 0 18px; font-size: .84rem; line-height: 1.5; color: var(--muted); }
 .article__fig + .article__h3 { margin-top: 0; }
 @media (max-width: 600px) { .sdh-table.mz-todo th, .sdh-table.mz-todo td { padding: 9px 6px; font-size: .74rem; } .sdh-table.mz-todo thead th:first-child { width: 31%; } }

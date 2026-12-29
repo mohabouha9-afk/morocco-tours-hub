@@ -2,12 +2,27 @@
 
 ## Summary
 Updated 2026-12-28. Stages 1-2 of `.claude/skills/morocco-seo-content/references/blog.md` are done. Morocco in May is done (approved 2026-12-28). Second round of research the same day: Morocco for seniors added and leads with 8. Owner rule (2026-12-28): a topic must come from people's real questions, be badly covered by others, and support a service we sell. Sahara desert tour for seniors is done. Merzouga hotel or camp is done. Private driver in Morocco is done. Third screening the same day: Morocco in June is done. Fes medina, guide or no guide is done (approved 2026-12-28). Fourth round the same day (new topic search): Morocco solar eclipse 2027 is done (approved 2026-12-28). Next in the table: Is the Sahara worth it (7), then Marrakech to Fes, train or desert (7). Driving in Morocco fell to 6 after screening.
+**Fifth round, 2026-12-29:** three new topics lead: Casablanca to the Sahara (8, done), fly into Casablanca or Marrakech (7), paying a desert tour deposit (7). Fly into Casablanca or Marrakech is done (approved 2026-12-29). Next in line: paying a desert tour deposit (7), needs an owner decision first.
+**Sixth round, 2026-12-29:** Sahara desert or Chefchaouen, or both leads with 8. Easter 2027 scores 7. Sahara or Chefchaouen is done (approved 2026-12-29). Next in line: Morocco at Easter 2027 (7, needs to be online soon), then the deposit post (7, owner decision first). Notes in `sahara-or-chefchaouen-seo-2026-12-29.md`.
+**Seventh round, 2026-12-29:** Easter 2027 rechecked, stays 7 and is recommended. New: a woman alone on a private desert tour (7). Easter 2027 is done (approved 2026-12-29). Next in line: woman alone on a private desert tour (7, find two more threads first), then the deposit post (7, owner decision first).
+**Eighth round, 2026-12-29:** Book a desert tour in advance or on arrival scored 8 and is done, approved 2026-12-29 (`book-desert-tour-in-advance-seo-2026-12-29.md`). Ourika or Ouzoud rejected.
+**Ninth round, 2026-12-29:** Flight after a desert tour scored 8 (D1 W2 B2 K2 S1), brief shown to the owner, waiting for the OK. Only 1 exact forum thread + 1 near, no dedicated rival. Notes: `flights-and-desert-tour-seo-2026-12-29.md`.
 Basis: page one and forum threads from WebSearch (titles and summaries, US results; no page read in full), overlap checked on our pages, phrases from Keyword Tool. Win scores are "rough" (no Mangools). Reddit not checked: blocked for our search tool. Rivals (tourtomorocco, moroccofabuloustravel): one search on both sites found no post on these topics, only tours and itineraries; not a full check.
 Ask the owner which questions guests send most on WhatsApp (not answered yet).
 
 ## Scored topics (0-2 each: demand, win, close to booking, our knowledge, season)
 | Search phrase | Why people ask | D/W/B/K/S | Total | Helps | Nearest page of ours |
 |---|---|---|---|---|---|
+| (DONE, approved 2026-12-29) Book a Morocco desert tour in advance or on arrival | fear of overpaying online, or of finding nothing | 2/1/2/2/1 | 8 | all desert tours, shared and private | two FAQs in morocco-desert-tours-complete-guide.html, one on contact.html |
+| (DONE, approved 2026-12-29) Casablanca to the Sahara desert (how to get there, by days you have) | they land in Casablanca, the desert looks close on the map | 2/1/2/2/1 | 8 | 4-day Casablanca to Merzouga, 6 and 7-day Casablanca tours, 3-day Errachidia | FAQ lines on the 4-day tour and morocco-tours-from-casablanca.html; no post |
+| (DONE, approved 2026-12-29) Fly into Casablanca or Marrakech | flights are booked before the tour, fear of backtracking | 2/1/2/1/1 | 7 | tours from Casablanca and Marrakech, one-way tours | one FAQ on the 12-day Marrakech to Casablanca tour, one on the 8-day tour |
+| Paying a desert tour deposit: safe or scam | asked to send money to a company they do not know | 2/1/2/1/1 | 7 | all private desert tours | "Paying the Deposit Safely" in morocco-desert-tours-complete-guide.html half answers it |
+| (DONE, approved 2026-12-29) Sahara desert or Chefchaouen, or both (by days you have) | one week, both look essential, they lie at opposite ends | 2/1/2/2/1 | 8 | tours that do both, Fes to Chefchaouen day trip, 3 and 4-day desert tours | Chefchaouen hub has "Is Chefchaouen Worth Visiting?", it does not compare |
+| (DONE, approved 2026-12-29) Morocco at Easter 2027 | school holidays, crowds, is Ramadan over | 1/1/2/1/2 | 7 | desert tours, family trips | "Which Week of April 2027" in morocco-in-april.html, part of the answer |
+| Woman alone on a private desert tour (driver, camp, night) | uneasy about being alone with a driver and in a camp | 1/1/2/2/1 | 7 | private desert tours | solo travellers post and is-morocco-safe have sections on women alone, not on the driver and camp question |
+| Marrakech to Chefchaouen, how to get there | no train, very long day | 2/0/2/1/1 | 6 | Marrakech to Tangier and Casablanca tours | "How to Get to Chefchaouen" on the hub |
+| Fes to Merzouga, how to get there | bus, car or tour, where to stop | 1/1/2/1/1 | 6 | Fes desert tours | FAQs on the Fes tours. No forum thread found yet |
+| Can a beginner climb Toubkal | fitness, snow in March and April, guide rule | 2/0/1/1/2 | 6 | toubkal-2-day-trek-from-marrakech.html | the trek FAQ answers most of it; page one is trekking specialists |
 | (DONE, approved 2026-12-29) Is the Sahara desert worth it (by days you have) | long road in a short holiday, fear of regret | 2/1/1/2/1 | 7 | 2, 3 and 4-day desert tours, Agafay, Zagora | FAQ in morocco-desert-tours-complete-guide.html |
 | Marrakech to Fes: train or desert route | 7 hours by train, or 3-4 days through the Sahara | 2/1/2/1/1 | 7 | Marrakech to Fes desert tours, 3, 4 and 5 days | morocco-itinerary-marrakech-to-fes.html (merge list) |
 | Getting sick in Morocco, on a desert tour | is it common, what happens if I am ill on the road | 2/1/0/2/1 | 6 | all private tours | tap water post, short lines in first-time and families posts |
@@ -18,6 +33,24 @@ Ask the owner which questions guests send most on WhatsApp (not answered yet).
 | Moroccan hammam, first time | clothes, men and women, couples | 2/1/1/1/1 | 6 | marrakech-hammam-experience.html | FAQs on that page and in the clothing post |
 | Marrakech or Casablanca | which city for a short trip | 2/1/1/1/1 | 6 | tours from Casablanca | FAQs only. Volume 1,600 (Keyword Tool, worldwide, monthly) |
 | Marrakech or Agadir | culture or beach | 1/1/1/1/1 | 5 | 6-day Agadir tour | one FAQ. Page one: many big holiday sellers |
+
+### Seventh round (2026-12-29): notes
+WebSearch (US) summaries only, no page read in full. Serper still error 400. Keyword Tool gave phrases, no volumes.
+- **Easter 2027:** phrases: morocco at easter, morocco easter weather, morocco easter 2027, is morocco hot at easter, is easter a good time to visit morocco, is easter a public holiday in morocco. No recent forum thread found (Fodor's 823607 is from 2010). Page one: small agencies, mostly tour offers (private-tours-marrakech.com, morocco-excursion.com, seekerstravelmorocco.com, moroccomytours.com). They disagree on the 2026 Ramadan dates. Our April post gives only the Easter date.
+- **Woman alone on a private desert tour:** Fodor's 1734906 (March 2026). One thread only: find two more in stage 3 or drop it. Rival: simply-morocco.com.
+- **Rejected:** is the Sahara in Morocco safe (is-morocco-safe-for-tourists.html and sleeping-in-a-sahara-desert-camp.html have sections); vegetarian on a desert tour (one thread, easy answer); phone signal in the camp (first-time and camp posts answer it).
+
+### Sixth round (2026-12-29): notes
+WebSearch (US), threads seen as search summaries only. Rivals not read in full. Keyword Tool gave one volume.
+- **Sahara or Chefchaouen:** TripAdvisor k12978877 (include Sahara or not), k12015594 (Chefchaouen yes or no), k14968923, k12928993, k11247792 (worth it), k13919969 (itinerary), TourRadar 49567, a Rick Steves thread. Forum view: 7 days for both is tight. The hub keeps "is chefchaouen worth visiting": the post must aim at the choice between the two. Results seen: tour listings and itinerary pages; trip.com touches the choice.
+- **Easter 2027:** 28 March 2027. Phrases: morocco easter 2027, is morocco hot at easter. Threads found are old (about 2008 to 2013). Two agencies already have a 2027 page (moroccoexperiencetours.com, imaginemorocco.com). Ramadan end: recheck in stage 3.
+- **Marrakech to Chefchaouen:** 1,300 a month (Keyword Tool, worldwide). About ten agency and transport guides already answer it.
+
+### Fifth round (2026-12-29): notes
+Page one = WebSearch (US), not the real Google order. Threads seen as search summaries only. Serper still error 400. Keyword Tool gave phrases, no volumes.
+- **Casablanca to the Sahara:** TripAdvisor k14494455 (car or fly), k11729644 (in and out of Casablanca), k7025096, k7627253, k14663410 (5 days), k11009666 (7 days, can I include Sahara). Phrases: how to get to sahara desert from casablanca, how far is the sahara desert from casablanca, flights from casablanca to sahara desert. Page one is mostly tour listings. Rivals read: kimkim (2019, routes only), Sinai Taxi (March 2026, transport only, sells transfers), Sun-Trails (sales page). None gives a verdict by total days or compares going by Fes with going by Marrakech. Differs from morocco-itinerary-from-casablanca.html (merge list): that one is a whole-trip itinerary. Our pages say 770 km by Fes over two days; rivals say 621 to 662 km and 8 to 9 h direct: recheck in stage 3. Also recheck the Royal Air Maroc flight to Errachidia.
+- **Fly into Casablanca or Marrakech:** k11954519, k15243080, k15522034, k14480630, k7800473, FlyerTalk 2004258. Phrases: is it better to fly into casablanca or marrakech, is it cheaper to fly to casablanca or marrakech. Page one seen: airline pages, no direct answer. Rivals not read. Different search from "Marrakech or Casablanca" (which city to visit).
+- **Deposit:** k15247378, k14634379, k11219584, k10823074, k14178079, k13935669. Problem: forum users advise card or PayPal, and we take the deposit by bank transfer. Needs an owner decision before writing. Rivals not read.
 
 ### Fourth round (2026-12-28): notes
 Evidence: `morocco-eclipse-2027-screening-2026-12-28.md`, `blog-topic-screening-routes-2026-12-28.md`, `sick-in-morocco-screening-2026-12-28.md`. Page one = WebSearch (US), not the real Google order. Forum threads mostly seen as search summaries.
@@ -96,8 +129,26 @@ Serper error 400, Keywords Everywhere 0 credits, Mangools invalid API key. Keywo
 - How many nights in Merzouga: section with that title in 3-days-vs-4-days-marrakech-to-merzouga.html, one more in merzouga-hotel-or-camp.html.
 - Car sickness on the road to the desert: FAQs on four pages answer it, one French thread found. Too small alone.
 - Snakes and scorpions in the desert: FAQ in things-to-do-sahara answers it. Too small alone.
+- Dades or Todra gorge, where to sleep (2026-12-29): one Fodor's thread found, not three. Both places have their own post.
+- Chefchaouen, day trip from Fes or a night (2026-12-29): no forum thread found, several blogs cover it, our pages answer it in FAQs.
+
+- Stargazing and moon phase in Merzouga (2026-12-29): one forum thread found; merzouga-stargazing-night.html owns it.
+- Sandstorms in Merzouga (2026-12-29): section in best-time-to-visit-sahara-desert.html answers it.
+
+- Is Chefchaouen worth visiting (2026-12-29): `destinations/chefchaouen.html` owns it with a section of that name.
+- Morocco when pregnant (2026-12-29): two old threads, medical advice, no clear service of ours.
+- Morocco with teenagers (2026-12-29): one forum thread found, family tour sellers hold page one.
+- Ourika Valley or Ouzoud, and Imlil (2026-12-29): real demand (7+ threads), but 8 dedicated rival articles and 8 more on Imlil or Ourika. Notes kept in `ourika-or-ouzoud-research-2026-12-29.md`.
+- Adding Morocco to a Spain trip, how many days (2026-12-29): real demand (15+ threads), but about 10 agency articles answer it directly.
+- Start in Marrakech or Fes, desert tour direction (2026-12-29): five direct comparison pages; our first-time itinerary post has a short answer.
+- Merzouga to Chefchaouen (2026-12-29): sahara-desert-or-chefchaouen.html covers the road; one Fodor's thread.
 
 ## Done
+- Book a desert tour in advance or on arrival: `blog/book-morocco-desert-tour-in-advance.html`, approved by the owner 2026-12-29 (scored 8). Once a year: recheck 2027 dates, prices (305, 340, 280, 70) and the online range of shared tours (95 to 215).
+- Morocco at Easter 2027: `blog/morocco-at-easter.html`, approved by the owner 2026-12-29 (scored 7). Before deploy: recheck Ireland and Spain school dates and the mass times. Update every year after Easter: dates, school breaks, moon, sun, Marathon des Sables.
+- Sahara desert or Chefchaouen: `blog/sahara-desert-or-chefchaouen.html`, approved by the owner 2026-12-29 (scored 8). Recheck the "From" prices if a tour price changes.
+- Casablanca to the Sahara desert: `blog/casablanca-to-sahara-desert.html`, approved by the owner 2026-12-29 (scored 8). Before deploy: recheck the Royal Air Maroc flight to Errachidia, bus fares and the Rabat train time.
+- Marrakech to Fes, train or desert: `blog/marrakech-to-fes-train-or-desert.html`, approved by the owner 2026-12-29 (scored 7). Before deploy: recheck ONCF fare and last train; 301 from morocco-itinerary-marrakech-to-fes.html.
 - Morocco solar eclipse 2027: `blog/morocco-solar-eclipse-2027.html`, approved by the owner 2026-12-28 (scored 8). Recheck in spring 2027: official viewing or traffic plan, ferry and train times. After 2 August 2027: decide what to do with the page.
 - Morocco in May: `blog/morocco-in-may.html`, approved by the owner 2026-12-28 (scored 9). Recheck rose festival and Eid dates in April 2027.
 - Sahara desert tour for seniors: `blog/sahara-desert-tour-for-seniors.html`, approved by the owner 2026-12-28. Recheck Errachidia flight times each season.

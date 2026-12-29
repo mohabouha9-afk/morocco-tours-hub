@@ -101,7 +101,7 @@ Owner to confirm
 1. h1 with the phrase or the question. Dates, "Morocco Tours Hub team" as author unless the owner gives a real person.
 2. Introduction, 40-100 words: the answer in the first 2-4 lines, then one detail from our own work on this subject, different in every post. Not "We are a local agency and we...".
 3. h2s from real questions or search phrases, in the order the reader needs them. The first lines under each h2 answer it. Then the reason, the number, and what to do. h3 only on long sections.
-4. A table where the reader compares or chooses. A photo where it shows something the text describes.
+4. A table where the reader compares or chooses. A photo where it shows something the text describes. A side suggestion ("Sore back? Read this post first") goes in a small `note-callout` card with a short bold title, not in a plain paragraph (owner, 2026-12-29). About 2-4 cards per post, never two in a row.
 5. FAQ: 4-5 questions the body does not answer, about 25 words each. Heading contains "FAQ". Good source: read the draft as a stranger and note what is still unclear.
 6. Closing banner with one call to action. No "Final Thoughts".
 
