@@ -6,7 +6,13 @@ Updated 2026-12-28. Stages 1-2 of `.claude/skills/morocco-seo-content/references
 **Sixth round, 2026-12-29:** Sahara desert or Chefchaouen, or both leads with 8. Easter 2027 scores 7. Sahara or Chefchaouen is done (approved 2026-12-29). Next in line: Morocco at Easter 2027 (7, needs to be online soon), then the deposit post (7, owner decision first). Notes in `sahara-or-chefchaouen-seo-2026-12-29.md`.
 **Seventh round, 2026-12-29:** Easter 2027 rechecked, stays 7 and is recommended. New: a woman alone on a private desert tour (7). Easter 2027 is done (approved 2026-12-29). Next in line: woman alone on a private desert tour (7, find two more threads first), then the deposit post (7, owner decision first).
 **Eighth round, 2026-12-29:** Book a desert tour in advance or on arrival scored 8 and is done, approved 2026-12-29 (`book-desert-tour-in-advance-seo-2026-12-29.md`). Ourika or Ouzoud rejected.
-**Ninth round, 2026-12-29:** Flight after a desert tour scored 8 (D1 W2 B2 K2 S1), brief shown to the owner, waiting for the OK. Only 1 exact forum thread + 1 near, no dedicated rival. Notes: `flights-and-desert-tour-seo-2026-12-29.md`.
+**Ninth round, 2026-12-29:** Flight after a desert tour scored 8 (D1 W2 B2 K2 S1), done, approved 2026-12-31. Next: a new topic search. Only 1 exact forum thread + 1 near, no dedicated rival. Notes: `flights-and-desert-tour-seo-2026-12-29.md`.
+**Tenth round, 2026-12-31:** Fes to Merzouga, where to stop and where to sleep on the way, rises from 6 to 8 and is done (approved 2026-12-31). Next: a new topic search; the rest score 7 or less. Notes under "Tenth round".
+**Eleventh round, 2026-12-31:** Agadir to the Sahara desert scored 9 (D2 W2 B2 K2 S1), done, approved 2026-12-31. Next: a new topic search; the rest score 7 or less. Notes: `agadir-to-sahara-desert-seo-2026-12-31.md`.
+**Twelfth round, 2026-12-31:** Tangier to the Sahara desert scored 8 (D2 W1 B2 K2 S1), done, approved 2026-12-31. Next: a new topic search; the rest score 7 or less. Notes: `tangier-to-sahara-desert-seo-2026-12-31.md`. Essaouira to the Sahara: phrases exist, no forum thread found.
+**Thirteenth round, 2026-12-31:** Tizi n'Tichka pass closed by snow scored 8 (D2 W1 B1 K2 S2), done, approved 2026-12-31. Next: a new topic search. Notes: `tizi-n-tichka-pass-closed-seo-2026-12-31.md`. Woman alone on a private desert tour: a second and third thread found (Reddit 1dsgh8r, Fodor's 463900), stays 7. Essaouira or the Sahara: Fodor's 420889 and 1663604, not fully screened.
+**Fourteenth round, 2026-12-31:** Rabat to the Sahara desert scored 8 (D1 W2 B2 K2 S1), done, approved 2026-12-31. Next: a new topic search. Notes: `rabat-to-sahara-desert-seo-2026-12-31.md`. Rejected the same day: Erg Chebbi or Erg Chigaga (5+ comparison articles, our Zagora hub answers it), luggage on a desert tour (our FAQs answer it), 2 days to Merzouga (FAQs answer it), Essaouira or the Sahara (old threads, several articles on doing both).
+**Fifteenth round, 2026-12-31:** Casablanca cruise port (city, Rabat or Marrakech by hours in port) scored 8 (D2 W1 B2 K2 S1), done, approved 2026-12-31. Next: a new topic search. Notes: `casablanca-cruise-port-seo-2026-12-31.md`. Seen and not taken: vegetarian on a desert tour (one thread), Essaouira day trip or a night (several direct articles).
 Basis: page one and forum threads from WebSearch (titles and summaries, US results; no page read in full), overlap checked on our pages, phrases from Keyword Tool. Win scores are "rough" (no Mangools). Reddit not checked: blocked for our search tool. Rivals (tourtomorocco, moroccofabuloustravel): one search on both sites found no post on these topics, only tours and itineraries; not a full check.
 Ask the owner which questions guests send most on WhatsApp (not answered yet).
 
@@ -21,7 +27,11 @@ Ask the owner which questions guests send most on WhatsApp (not answered yet).
 | (DONE, approved 2026-12-29) Morocco at Easter 2027 | school holidays, crowds, is Ramadan over | 1/1/2/1/2 | 7 | desert tours, family trips | "Which Week of April 2027" in morocco-in-april.html, part of the answer |
 | Woman alone on a private desert tour (driver, camp, night) | uneasy about being alone with a driver and in a camp | 1/1/2/2/1 | 7 | private desert tours | solo travellers post and is-morocco-safe have sections on women alone, not on the driver and camp question |
 | Marrakech to Chefchaouen, how to get there | no train, very long day | 2/0/2/1/1 | 6 | Marrakech to Tangier and Casablanca tours | "How to Get to Chefchaouen" on the hub |
-| Fes to Merzouga, how to get there | bus, car or tour, where to stop | 1/1/2/1/1 | 6 | Fes desert tours | FAQs on the Fes tours. No forum thread found yet |
+| (DONE, approved 2026-12-31) Fes to Merzouga: where to stop, and drive it in one day or sleep on the way | 470 km, fear of a day lost in the car, where to break it | 2/1/2/2/1 | 8 | 2, 3 and 4-day Fes desert tours, 2-day Merzouga to Fes, transfers | "The Drive from Fes to Merzouga" on desert-tours-from-fes.html (six short lines), FAQs on the Fes tours; no post |
+| How many days in Fes | one night or two, before the desert | 2/1/1/1/1 | 6 | Fes tours and day trips | short parts on destinations/fes.html and best-things-to-do-in-fes.html |
+| Morocco desert tour cost | is this price fair | 1/1/2/1/1 | 6 | all desert tours | "Morocco Desert Tour Prices from Marrakech" in morocco-desert-tours-complete-guide.html half answers it |
+| Merzouga without a tour, by bus | save money | 1/1/1/2/1 | 6 | camp and camel ride, transfers | how to get there in marrakech-to-merzouga-route-guide.html. No forum thread found yet |
+| Morocco in September | is the desert still too hot | 2/0/1/1/1 | 5 | desert and coast tours | section in best-time-to-visit-morocco.html; page one is Intrepid, TUI, Rough Guides, Trafalgar |
 | Can a beginner climb Toubkal | fitness, snow in March and April, guide rule | 2/0/1/1/2 | 6 | toubkal-2-day-trek-from-marrakech.html | the trek FAQ answers most of it; page one is trekking specialists |
 | (DONE, approved 2026-12-29) Is the Sahara desert worth it (by days you have) | long road in a short holiday, fear of regret | 2/1/1/2/1 | 7 | 2, 3 and 4-day desert tours, Agafay, Zagora | FAQ in morocco-desert-tours-complete-guide.html |
 | Marrakech to Fes: train or desert route | 7 hours by train, or 3-4 days through the Sahara | 2/1/2/1/1 | 7 | Marrakech to Fes desert tours, 3, 4 and 5 days | morocco-itinerary-marrakech-to-fes.html (merge list) |
@@ -33,6 +43,14 @@ Ask the owner which questions guests send most on WhatsApp (not answered yet).
 | Moroccan hammam, first time | clothes, men and women, couples | 2/1/1/1/1 | 6 | marrakech-hammam-experience.html | FAQs on that page and in the clothing post |
 | Marrakech or Casablanca | which city for a short trip | 2/1/1/1/1 | 6 | tours from Casablanca | FAQs only. Volume 1,600 (Keyword Tool, worldwide, monthly) |
 | Marrakech or Agadir | culture or beach | 1/1/1/1/1 | 5 | 6-day Agadir tour | one FAQ. Page one: many big holiday sellers |
+
+### Tenth round (2026-12-31): notes
+WebSearch (US), threads seen as search summaries. Serper 400, Mangools invalid key, Keywords Everywhere 0 credits: no volumes. Keyword Tool gave phrases only.
+- **Fes to Merzouga, demand:** 127 phrases, among them: where to stop between fes and merzouga, where to stay between fes and merzouga, what to see between fes and merzouga, how long is the drive from fes to merzouga, best way to get from fes to merzouga, night bus fes to merzouga, is there a train from fes to merzouga.
+- **Threads:** TripAdvisor k14563443, k10642149, k6848594, k2013430 and Fodor's 1656931 (where to stop or sleep); k7248598, k14262208, k6841572, k10067645, k14281100, Fodor's 784640 (road, bus or driver). Many are old.
+- **Page one:** ticket sites (Rome2Rio, 12Go, Bookaway), then five guides, all read in full: merzougaway.com/en/blog/where-to-stop-between-fes-and-merzouga (the best: stops with minutes), vacationviamorocco.com/fes-to-merzouga (hour by hour, one or two days), moroccounfolded.com, travelcoolplaces.com (bus fare), riadlapetitemaison.com (a tour guide).
+- **None answers:** who should split the drive and who should not; Ifrane, Azrou, Midelt and Errachidia compared for the night; a clear verdict night bus or day drive; Fes to Merzouga compared with the other direction. They disagree on km (460 to 490) and hours.
+- **Keep apart from the tours:** the tour pages keep "Fes to Merzouga tour". The post aims at the road: stops, night on the way, bus.
 
 ### Seventh round (2026-12-29): notes
 WebSearch (US) summaries only, no page read in full. Serper still error 400. Keyword Tool gave phrases, no volumes.
@@ -143,7 +161,16 @@ Serper error 400, Keywords Everywhere 0 credits, Mangools invalid API key. Keywo
 - Start in Marrakech or Fes, desert tour direction (2026-12-29): five direct comparison pages; our first-time itinerary post has a short answer.
 - Merzouga to Chefchaouen (2026-12-29): sahara-desert-or-chefchaouen.html covers the road; one Fodor's thread.
 
+- Closest airport to Merzouga, flying to the desert (2026-12-31): real demand, but 8 or more dedicated articles, and tours/morocco-tours-from-errachidia.html answers it.
+- Is Ait Ben Haddou worth visiting (2026-12-31): about ten dedicated guides, and we have the day trip page.
+
 ## Done
+- Casablanca cruise port: `blog/casablanca-cruise-port.html`, approved by the owner 2026-12-31 (scored 8). Before deploy: recheck the ONCF train to Rabat and the mosque visit times. Once a year: ship calendar, mosque ticket (140), Chellah (70), tour prices (60, 65).
+- Rabat to the Sahara desert: `blog/rabat-to-sahara-desert.html`, approved by the owner 2026-12-31 (scored 8). Before deploy and every season: recheck the Rabat-Errachidia flight days on royalairmaroc.com. Once a year: train and bus fares, tour prices (340, 485).
+- Tizi n'Tichka pass closed by snow: `blog/tizi-n-tichka-pass-closed.html`, approved by the owner 2026-12-31 (scored 8). Before deploy: call the road line 05 37 71 17 17 and recheck December closures. Every autumn: add last winter's closures.
+- Tangier to the Sahara desert: `blog/tangier-to-sahara-desert.html`, approved by the owner 2026-12-31 (scored 8). Before deploy and once a year: recheck the ONCF train time and fare, the night bus, and the prices (340, 630, 920, 1,935).
+- Agadir to the Sahara desert: `blog/agadir-to-sahara-desert.html`, approved by the owner 2026-12-31 (scored 9). Before deploy: check that the N10 Taroudant-Taliouine is open. Once a year: day-trip prices (35 to 45), bus time, tour prices (340, 485, 630).
+- Fes to Merzouga, where to stop and sleep: `blog/fes-to-merzouga-where-to-stop.html`, approved by the owner 2026-12-31 (scored 8). Before deploy and once a year: recheck the night bus times and fare. After each winter: update the snow closure dates.
 - Book a desert tour in advance or on arrival: `blog/book-morocco-desert-tour-in-advance.html`, approved by the owner 2026-12-29 (scored 8). Once a year: recheck 2027 dates, prices (305, 340, 280, 70) and the online range of shared tours (95 to 215).
 - Morocco at Easter 2027: `blog/morocco-at-easter.html`, approved by the owner 2026-12-29 (scored 7). Before deploy: recheck Ireland and Spain school dates and the mass times. Update every year after Easter: dates, school breaks, moon, sun, Marathon des Sables.
 - Sahara desert or Chefchaouen: `blog/sahara-desert-or-chefchaouen.html`, approved by the owner 2026-12-29 (scored 8). Recheck the "From" prices if a tour price changes.

@@ -116,6 +116,8 @@ Owner to confirm
 
 No word count. The post ends when the question is answered.
 
+**Phone form (owner, 2026-12-31): match the optimized posts.** On a phone, the text blocks average 3 to 3.5 lines, and at most 3% are over 5 lines. Write normal paragraphs of 2-4 short sentences. When the text is final, run `python .claude/tools/phone-split.py --write blog/<slug>.html`: it cuts every paragraph longer than 4 phone lines into `m-paras` pieces. The words and the laptop view stay the same. Then read the cuts once: an idea must not be torn in two.
+
 **Voice for guides.** Like a local friend who does this road every week: "we" for what we do, "you" for the reader. Advice first, then the reason. No scene-setting before the answer.
 - Good: "Leave your bed about 45 minutes before sunrise and take the nearest high ridge. Walk on the crest, where the sand is firmer."
 - Bad: "Essaouira is Morocco's laid-back Atlantic gem, a fortified port town with a strong artistic and musical spirit."
@@ -156,7 +158,7 @@ The bad line fits a hundred websites and helps nobody choose. Also cut "a superb
 
 **Run the checker:** `python .claude/tools/check-post.py blog/<slug>.html`. Fix every FAIL. Fix or explain every WARN.
 
-**Then one browser batch** at 1366, 768 and 375: no sideways scroll, no console errors, and at 375 every paragraph, list item and FAQ answer is 5 lines or less.
+**Then one browser batch** at 1366, 768 and 375: no sideways scroll, no console errors, and at 375 every paragraph piece (`m-paras` span), list item and FAQ answer is 5 lines or less, and the paragraph pieces average 3 to 3.5 lines.
 
 ## 8. Review
 

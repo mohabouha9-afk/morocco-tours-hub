@@ -6,7 +6,7 @@
 FAIL = must be fixed. WARN = fix or explain. It does not judge the writing.
 Run from the site root.
 """
-import glob, html, json, os, re, sys
+import glob, html, importlib.util, json, os, re, sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 SITE = "https://moroccotourshub.com/"
@@ -124,6 +124,12 @@ def check(page, pages, merge):
     if f'href="{page}"' not in blog: fail("no card on blog.html")
     if f'"url":"{url}"' not in blog: fail("not in the ItemList of blog.html")
     if f"<loc>{url}</loc>" not in read("sitemap.xml"): fail("not in sitemap.xml")
+
+    # phone form: same lines per block as the optimized posts (owner, 2026-12-31)
+    ps = importlib.util.spec_from_file_location("ps", os.path.join(os.path.dirname(os.path.abspath(__file__)), "phone-split.py"))
+    mod = importlib.util.module_from_spec(ps); ps.loader.exec_module(mod)
+    avg, over = mod.figures(art)
+    if avg > 3.6 or over > 3: warn(f"phone paragraphs: {avg:.1f} lines on average (3.6 or less), {over:.0f}% over 5 lines (3% or less): run phone-split.py")
 
     # words
     low = body.lower()

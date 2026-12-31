@@ -1,6 +1,6 @@
 # Flight after a desert tour: SEO notes and brief (2026-12-29)
 ## Summary
-Status: brief shown to the owner 2026-12-29, WAITING for the OK. Nothing written on the site.
+Status: brief approved with all fallbacks 2026-12-31. Page built and APPROVED by the owner 2026-12-31. Hero is a site photo of dunes (desert-dunes-before-flight-home-hero.webp). Script `flight-after-copy.py`.
 Slug `blog/flight-after-desert-tour.html`, category Planning. Main phrase: flight after a desert tour. Related: what time do desert tours return to Marrakech, desert tour from Marrakech airport, Merzouga to Marrakech airport, desert tour on arrival day.
 Demand: 1 exact forum thread (TripAdvisor k15433229, 23 Sep 2025) + 1 near (k9072398, return time, about 2015), search summaries only. Rule asks for 3: NOT met, told to the owner. No volumes. Real autocomplete: "merzouga to marrakech airport", "desert tour from marrakech airport".
 Rivals: no dedicated article found (WebSearch US). Verdict: winnable (rough), small traffic.
