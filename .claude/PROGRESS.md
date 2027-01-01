@@ -1595,3 +1595,27 @@ Done (2026-12-11): PROGRESS.md split. Entries before 2026-12-01 moved to `.claud
 **Done 2027-01-01: Sahara in July and August post APPROVED by the owner, no corrections.** Photos kept. Not committed. Still to confirm: camps open in August and AC all night, sunrise ride with 4x4 the evening before, hotel in place of the camp and its price, extreme heat plan. Next: Fes to Chefchaouen, where to stop (8).
 
 **Update 2027-01-01: no prices of our own tours in blog posts (owner).** Five removed from the July and August post, rule added to `references/blog.md`. Cost posts and road costs keep their numbers. Older posts not touched: separate job, list first. Not committed.
+
+**Update 2027-01-01: new blog post `blog/fes-to-chefchaouen-where-to-stop.html` built from the approved brief (all fallbacks), APPROVED by the owner 2027-01-01.** New hero from Unsplash (Arch of Caracalla, mouad bouallayel). Five tables, two figures, 5 FAQs. Links in: Chefchaouen hub, 3-day Fes tour FAQ, Sahara or Chefchaouen, best things in Chefchaouen. Counters 86 total, Planning 21. Script `fes-chefchaouen-stops-copy.py` (table headers and two notes corrected by hand after the build). Owner to confirm: real drive with three stops (4.5 h or 5 h on our tours), Heri es-Souani open or not (Volubilis day trip ends there), lunch stop. Not committed.
+
+**Update 2027-01-01: new blog post, solo female desert tour, APPROVED by the owner 2027-01-01, no corrections** (`blog/solo-female-desert-tour-morocco.html`; script `solo-female-desert-copy.py`; brief `solo-female-desert-tour-morocco-seo-2027-01-01.md`). Written with the fallbacks. Links in: solo travellers, is-morocco-safe, private-vs-group and private driver posts. Counters: 87 total, Sahara Desert 19. Hero cropped from merzouga-magic.webp, figures from dome-camp.jpg and sahara-vibes.webp. Not committed.
+
+**Update 2027-01-01: 2-day Fes to Marrakech desert tour rewritten from the approved brief, WAITS for the owner's page review** (`tours/2-day-fes-to-marrakech-desert-tour.html`; script `fm2-copy.py`, small fixes after it, never re-run; brief `2-day-fes-to-marrakech-seo-2027-01-01.md`). All text new; pick-up 07:30 or 06:00 from October to March; Marrakech 20:00-21:00; map 1,020 km (was 1,040); new gallery photos and banner. Arrival time also corrected on `blog/flight-after-desert-tour.html`. Price, route, camps, hero, URL kept. Owner to confirm: heating and hot water per camp, snow plan, pick-up hours. Not committed.
+
+**Done 2027-01-01: 2-day Fes to Marrakech desert tour APPROVED by the owner**, no corrections. Not committed. Still open: pick-up 06:00 / 07:30, snow plan, heating and hot water per camp. Next tour: 3-day Fes to Marrakech (`.claude/handoff/3-day-fes-marrakech-tour.md`).
+
+**Update 2027-01-01: new blog post `blog/vegetarian-vegan-gluten-free-morocco-desert-tour.html` built from the approved brief (all fallbacks), APPROVED by the owner 2027-01-01.** Category Sahara Desert; counters now 88 total, Sahara Desert 20. Two tables, 5 FAQs, 3 photos cut from our own unused or existing images. Links in: luxury camp page (FAQ and schema), camp night post, Moroccan dishes post. Script `tour-build/diet-desert-tour-copy.py` (do not re-run). Not committed. Owner to confirm: separate pot at the camp, notice needed, gluten-free bread, food at lunch stops and at breakfast, extra cost, driver speaking to kitchens, couscous on Fridays.
+
+**Update 2027-01-01 (Marrakech to Chefchaouen post):** `blog/marrakech-to-chefchaouen.html` built from the approved brief, all fallbacks used; WAITS FOR THE OWNER'S REVIEW. Links in from the Chefchaouen hub, the Sahara or Chefchaouen post, the Fes to Chefchaouen post and the 7-day Marrakech to Tangier tour. blog.html 89 posts, Planning 22; sitemap line added. Hero: Unsplash mGstAwG0opU (Taisha Ellison), approved by the owner. Owner to confirm: night in Rabat, private one-way car, stop in Ouazzane, state of the road, usual mistake. Before deploy: train times and change station, CTM times, Ryanair days, road after Ouazzane. Not committed.
+
+**Done 2027-01-01: Marrakech to Chefchaouen post APPROVED by the owner, no corrections.** Photos kept. Not committed. Next: owner picks a topic or a new topic search.
+
+**Done (2027-01-01): blog topic search, round 21.** Casablanca to Fes, train or a day with stops, scored 8 and is recommended; the owner has to pick. Notes in `blog-topics.md`.
+
+**Done (2027-01-01): new post, Casablanca to Fes.** `blog/casablanca-to-fes.html`, approved by the owner, fallbacks used. Train times from the official ONCF tables (valid from 14 September 2026). Hero from Unsplash (sN-8TpZwOx4, Morocco Magic). Links in from the Casablanca hub, the Fes hub and the Casablanca to Sahara post. Not committed.
+
+**Done (2027-01-01): new blog post Agadir to Marrakech** (`blog/agadir-to-marrakech.html`, brief approved with all fallbacks), WAITING FOR THE OWNER REVIEW. Script `agadir-marrakech-copy.py`. Three crops of our own photos, no download. Links in from the Agadir hub, the Agadir to Sahara post, the getting around post and the 6-day Agadir tour. Counters 91 total, Planning 24. Not committed.
+
+**Done 2027-01-01: Agadir to Marrakech post APPROVED by the owner**, no corrections. Not committed. Owner to confirm: private one-way car; 7 hours before take-off; works near Argana; N10 Taroudant-Taliouine and N1 near Tamanar open again.
+
+**Done 2027-01-01: committed and pushed to main** at the owner's request: six new posts and the 2-day Fes to Marrakech tour.

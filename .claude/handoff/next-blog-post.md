@@ -1,12 +1,43 @@
+# NEWEST: topic search, round 22 (2027-01-01)
+- **Agadir to Marrakech: DONE, approved 2027-01-01** (`blog/agadir-to-marrakech.html`). Facts and points to confirm: `.claude/research/agadir-to-marrakech-seo-2027-01-01.md`.
+- **All approved posts up to Agadir to Marrakech are committed and pushed to main (2027-01-01).** Ignore "NOT committed" below. Leave `om.json` and `__pycache__` out.
+- **NEXT STEP:** the owner picks Marrakech to Essaouira (7) or riad with luggage (7), or a new topic search. Notes: `blog-topics.md`, "Twenty-second round".
+- **Tools:** Serper error 400. WebSearch and Keyword Tool work. CTM times: annuaire-gratuit.ma/horaires-autocar-ctm/<from>/<to>?date=YYYY-MM-DD (copy of booking.ctm.ma).
+- **Shell for Planning:** `tour-build/agadir-marrakech-copy.py`. Counters now: 91 total, Planning 24.
+- Also open: Marrakech to Essaouira (7), riad with luggage (7), and the three below.
+
+# Before: topic search, round 21 (2027-01-01)
+- **Casablanca to Fes: DONE, approved 2027-01-01** (`blog/casablanca-to-fes.html`). Facts and points to confirm: `.claude/research/casablanca-to-fes-seo-2027-01-01.md`. Five approved posts are NOT committed: this one and the four below.
+- **NEXT STEP:** the owner picks: Tangier to Fes via Chefchaouen (7), camel riding weight limit (7, needs the limit in kg), deposit (7, owner decision first), or a new topic search.
+- **Shell for Planning:** `tour-build/casablanca-fes-copy.py`. Counters now: 90 total, Sahara Desert 20, Planning 23.
+- **Tools:** Serper, Mangools and Keywords Everywhere all failed. Official train tables: oncf-voyages.ma/telechargement-des-horaires (PDF); fares: search on the same site.
+
+# Handoff: next blog post (2027-01-01, night). READ THIS PART FIRST, it replaces the rest
+- **Marrakech to Chefchaouen: DONE, approved.** `blog/marrakech-to-chefchaouen.html`. Facts: `.claude/research/marrakech-to-chefchaouen-seo-2027-01-01.md`.
+- **Four approved posts are NOT committed:** this one, Fes to Chefchaouen, solo female desert tour, diets on a desert tour. With them: blog.html, sitemap.xml, links in other pages, images, scripts, notes. Other changed files (2-day and 3-day Fes to Marrakech tour) belong to other work: check git status. Leave `__pycache__` out.
+- **NEXT STEP:** the owner picks from `blog-topics.md` or a new topic search. Left: camel riding weight limit (7, needs the owner's limit in kg, maybe only a section in camel-trekking-in-merzouga.html), Tangier to Fes via Chefchaouen (7, no forum thread, now overlaps two posts), deposit (7, owner decision first: two refund lines in terms.html disagree).
+- **Shell for Planning:** `tour-build/marrakech-chefchaouen-copy.py`. Counters now: 89 total, Sahara Desert 20, Planning 22.
+- **Tools:** Serper error 400. WebSearch and Keyword Tool work (no reddit.com in allowed_domains). Unsplash: scripts are refused, use the Download button in the browser pane after the owner's OK.
+- **Owner to confirm (this post):** night in Rabat as normal advice, private one-way car, lunch in Ouazzane, road after Ouazzane, usual guest mistake.
+
 # Handoff: next blog post (2027-01-01)
-- **NEWEST, 2027-01-01: Sahara desert in July and August.** `blog/sahara-desert-in-july-and-august.html` DONE and approved, photos kept. NOT committed (with it: blog.html, sitemap.xml, 4 posts and the Merzouga hub that link to it, 3 new images, script, research). Leave `om.json` and `__pycache__` out of a commit.
-- **NEXT STEP: Fes to Chefchaouen, where to stop (scored 8).** Propose it to the owner, then stage 3 of `references/blog.md`. Evidence: `blog-topics.md`, "Sixteenth round". Angle: Volubilis, Meknes, Moulay Idriss and Ouazzane compared by time added, in one day with bags. Keep apart from the day trip, the 3-day and 4-day tours and the hub's "How to Get to Chefchaouen". Not read yet: thedailypackers.com/fes-to-chefchaouen (403).
-- **Then on the list:** shopping stops (7), woman alone on a private desert tour (7), desert tour deposit (7, owner decision first).
-- **New rule (owner, 2027-01-01): no prices of our own tours in posts** (see blog.md, "Facts with special care"). The script below still holds the old prices: do not copy them. Later job, own session: clean the older posts, list to the owner first (59 of 85 show euro amounts, some are road costs or cost posts).
-- **Shell for the next post:** `tour-build/sahara-summer-copy.py`. Counters now: 85 total, Sahara Desert 18, Planning 20. By hand after the build: the visible date in the hero (the script does not change it). Then `phone-split.py --write`, then `check-post.py`.
-- **Tools:** Serper error 400, TripAdvisor 403. WebSearch and Keyword Tool (phrases) work. Open-Meteo limits fast calls: ask for several places in one request.
-- **Owner to confirm (July and August post):** camps open in August and AC all night; sunrise ride with the 4x4 the evening before; hotel in place of the camp and its price; extreme heat plan.
-- **Still open from before:** the two refund lines in terms.html disagree; cruise port post (return time, deposit if the ship skips the port, Rabat price, meeting point, 08:00 mosque visit); 850 or 770 km on the Tangier tours page; Rabat post (Wednesday to Friday flight plan).
+- **Two posts are DONE and approved, NOT committed:** `blog/fes-to-chefchaouen-where-to-stop.html` and `blog/solo-female-desert-tour-morocco.html`. With them: blog.html, sitemap.xml, 6 other posts, the Chefchaouen hub and the 3-day Fes tour (links in), 6 new images, 2 scripts, 4 research files, the topic list and log. Leave `om.json` and `__pycache__` out of a commit.
+- **NEXT STEP: a new topic search** (stages 1-2 of `references/blog.md`). Read `blog-topics.md` Summary and Rejected first. Left on the list: desert tour deposit (7, owner decision first: the two refund lines in terms.html disagree), then topics at 6 (shopping stops, Merzouga by bus, getting sick).
+- **Lesson from the last round:** search page one again before proposing. New agency articles appear every month, and three direct rivals had been missed.
+- **Rule (owner, 2027-01-01): no prices of our own tours in posts** (blog.md, "Facts with special care"). Later job, own session: clean the older posts, list to the owner first.
+- **Shell for the next post:** `tour-build/solo-female-desert-copy.py` (category Desert) or `fes-chefchaouen-stops-copy.py` (Planning). Save scripts with Write, not a heredoc. Counters now: 87 total, Sahara Desert 19, Planning 21. Short table headers. Then `phone-split.py --write`, then `check-post.py`.
+- **Tools:** Serper error 400, TripAdvisor and Fodor's 403. WebSearch and Keyword Tool (phrases) work.
+- **Photos:** few unused desert photos are left that can be a hero. A new free photo may be needed (owner's OK).
+- **Owner to confirm (solo female post):** name and plate the day before, back seat, another driver, who answers WhatsApp at night, 4x4 instead of the camel, added nights, dome-camp.jpg is a place we book.
+- **Owner to confirm (Fes to Chefchaouen):** real drive with three stops (4.5 h or 5 h); Heri es-Souani open or not; lunch stop in Ouazzane.
+- **Owner to confirm (July and August post):** camps open in August and AC all night; sunrise ride with the 4x4 the evening before; hotel in place of the camp; extreme heat plan.
+- **Still open from before:** the two refund lines in terms.html; cruise port post (return time, deposit if the ship skips the port, Rabat price, meeting point, 08:00 mosque visit); 850 or 770 km on the Tangier tours page; Rabat post (Wednesday to Friday flight plan).
+
+# Newest (2027-01-01, evening)
+- **Diets on a desert tour: DONE, approved 2027-01-01, photos kept, NOT committed (with the two posts above: three posts to commit).** `blog/vegetarian-vegan-gluten-free-morocco-desert-tour.html`, script `diet-desert-tour-copy.py` (next shell for Desert). Brief and facts: `.claude/research/vegetarian-gluten-free-desert-tour-seo-2027-01-01.md`. Counters now: 88 total, Sahara Desert 20, Planning 21.
+- **NEXT STEP:** the owner picks a topic, or a new topic search. Tools on 2027-01-01: Serper error 400, Keywords Everywhere 0 credits, WebSearch and Keyword Tool work.
+- **Owner to confirm (diets post):** separate pot at the camp; food at lunch stops and breakfast; driver asks the kitchen for another dish; couscous on Fridays; we ask hotel and camp before the guest pays; extra cost.
+- **Topics left:** Tangier to Fes via Chefchaouen (7, no forum thread), deposit (7, owner decision first).
 
 # Older entries
 - **All posts up to the Casablanca cruise port are committed and pushed to main (2026-12-31).** Ignore "NOT committed" below.
