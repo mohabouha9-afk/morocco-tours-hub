@@ -134,6 +134,7 @@ The bad line fits a hundred websites and helps nobody choose. Also cut "a superb
 - Never: `llms.txt`, question-stuffed headings, text cut into tiny pieces, invented statistics or quotes.
 
 **Facts with special care**
+- **No prices of our own tours, camps or activities in a post (owner, 2027-01-01).** Link to the tour page: the price is there. Exception: posts whose subject is cost or comparing costs (travel budget, private driver, private or group, luxury or standard camp, hotel or camp cost). Costs on the road (bus, train, taxi, entry fees) stay. Older posts: cleaned only when the owner starts that job, prices only.
 - **Tipping:** amounts only in `blog/tipping-in-morocco.html`, never for our own guides and drivers. Elsewhere: "tips are up to you", with a link to that post.
 - The six named reviews on the site are placeholders. Never quote them.
 - Trap types may be named, businesses never.

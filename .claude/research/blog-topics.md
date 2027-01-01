@@ -13,6 +13,7 @@ Updated 2026-12-28. Stages 1-2 of `.claude/skills/morocco-seo-content/references
 **Thirteenth round, 2026-12-31:** Tizi n'Tichka pass closed by snow scored 8 (D2 W1 B1 K2 S2), done, approved 2026-12-31. Next: a new topic search. Notes: `tizi-n-tichka-pass-closed-seo-2026-12-31.md`. Woman alone on a private desert tour: a second and third thread found (Reddit 1dsgh8r, Fodor's 463900), stays 7. Essaouira or the Sahara: Fodor's 420889 and 1663604, not fully screened.
 **Fourteenth round, 2026-12-31:** Rabat to the Sahara desert scored 8 (D1 W2 B2 K2 S1), done, approved 2026-12-31. Next: a new topic search. Notes: `rabat-to-sahara-desert-seo-2026-12-31.md`. Rejected the same day: Erg Chebbi or Erg Chigaga (5+ comparison articles, our Zagora hub answers it), luggage on a desert tour (our FAQs answer it), 2 days to Merzouga (FAQs answer it), Essaouira or the Sahara (old threads, several articles on doing both).
 **Fifteenth round, 2026-12-31:** Casablanca cruise port (city, Rabat or Marrakech by hours in port) scored 8 (D2 W1 B2 K2 S1), done, approved 2026-12-31. Next: a new topic search. Notes: `casablanca-cruise-port-seo-2026-12-31.md`. Seen and not taken: vegetarian on a desert tour (one thread), Essaouira day trip or a night (several direct articles).
+**Sixteenth round, 2027-01-01:** Sahara desert in July and August scored 8 (D2 W1 B1 K2 S2), recommended. Fes to Chefchaouen, where to stop, 8 (D2 W1 B2 K2 S1). Shopping stops on a desert tour 7 (D1 W2 B1 K2 S1). Casablanca layover 6. The July and August post is done, approved 2027-01-01. Next in line: Fes to Chefchaouen, where to stop (8). Notes under "Sixteenth round".
 Basis: page one and forum threads from WebSearch (titles and summaries, US results; no page read in full), overlap checked on our pages, phrases from Keyword Tool. Win scores are "rough" (no Mangools). Reddit not checked: blocked for our search tool. Rivals (tourtomorocco, moroccofabuloustravel): one search on both sites found no post on these topics, only tours and itineraries; not a full check.
 Ask the owner which questions guests send most on WhatsApp (not answered yet).
 
@@ -43,6 +44,13 @@ Ask the owner which questions guests send most on WhatsApp (not answered yet).
 | Moroccan hammam, first time | clothes, men and women, couples | 2/1/1/1/1 | 6 | marrakech-hammam-experience.html | FAQs on that page and in the clothing post |
 | Marrakech or Casablanca | which city for a short trip | 2/1/1/1/1 | 6 | tours from Casablanca | FAQs only. Volume 1,600 (Keyword Tool, worldwide, monthly) |
 | Marrakech or Agadir | culture or beach | 1/1/1/1/1 | 5 | 6-day Agadir tour | one FAQ. Page one: many big holiday sellers |
+
+### Sixteenth round (2027-01-01): notes
+WebSearch (US) + Keyword Tool phrases, no volumes except where given. Serper still error 400. Mangools and Keywords Everywhere not tried. TripAdvisor pages refuse our reader (403): threads seen as search summaries only.
+- **Sahara in July and August (8):** new reason to take it off "Later": summer trips are booked in spring, and the 2 August 2027 eclipse falls in this season. Threads: TripAdvisor k13997018, k14490647, k9569928, k13580326, k14629928, k9592591; Fodor's 723145, 583373; a Rick Steves thread. Phrases: sahara desert in august, sahara desert in july, how hot is the sahara desert in august, is morocco too hot in august, morocco in july and august. Rivals read: kimkim August (2021), local-morocco-tours.com (April 2026). Neither gives an hour-by-hour plan, a verdict by type of traveller or a real alternative. Ours: best-time-to-visit-sahara-desert.html has a short summer section and the FAQ "Is Merzouga too hot in August?"; morocco-in-june.html is the sister. Keep apart: the post is for people who can only come in July or August. Stage 3: do camps close in summer (sources disagree).
+- **Fes to Chefchaouen, where to stop (8):** threads k15345760, k9878088, k8199929, k12217591. Phrases: what to see between fes and chefchaouen, where to stop between chefchaouen and fes, fes to chefchaouen by car. Gap: Volubilis, Meknes, Moulay Idriss and Ouazzane compared by time added. Not read: thedailypackers.com/fes-to-chefchaouen (403), the closest rival. Keep apart from the day trip, the 3-day and the 4-day tour, and "How to Get to Chefchaouen" on the hub.
+- **Shopping stops on a desert tour (7):** threads k12457681, k13876879, k15247378. No dedicated article found, but no clear search phrase checked. Several of our pages already say we plan no commission stops.
+- **Casablanca layover (6):** 170 a month, "layover tour" 50 (Keyword Tool, worldwide). At least six direct guides; our Casablanca hub and city tour mention it.
 
 ### Tenth round (2026-12-31): notes
 WebSearch (US), threads seen as search summaries. Serper 400, Mangools invalid key, Keywords Everywhere 0 credits: no volumes. Keyword Tool gave phrases only.
@@ -161,6 +169,9 @@ Serper error 400, Keywords Everywhere 0 credits, Mangools invalid API key. Keywo
 - Start in Marrakech or Fes, desert tour direction (2026-12-29): five direct comparison pages; our first-time itinerary post has a short answer.
 - Merzouga to Chefchaouen (2026-12-29): sahara-desert-or-chefchaouen.html covers the road; one Fodor's thread.
 
+- Desert tour during Ramadan (2027-01-01): two searches, no forum thread found; late for 2027.
+- Rain or flood on a Merzouga tour (2027-01-01): no forum thread found; our sahara season, camp and June pages touch it.
+- Agafay, overnight or day trip (2027-01-01): no forum thread found; blogs and our Agafay pages cover it.
 - Closest airport to Merzouga, flying to the desert (2026-12-31): real demand, but 8 or more dedicated articles, and tours/morocco-tours-from-errachidia.html answers it.
 - Is Ait Ben Haddou worth visiting (2026-12-31): about ten dedicated guides, and we have the day trip page.
 
